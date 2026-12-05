@@ -1,0 +1,2447 @@
+{
+  "schemaVersion": 1,
+  "id": "ee46c8d9-80ab-500c-8d19-f1835559dabd",
+  "key": "ai-engineering",
+  "title": "AI Engineering",
+  "version": "V3.1",
+  "source": {
+    "filename": "AI_Engineering_Weekly_Concepts_V3.1(1).pdf",
+    "sha256": "a317a4490b9c9fe74f0e88dacb0ab94e45c3afcb5ca4a2a31fccb3f182a87654"
+  },
+  "stages": [
+    {
+      "id": "11205714-2176-569e-b074-2a373b0d9b4b",
+      "title": "Building AI applications",
+      "source": {
+        "page": 1,
+        "heading": "STAGE 01  /  WEEKS 01-04"
+      },
+      "modules": [
+        {
+          "id": "69cb8942-cd5b-5c94-bbb3-6fbb2bb604cd",
+          "title": "HTTP, APIs & Python requests",
+          "source": {
+            "page": 1,
+            "heading": "WEEK 01"
+          },
+          "concepts": [
+            {
+              "id": "39cc33bd-f488-51b4-8635-40e7a8024540",
+              "title": "Client-server architecture; request/response",
+              "completed": false,
+              "source": {
+                "page": 1,
+                "bbox": [
+                  55.0,
+                  183.9499969482422,
+                  250.32998657226562,
+                  193.9499969482422
+                ]
+              }
+            },
+            {
+              "id": "5004023e-f6d1-5920-b842-7d3e57ffc880",
+              "title": "HTTP methods, URLs and endpoints",
+              "completed": false,
+              "source": {
+                "page": 1,
+                "bbox": [
+                  55.0,
+                  201.9499969482422,
+                  214.15000915527344,
+                  211.9499969482422
+                ]
+              }
+            },
+            {
+              "id": "1e000a1e-e33b-563a-aeb8-786680995a02",
+              "title": "Headers, status codes and request bodies",
+              "completed": false,
+              "source": {
+                "page": 1,
+                "bbox": [
+                  55.0,
+                  219.9499969482422,
+                  237.19000244140625,
+                  229.9499969482422
+                ]
+              }
+            },
+            {
+              "id": "8e7b68a4-e71e-5398-bc33-ed5c77195451",
+              "title": "REST APIs and JSON serialization",
+              "completed": false,
+              "source": {
+                "page": 1,
+                "bbox": [
+                  55.0,
+                  237.9499969482422,
+                  202.1099853515625,
+                  247.9499969482422
+                ]
+              }
+            },
+            {
+              "id": "2513d18d-8e08-58f5-a6d6-32dbcd6a2d41",
+              "title": "Python requests; timeouts and errors",
+              "completed": false,
+              "source": {
+                "page": 1,
+                "bbox": [
+                  315.0,
+                  183.9499969482422,
+                  478.0999755859375,
+                  193.9499969482422
+                ]
+              }
+            },
+            {
+              "id": "0741fb4b-3891-5dbc-94f6-7c6e61eee545",
+              "title": "Virtual environments and dependencies",
+              "completed": false,
+              "source": {
+                "page": 1,
+                "bbox": [
+                  315.0,
+                  201.9499969482422,
+                  489.0599060058594,
+                  211.9499969482422
+                ]
+              }
+            },
+            {
+              "id": "fe3d0793-a8d1-532c-acd7-8d8215d23920",
+              "title": "API keys and environment variables",
+              "completed": false,
+              "source": {
+                "page": 1,
+                "bbox": [
+                  315.0,
+                  219.9499969482422,
+                  471.5199279785156,
+                  229.9499969482422
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "368ec699-f4ca-5267-bf97-cd7c5ec36d78",
+          "title": "Large language model integration",
+          "source": {
+            "page": 1,
+            "heading": "WEEK 02"
+          },
+          "concepts": [
+            {
+              "id": "48f74ab6-efe0-5e86-817e-8e32468c0b25",
+              "title": "LLM APIs and model inference",
+              "completed": false,
+              "source": {
+                "page": 1,
+                "bbox": [
+                  55.0,
+                  334.9499816894531,
+                  189.33999633789062,
+                  344.9499816894531
+                ]
+              }
+            },
+            {
+              "id": "03e69a3a-8183-5eeb-92ed-0f7bc8cd2c05",
+              "title": "Messages, roles and prompts",
+              "completed": false,
+              "source": {
+                "page": 1,
+                "bbox": [
+                  55.0,
+                  352.9499816894531,
+                  182.0699920654297,
+                  362.9499816894531
+                ]
+              }
+            },
+            {
+              "id": "1251ab82-317c-5a6a-9b50-91099284a2ce",
+              "title": "Tokens and tokenization basics",
+              "completed": false,
+              "source": {
+                "page": 1,
+                "bbox": [
+                  55.0,
+                  370.9499816894531,
+                  191.4199981689453,
+                  380.9499816894531
+                ]
+              }
+            },
+            {
+              "id": "d1c181c3-f024-5a6b-9165-d817dcba671e",
+              "title": "Context windows and output limits",
+              "completed": false,
+              "source": {
+                "page": 1,
+                "bbox": [
+                  55.0,
+                  388.9499816894531,
+                  208.989990234375,
+                  398.9499816894531
+                ]
+              }
+            },
+            {
+              "id": "42c1436a-65f3-5b59-a453-df03b149549f",
+              "title": "Temperature and sampling parameters",
+              "completed": false,
+              "source": {
+                "page": 1,
+                "bbox": [
+                  315.0,
+                  334.9499816894531,
+                  484.0600280761719,
+                  344.9499816894531
+                ]
+              }
+            },
+            {
+              "id": "ed49946f-b049-5a58-ab64-5ed7c352d5f5",
+              "title": "Model selection and local vs hosted inference",
+              "completed": false,
+              "source": {
+                "page": 1,
+                "bbox": [
+                  315.0,
+                  352.9499816894531,
+                  514.9899291992188,
+                  362.9499816894531
+                ]
+              }
+            },
+            {
+              "id": "93e4120b-e7e7-53f8-b5f0-9079e7a7bc31",
+              "title": "Multimodal inputs: images, PDF pages as images, voice",
+              "completed": false,
+              "source": {
+                "page": 1,
+                "bbox": [
+                  315.0,
+                  370.9499816894531,
+                  529.3300170898438,
+                  392.9499816894531
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "16c8652e-0cd4-5ff2-a8ba-e4c262d48674",
+          "title": "Backend engineering",
+          "source": {
+            "page": 1,
+            "heading": "WEEK 03"
+          },
+          "concepts": [
+            {
+              "id": "77cd00f4-413c-588f-8d38-e48ecbacbe0d",
+              "title": "FastAPI routes and endpoints",
+              "completed": false,
+              "source": {
+                "page": 1,
+                "bbox": [
+                  55.0,
+                  485.9499816894531,
+                  184.6900177001953,
+                  495.9499816894531
+                ]
+              }
+            },
+            {
+              "id": "2c58ef3e-711e-5f2f-9b6e-3b4fdba65b66",
+              "title": "Pydantic models and type validation",
+              "completed": false,
+              "source": {
+                "page": 1,
+                "bbox": [
+                  55.0,
+                  503.9499816894531,
+                  213.29000854492188,
+                  513.949951171875
+                ]
+              }
+            },
+            {
+              "id": "8c35ecca-7409-57e6-8496-b58e1628d18f",
+              "title": "Synchronous vs asynchronous I/O",
+              "completed": false,
+              "source": {
+                "page": 1,
+                "bbox": [
+                  55.0,
+                  521.9500122070312,
+                  205.37001037597656,
+                  531.9500122070312
+                ]
+              }
+            },
+            {
+              "id": "b33eb06d-856d-5e67-a8c7-541edde919e5",
+              "title": "Exceptions, timeouts and error handling",
+              "completed": false,
+              "source": {
+                "page": 1,
+                "bbox": [
+                  55.0,
+                  539.9500122070312,
+                  229.47000122070312,
+                  549.9500122070312
+                ]
+              }
+            },
+            {
+              "id": "838162f1-bc8e-5dd1-a19c-55cb4724143b",
+              "title": "Logging and Git workflow",
+              "completed": false,
+              "source": {
+                "page": 1,
+                "bbox": [
+                  315.0,
+                  485.9499816894531,
+                  428.1700134277344,
+                  495.9499816894531
+                ]
+              }
+            },
+            {
+              "id": "9be0c929-a759-56cf-898e-30bff02f8775",
+              "title": "API testing and frontend integration",
+              "completed": false,
+              "source": {
+                "page": 1,
+                "bbox": [
+                  315.0,
+                  503.9499816894531,
+                  473.2899475097656,
+                  513.949951171875
+                ]
+              }
+            },
+            {
+              "id": "a4311e73-602b-5a2c-9885-705307266bb5",
+              "title": "Docker basics: images and containers",
+              "completed": false,
+              "source": {
+                "page": 1,
+                "bbox": [
+                  315.0,
+                  521.9500122070312,
+                  478.5899353027344,
+                  531.9500122070312
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "626100a4-4ca2-53a8-bb79-67e9dcf4d79e",
+          "title": "Reliable model outputs",
+          "source": {
+            "page": 1,
+            "heading": "WEEK 04"
+          },
+          "concepts": [
+            {
+              "id": "cbf125ca-9883-5585-8d51-a39f34e2eaed",
+              "title": "Prompt design and few-shot prompting",
+              "completed": false,
+              "source": {
+                "page": 1,
+                "bbox": [
+                  55.0,
+                  636.9500122070312,
+                  227.5999755859375,
+                  646.9500122070312
+                ]
+              }
+            },
+            {
+              "id": "22d5d5c1-7f24-504f-8355-b5ba25674339",
+              "title": "Structured outputs and JSON schemas",
+              "completed": false,
+              "source": {
+                "page": 1,
+                "bbox": [
+                  55.0,
+                  654.9500122070312,
+                  224.8599853515625,
+                  664.9500122070312
+                ]
+              }
+            },
+            {
+              "id": "e567d2ef-b254-5d89-91b9-71ba6624cb79",
+              "title": "Response parsing and schema validation",
+              "completed": false,
+              "source": {
+                "page": 1,
+                "bbox": [
+                  55.0,
+                  672.9500122070312,
+                  231.3400115966797,
+                  682.9500122070312
+                ]
+              }
+            },
+            {
+              "id": "05919c62-ddf5-5644-aa92-98a9731e90e8",
+              "title": "Streaming and incremental responses",
+              "completed": false,
+              "source": {
+                "page": 1,
+                "bbox": [
+                  55.0,
+                  690.9500122070312,
+                  218.88999938964844,
+                  700.9500122070312
+                ]
+              }
+            },
+            {
+              "id": "b22b441d-c323-5991-9422-e614dc6bdd62",
+              "title": "SQL queries, tables and CRUD",
+              "completed": false,
+              "source": {
+                "page": 1,
+                "bbox": [
+                  315.0,
+                  636.9500122070312,
+                  448.39990234375,
+                  646.9500122070312
+                ]
+              }
+            },
+            {
+              "id": "278d422d-defe-5ad7-9dd6-dd455ec2d7ae",
+              "title": "SQLite / PostgreSQL persistence",
+              "completed": false,
+              "source": {
+                "page": 1,
+                "bbox": [
+                  315.0,
+                  654.9500122070312,
+                  459.4499816894531,
+                  664.9500122070312
+                ]
+              }
+            },
+            {
+              "id": "a4165389-f15e-5c8b-9d31-d3bf9459227c",
+              "title": "Basic evals: small eval sets and pass/fail test cases",
+              "completed": false,
+              "source": {
+                "page": 1,
+                "bbox": [
+                  315.0,
+                  672.9500122070312,
+                  534.2098388671875,
+                  682.9500122070312
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "a68e9240-f30c-54e8-810f-1d3851d87ca7",
+      "title": "Understanding intelligence",
+      "source": {
+        "page": 2,
+        "heading": "STAGE 02  /  WEEKS 05-08"
+      },
+      "modules": [
+        {
+          "id": "35c67b6b-6358-55b0-a680-3b8f67099827",
+          "title": "Machine learning foundations",
+          "source": {
+            "page": 2,
+            "heading": "WEEK 05"
+          },
+          "concepts": [
+            {
+              "id": "856e0788-bcf4-5c66-8911-9295ebbf1c8b",
+              "title": "Supervised and unsupervised learning",
+              "completed": false,
+              "source": {
+                "page": 2,
+                "bbox": [
+                  55.0,
+                  183.9499969482422,
+                  220.52000427246094,
+                  193.9499969482422
+                ]
+              }
+            },
+            {
+              "id": "30035382-adc0-59a4-bf79-a8fc22154174",
+              "title": "Regression and classification",
+              "completed": false,
+              "source": {
+                "page": 2,
+                "bbox": [
+                  55.0,
+                  201.9499969482422,
+                  180.31997680664062,
+                  211.9499969482422
+                ]
+              }
+            },
+            {
+              "id": "a68c7a65-fa22-5bc8-8073-6302391ec010",
+              "title": "Features, labels and predictions",
+              "completed": false,
+              "source": {
+                "page": 2,
+                "bbox": [
+                  55.0,
+                  219.9499969482422,
+                  193.20999145507812,
+                  229.9499969482422
+                ]
+              }
+            },
+            {
+              "id": "f2a63a90-f80d-5b68-aa37-ef55430a2a55",
+              "title": "Training, validation and test splits",
+              "completed": false,
+              "source": {
+                "page": 2,
+                "bbox": [
+                  315.0,
+                  183.9499969482422,
+                  461.4498596191406,
+                  193.9499969482422
+                ]
+              }
+            },
+            {
+              "id": "bec9716f-7dc5-5c03-be82-14b778e6314d",
+              "title": "Baselines and generalization",
+              "completed": false,
+              "source": {
+                "page": 2,
+                "bbox": [
+                  315.0,
+                  201.9499969482422,
+                  438.70989990234375,
+                  211.9499969482422
+                ]
+              }
+            },
+            {
+              "id": "ddc43f20-d455-594a-8801-f73914f1e2c8",
+              "title": "Overfitting and underfitting",
+              "completed": false,
+              "source": {
+                "page": 2,
+                "bbox": [
+                  315.0,
+                  219.9499969482422,
+                  436.5799865722656,
+                  229.9499969482422
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ef9aeb38-730f-56f3-b4c1-c6ce77feea28",
+          "title": "Data & model evaluation",
+          "source": {
+            "page": 2,
+            "heading": "WEEK 06"
+          },
+          "concepts": [
+            {
+              "id": "7dfbaa24-ccce-5a30-b369-31771bb8e34b",
+              "title": "NumPy arrays and vectorized operations",
+              "completed": false,
+              "source": {
+                "page": 2,
+                "bbox": [
+                  55.0,
+                  334.9499816894531,
+                  233.3800048828125,
+                  344.9499816894531
+                ]
+              }
+            },
+            {
+              "id": "84822745-b328-5e8b-ac39-726ddbd753b1",
+              "title": "Pandas and data preprocessing",
+              "completed": false,
+              "source": {
+                "page": 2,
+                "bbox": [
+                  55.0,
+                  352.9499816894531,
+                  190.76998901367188,
+                  362.9499816894531
+                ]
+              }
+            },
+            {
+              "id": "d2b86c7b-8702-5d4f-be5e-70b1a74dd820",
+              "title": "scikit-learn estimators and pipelines",
+              "completed": false,
+              "source": {
+                "page": 2,
+                "bbox": [
+                  55.0,
+                  370.9499816894531,
+                  211.83999633789062,
+                  380.9499816894531
+                ]
+              }
+            },
+            {
+              "id": "d7893470-34d3-5532-9ba3-59f8d18d8df5",
+              "title": "Data leakage and reproducibility",
+              "completed": false,
+              "source": {
+                "page": 2,
+                "bbox": [
+                  315.0,
+                  334.9499816894531,
+                  456.8199462890625,
+                  344.9499816894531
+                ]
+              }
+            },
+            {
+              "id": "66526b3b-7ee9-5b8f-bdde-f938df443a57",
+              "title": "Confusion matrices, precision and recall",
+              "completed": false,
+              "source": {
+                "page": 2,
+                "bbox": [
+                  315.0,
+                  352.9499816894531,
+                  488.9599304199219,
+                  362.9499816894531
+                ]
+              }
+            },
+            {
+              "id": "685dc724-fd8e-52ba-8de7-ee19f6eb3c89",
+              "title": "F1 score and error analysis",
+              "completed": false,
+              "source": {
+                "page": 2,
+                "bbox": [
+                  315.0,
+                  370.9499816894531,
+                  432.5199890136719,
+                  380.9499816894531
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "847fe403-c684-5b0a-bc57-b0e427dffd58",
+          "title": "Neural networks",
+          "source": {
+            "page": 2,
+            "heading": "WEEK 07"
+          },
+          "concepts": [
+            {
+              "id": "2279b631-c875-532c-a8b8-34695a224704",
+              "title": "Tensors and matrix operations",
+              "completed": false,
+              "source": {
+                "page": 2,
+                "bbox": [
+                  55.0,
+                  485.9499816894531,
+                  188.11997985839844,
+                  495.9499816894531
+                ]
+              }
+            },
+            {
+              "id": "69e891e4-d472-5c5a-8e76-9eba93f2254e",
+              "title": "Layers and activation functions",
+              "completed": false,
+              "source": {
+                "page": 2,
+                "bbox": [
+                  55.0,
+                  503.9499816894531,
+                  191.47998046875,
+                  513.949951171875
+                ]
+              }
+            },
+            {
+              "id": "9d6510a7-88ae-56f5-9033-ff38ad269b22",
+              "title": "Forward passes and loss functions",
+              "completed": false,
+              "source": {
+                "page": 2,
+                "bbox": [
+                  55.0,
+                  521.9500122070312,
+                  204.989990234375,
+                  531.9500122070312
+                ]
+              }
+            },
+            {
+              "id": "235117ff-a28b-589a-aeb8-7a4b0ac42bdc",
+              "title": "Gradient descent and backpropagation",
+              "completed": false,
+              "source": {
+                "page": 2,
+                "bbox": [
+                  315.0,
+                  485.9499816894531,
+                  484.97998046875,
+                  495.9499816894531
+                ]
+              }
+            },
+            {
+              "id": "cb6ccfc2-da49-5a61-a7fe-d38b117c69b8",
+              "title": "PyTorch and automatic differentiation",
+              "completed": false,
+              "source": {
+                "page": 2,
+                "bbox": [
+                  315.0,
+                  503.9499816894531,
+                  482.3600158691406,
+                  513.949951171875
+                ]
+              }
+            },
+            {
+              "id": "cb782905-499a-5aee-80a5-f1c811472403",
+              "title": "Training loops and inference",
+              "completed": false,
+              "source": {
+                "page": 2,
+                "bbox": [
+                  315.0,
+                  521.9500122070312,
+                  439.4799499511719,
+                  531.9500122070312
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "eebebabb-1859-59cc-85ef-6006aa246860",
+          "title": "Transformers & open models",
+          "source": {
+            "page": 2,
+            "heading": "WEEK 08"
+          },
+          "concepts": [
+            {
+              "id": "1b7f1fd1-e221-58ec-8c6f-cfe67d4a580a",
+              "title": "Tokenization and token embeddings",
+              "completed": false,
+              "source": {
+                "page": 2,
+                "bbox": [
+                  55.0,
+                  636.9500122070312,
+                  213.77999877929688,
+                  646.9500122070312
+                ]
+              }
+            },
+            {
+              "id": "2da003d5-0638-5814-9f76-3179314927a4",
+              "title": "Attention and self-attention",
+              "completed": false,
+              "source": {
+                "page": 2,
+                "bbox": [
+                  55.0,
+                  654.9500122070312,
+                  177.7699737548828,
+                  664.9500122070312
+                ]
+              }
+            },
+            {
+              "id": "b083ba17-bf48-5a0d-b875-c2dffb9b677b",
+              "title": "Transformer architecture",
+              "completed": false,
+              "source": {
+                "page": 2,
+                "bbox": [
+                  55.0,
+                  672.9500122070312,
+                  165.0699920654297,
+                  682.9500122070312
+                ]
+              }
+            },
+            {
+              "id": "f4d9a805-6c34-50fb-9c42-3ebd013a9913",
+              "title": "Pretraining vs inference",
+              "completed": false,
+              "source": {
+                "page": 2,
+                "bbox": [
+                  315.0,
+                  636.9500122070312,
+                  419.22998046875,
+                  646.9500122070312
+                ]
+              }
+            },
+            {
+              "id": "743d57a2-6b1c-56c2-9fb8-1c7ab34d7150",
+              "title": "Hugging Face models and tokenizers",
+              "completed": false,
+              "source": {
+                "page": 2,
+                "bbox": [
+                  315.0,
+                  654.9500122070312,
+                  475.719970703125,
+                  664.9500122070312
+                ]
+              }
+            },
+            {
+              "id": "b7d456ce-b7aa-5252-9103-fc0c41e75fe4",
+              "title": "Local inference and model limitations",
+              "completed": false,
+              "source": {
+                "page": 2,
+                "bbox": [
+                  315.0,
+                  672.9500122070312,
+                  478.2999572753906,
+                  682.9500122070312
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "255019c9-2907-5e9c-9f65-6188b87d92ba",
+      "title": "Giving AI knowledge",
+      "source": {
+        "page": 3,
+        "heading": "STAGE 03  /  WEEKS 09-12"
+      },
+      "modules": [
+        {
+          "id": "7dbfb1b8-53c4-5028-9279-4ab665b6aacb",
+          "title": "Embeddings & similarity",
+          "source": {
+            "page": 3,
+            "heading": "WEEK 09"
+          },
+          "concepts": [
+            {
+              "id": "bb812c84-35e5-5775-ba90-0f696b4200f3",
+              "title": "Vectors and embedding representations",
+              "completed": false,
+              "source": {
+                "page": 3,
+                "bbox": [
+                  55.0,
+                  183.9499969482422,
+                  230.42999267578125,
+                  193.9499969482422
+                ]
+              }
+            },
+            {
+              "id": "0a1a2956-7f03-511d-a9ee-23c022e21c09",
+              "title": "Text embedding models",
+              "completed": false,
+              "source": {
+                "page": 3,
+                "bbox": [
+                  55.0,
+                  201.9499969482422,
+                  160.12001037597656,
+                  211.9499969482422
+                ]
+              }
+            },
+            {
+              "id": "3e77345a-40ab-54a4-a168-913387b1c9ee",
+              "title": "Dot products and cosine similarity",
+              "completed": false,
+              "source": {
+                "page": 3,
+                "bbox": [
+                  55.0,
+                  219.9499969482422,
+                  204.57997131347656,
+                  229.9499969482422
+                ]
+              }
+            },
+            {
+              "id": "d0d56cd9-9abc-5349-8ab3-00688399e5c9",
+              "title": "Semantic similarity and ranking",
+              "completed": false,
+              "source": {
+                "page": 3,
+                "bbox": [
+                  315.0,
+                  183.9499969482422,
+                  451.0199279785156,
+                  193.9499969482422
+                ]
+              }
+            },
+            {
+              "id": "c5f42efa-d74c-562d-a31b-c417fa805554",
+              "title": "Embedding normalization",
+              "completed": false,
+              "source": {
+                "page": 3,
+                "bbox": [
+                  315.0,
+                  201.9499969482422,
+                  426.4100036621094,
+                  211.9499969482422
+                ]
+              }
+            },
+            {
+              "id": "8e43ae16-0edb-5985-bc81-0de3fb4f2a3f",
+              "title": "Semantic search fundamentals",
+              "completed": false,
+              "source": {
+                "page": 3,
+                "bbox": [
+                  315.0,
+                  219.9499969482422,
+                  448.5399169921875,
+                  229.9499969482422
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "075f9248-0917-5e5d-9ac9-eaefdda13a5d",
+          "title": "Search & vector databases",
+          "source": {
+            "page": 3,
+            "heading": "WEEK 10"
+          },
+          "concepts": [
+            {
+              "id": "2a776872-c3e6-5ac4-b16a-abf6ed63e61e",
+              "title": "PostgreSQL and pgvector",
+              "completed": false,
+              "source": {
+                "page": 3,
+                "bbox": [
+                  55.0,
+                  334.9499816894531,
+                  167.5,
+                  344.9499816894531
+                ]
+              }
+            },
+            {
+              "id": "68d8ee85-db84-50c7-af59-e3a182d19c67",
+              "title": "Vector storage and similarity queries",
+              "completed": false,
+              "source": {
+                "page": 3,
+                "bbox": [
+                  55.0,
+                  352.9499816894531,
+                  215.3899688720703,
+                  362.9499816894531
+                ]
+              }
+            },
+            {
+              "id": "6c1264fe-dc1f-5c43-bdaa-7901e51ab2a8",
+              "title": "Metadata and metadata filters",
+              "completed": false,
+              "source": {
+                "page": 3,
+                "bbox": [
+                  55.0,
+                  370.9499816894531,
+                  187.39999389648438,
+                  380.9499816894531
+                ]
+              }
+            },
+            {
+              "id": "fa34a19a-50ff-558c-96d7-9ad27734489a",
+              "title": "Vector indexing and nearest neighbors",
+              "completed": false,
+              "source": {
+                "page": 3,
+                "bbox": [
+                  315.0,
+                  334.9499816894531,
+                  484.0899658203125,
+                  344.9499816894531
+                ]
+              }
+            },
+            {
+              "id": "b89b61ad-36e6-5875-990a-245147d7fd4d",
+              "title": "Keyword vs semantic search",
+              "completed": false,
+              "source": {
+                "page": 3,
+                "bbox": [
+                  315.0,
+                  352.9499816894531,
+                  439.7499694824219,
+                  362.9499816894531
+                ]
+              }
+            },
+            {
+              "id": "e7d459f6-e371-5712-8d4b-79713a663e61",
+              "title": "Hybrid retrieval fundamentals",
+              "completed": false,
+              "source": {
+                "page": 3,
+                "bbox": [
+                  315.0,
+                  370.9499816894531,
+                  446.05999755859375,
+                  380.9499816894531
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ff09ecd0-5a8b-569b-8921-9fe3a9320d83",
+          "title": "Document retrieval pipelines",
+          "source": {
+            "page": 3,
+            "heading": "WEEK 11"
+          },
+          "concepts": [
+            {
+              "id": "a300459c-7c1f-5786-87ea-c9e538414830",
+              "title": "Document parsing and extraction",
+              "completed": false,
+              "source": {
+                "page": 3,
+                "bbox": [
+                  55.0,
+                  485.9499816894531,
+                  201.3599853515625,
+                  495.9499816894531
+                ]
+              }
+            },
+            {
+              "id": "6dc9ee98-d90c-53ea-ae91-6ca09f2f11cb",
+              "title": "Chunking and chunk overlap",
+              "completed": false,
+              "source": {
+                "page": 3,
+                "bbox": [
+                  55.0,
+                  503.9499816894531,
+                  179.8000030517578,
+                  513.949951171875
+                ]
+              }
+            },
+            {
+              "id": "6b851552-d485-5efa-81f2-eca022dfed03",
+              "title": "Metadata and source tracking",
+              "completed": false,
+              "source": {
+                "page": 3,
+                "bbox": [
+                  55.0,
+                  521.9500122070312,
+                  185.61000061035156,
+                  531.9500122070312
+                ]
+              }
+            },
+            {
+              "id": "a772d2c9-467f-5bc5-b456-3bbbfbae597c",
+              "title": "Ingestion and embedding pipelines",
+              "completed": false,
+              "source": {
+                "page": 3,
+                "bbox": [
+                  315.0,
+                  485.9499816894531,
+                  466.8799133300781,
+                  495.9499816894531
+                ]
+              }
+            },
+            {
+              "id": "a6656838-d678-5543-a3a3-b99e46a55b4b",
+              "title": "Deduplication and document updates",
+              "completed": false,
+              "source": {
+                "page": 3,
+                "bbox": [
+                  315.0,
+                  503.9499816894531,
+                  479.5299377441406,
+                  513.949951171875
+                ]
+              }
+            },
+            {
+              "id": "df68f80c-8c43-5dfb-b6d9-237ac89f1eca",
+              "title": "Top-k retrieval and passage ranking",
+              "completed": false,
+              "source": {
+                "page": 3,
+                "bbox": [
+                  315.0,
+                  521.9500122070312,
+                  470.8399658203125,
+                  531.9500122070312
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "8f49d4f7-ed62-5ae0-8ea4-348bbac94162",
+          "title": "Retrieval-augmented generation",
+          "source": {
+            "page": 3,
+            "heading": "WEEK 12"
+          },
+          "concepts": [
+            {
+              "id": "549351f6-e9e6-5156-a416-90e274d412b8",
+              "title": "RAG architecture and request flow",
+              "completed": false,
+              "source": {
+                "page": 3,
+                "bbox": [
+                  55.0,
+                  636.9500122070312,
+                  207.54998779296875,
+                  646.9500122070312
+                ]
+              }
+            },
+            {
+              "id": "6db4a2e0-cc74-5060-8906-18c5e00fcfa9",
+              "title": "Context assembly and context budgets",
+              "completed": false,
+              "source": {
+                "page": 3,
+                "bbox": [
+                  55.0,
+                  654.9500122070312,
+                  225.67001342773438,
+                  664.9500122070312
+                ]
+              }
+            },
+            {
+              "id": "c1b03f68-1179-5957-8370-51d5be98fd63",
+              "title": "Reranking and retrieval relevance",
+              "completed": false,
+              "source": {
+                "page": 3,
+                "bbox": [
+                  55.0,
+                  672.9500122070312,
+                  201.47999572753906,
+                  682.9500122070312
+                ]
+              }
+            },
+            {
+              "id": "4a2a0c21-b495-5db3-af88-3e1dc0e97186",
+              "title": "Grounding and source citations",
+              "completed": false,
+              "source": {
+                "page": 3,
+                "bbox": [
+                  315.0,
+                  636.9500122070312,
+                  451.9799499511719,
+                  646.9500122070312
+                ]
+              }
+            },
+            {
+              "id": "4bfbbb50-dbc2-5552-90d5-3a2bbd672308",
+              "title": "Unsupported queries and abstention",
+              "completed": false,
+              "source": {
+                "page": 3,
+                "bbox": [
+                  315.0,
+                  654.9500122070312,
+                  475.3799133300781,
+                  664.9500122070312
+                ]
+              }
+            },
+            {
+              "id": "872930cc-d0ae-5f7d-9b51-1119ef862007",
+              "title": "Retrieval and answer evaluation",
+              "completed": false,
+              "source": {
+                "page": 3,
+                "bbox": [
+                  315.0,
+                  672.9500122070312,
+                  454.9999084472656,
+                  682.9500122070312
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eb9698d2-29dc-508e-8e84-47759e169f8d",
+      "title": "Giving AI capabilities",
+      "source": {
+        "page": 4,
+        "heading": "STAGE 04  /  WEEKS 13-16"
+      },
+      "modules": [
+        {
+          "id": "6f84635d-fd3f-5551-9a37-02fde351caf8",
+          "title": "Tool & function calling",
+          "source": {
+            "page": 4,
+            "heading": "WEEK 13"
+          },
+          "concepts": [
+            {
+              "id": "820d9b0b-48ed-511a-b093-f4d5327d0a98",
+              "title": "Tool definitions and JSON schemas",
+              "completed": false,
+              "source": {
+                "page": 4,
+                "bbox": [
+                  55.0,
+                  183.9499969482422,
+                  210.14999389648438,
+                  193.9499969482422
+                ]
+              }
+            },
+            {
+              "id": "fb1f7a44-8392-5e1e-8ca8-2b1393bdf18d",
+              "title": "Tool selection and argument generation",
+              "completed": false,
+              "source": {
+                "page": 4,
+                "bbox": [
+                  55.0,
+                  201.9499969482422,
+                  229.52996826171875,
+                  211.9499969482422
+                ]
+              }
+            },
+            {
+              "id": "3ad9cbc3-ed24-51f4-9286-ef3a2c6b873b",
+              "title": "Argument validation and execution",
+              "completed": false,
+              "source": {
+                "page": 4,
+                "bbox": [
+                  55.0,
+                  219.9499969482422,
+                  208.5399932861328,
+                  229.9499969482422
+                ]
+              }
+            },
+            {
+              "id": "236b1d48-7f17-5df3-a235-88f34feaa587",
+              "title": "Tool result messages and execution loops",
+              "completed": false,
+              "source": {
+                "page": 4,
+                "bbox": [
+                  315.0,
+                  183.9499969482422,
+                  497.0699157714844,
+                  193.9499969482422
+                ]
+              }
+            },
+            {
+              "id": "730ccfe8-b5e1-5b50-b9d7-46d6723952be",
+              "title": "Tool failure handling",
+              "completed": false,
+              "source": {
+                "page": 4,
+                "bbox": [
+                  315.0,
+                  201.9499969482422,
+                  404.7399597167969,
+                  211.9499969482422
+                ]
+              }
+            },
+            {
+              "id": "34e7b677-5ee5-5e49-b982-48cf5ff9ecf8",
+              "title": "Bounded tool permissions",
+              "completed": false,
+              "source": {
+                "page": 4,
+                "bbox": [
+                  315.0,
+                  219.9499969482422,
+                  428.9899597167969,
+                  229.9499969482422
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "c75268cd-b84d-5ad9-8e8e-62670c2a9b80",
+          "title": "Conversation state & memory",
+          "source": {
+            "page": 4,
+            "heading": "WEEK 14"
+          },
+          "concepts": [
+            {
+              "id": "d4b5d63e-4581-5901-b94e-b7be9d189497",
+              "title": "Conversation history and message state",
+              "completed": false,
+              "source": {
+                "page": 4,
+                "bbox": [
+                  55.0,
+                  334.9499816894531,
+                  229.69000244140625,
+                  344.9499816894531
+                ]
+              }
+            },
+            {
+              "id": "c9e0aec1-5932-5736-a23d-724a1b5398cb",
+              "title": "Session persistence",
+              "completed": false,
+              "source": {
+                "page": 4,
+                "bbox": [
+                  55.0,
+                  352.9499816894531,
+                  140.6800079345703,
+                  362.9499816894531
+                ]
+              }
+            },
+            {
+              "id": "ac71b029-e071-5f6b-9f52-cd229e3168ff",
+              "title": "Short-term vs long-term memory",
+              "completed": false,
+              "source": {
+                "page": 4,
+                "bbox": [
+                  55.0,
+                  370.9499816894531,
+                  200.0199737548828,
+                  380.9499816894531
+                ]
+              }
+            },
+            {
+              "id": "58681ff4-bb0b-5dba-83a0-e301f53627a9",
+              "title": "Summarization and memory selection",
+              "completed": false,
+              "source": {
+                "page": 4,
+                "bbox": [
+                  315.0,
+                  334.9499816894531,
+                  479.5199890136719,
+                  344.9499816894531
+                ]
+              }
+            },
+            {
+              "id": "be869352-d733-5014-8251-3ab932c82164",
+              "title": "Context budgeting and retrieval",
+              "completed": false,
+              "source": {
+                "page": 4,
+                "bbox": [
+                  315.0,
+                  352.9499816894531,
+                  454.54998779296875,
+                  362.9499816894531
+                ]
+              }
+            },
+            {
+              "id": "61c3f37b-d06d-56be-a573-b4c62204a723",
+              "title": "User controls for stored memory",
+              "completed": false,
+              "source": {
+                "page": 4,
+                "bbox": [
+                  315.0,
+                  370.9499816894531,
+                  458.6100769042969,
+                  380.9499816894531
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "04798499-68fe-5dca-b27c-03596c081478",
+          "title": "Agents & workflows",
+          "source": {
+            "page": 4,
+            "heading": "WEEK 15"
+          },
+          "concepts": [
+            {
+              "id": "92cabc6a-cd3b-547f-9e2b-7450e5dae3fc",
+              "title": "Deterministic workflows vs agents",
+              "completed": false,
+              "source": {
+                "page": 4,
+                "bbox": [
+                  55.0,
+                  485.9499816894531,
+                  206.2100067138672,
+                  495.9499816894531
+                ]
+              }
+            },
+            {
+              "id": "e44998b2-bc32-5d77-842e-a0c1ac88369d",
+              "title": "LangChain fundamentals",
+              "completed": false,
+              "source": {
+                "page": 4,
+                "bbox": [
+                  55.0,
+                  503.9499816894531,
+                  163.24000549316406,
+                  513.949951171875
+                ]
+              }
+            },
+            {
+              "id": "5fdad02f-7cb0-51c6-84b4-2cdc835d01a8",
+              "title": "LangGraph nodes, edges and state",
+              "completed": false,
+              "source": {
+                "page": 4,
+                "bbox": [
+                  55.0,
+                  521.9500122070312,
+                  205.5699920654297,
+                  531.9500122070312
+                ]
+              }
+            },
+            {
+              "id": "48729fb9-0c0c-5813-a960-a41e3c3d2996",
+              "title": "Conditional routing and state transitions",
+              "completed": false,
+              "source": {
+                "page": 4,
+                "bbox": [
+                  315.0,
+                  485.9499816894531,
+                  491.389892578125,
+                  495.9499816894531
+                ]
+              }
+            },
+            {
+              "id": "a6741586-f5ef-5a62-9faf-e20465e53dfb",
+              "title": "Retries and failure recovery",
+              "completed": false,
+              "source": {
+                "page": 4,
+                "bbox": [
+                  315.0,
+                  503.9499816894531,
+                  435.9700012207031,
+                  513.949951171875
+                ]
+              }
+            },
+            {
+              "id": "58f945b5-4284-5dbf-a365-327bf869c42c",
+              "title": "Stopping conditions and bounded loops",
+              "completed": false,
+              "source": {
+                "page": 4,
+                "bbox": [
+                  315.0,
+                  521.9500122070312,
+                  488.6299133300781,
+                  531.9500122070312
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "af03cbf2-4ca0-5828-abc3-ad4762cf2777",
+          "title": "MCP & external integrations",
+          "source": {
+            "page": 4,
+            "heading": "WEEK 16"
+          },
+          "concepts": [
+            {
+              "id": "c7b01a38-ab67-5822-9c70-03f8e365723f",
+              "title": "Model Context Protocol architecture",
+              "completed": false,
+              "source": {
+                "page": 4,
+                "bbox": [
+                  55.0,
+                  636.9500122070312,
+                  216.74996948242188,
+                  646.9500122070312
+                ]
+              }
+            },
+            {
+              "id": "169c3b9c-55fe-5464-9a0f-ff7aa4c859c2",
+              "title": "MCP clients and servers",
+              "completed": false,
+              "source": {
+                "page": 4,
+                "bbox": [
+                  55.0,
+                  654.9500122070312,
+                  160.79000854492188,
+                  664.9500122070312
+                ]
+              }
+            },
+            {
+              "id": "c26b82f9-9387-5823-9dbc-4bb298aad26f",
+              "title": "Tools, resources and prompts",
+              "completed": false,
+              "source": {
+                "page": 4,
+                "bbox": [
+                  55.0,
+                  672.9500122070312,
+                  184.25,
+                  682.9500122070312
+                ]
+              }
+            },
+            {
+              "id": "972b5089-06c4-5dc9-99e6-58144710b686",
+              "title": "External service integration",
+              "completed": false,
+              "source": {
+                "page": 4,
+                "bbox": [
+                  315.0,
+                  636.9500122070312,
+                  435.0699768066406,
+                  646.9500122070312
+                ]
+              }
+            },
+            {
+              "id": "dc761501-f1af-5d24-9949-b75c0a03f192",
+              "title": "Permissions and human approval",
+              "completed": false,
+              "source": {
+                "page": 4,
+                "bbox": [
+                  315.0,
+                  654.9500122070312,
+                  458.9599304199219,
+                  664.9500122070312
+                ]
+              }
+            },
+            {
+              "id": "c4691ec3-f461-54a0-aa32-cee477456150",
+              "title": "Audit trails and action boundaries",
+              "completed": false,
+              "source": {
+                "page": 4,
+                "bbox": [
+                  315.0,
+                  672.9500122070312,
+                  462.2599182128906,
+                  682.9500122070312
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "57daab40-9afe-5659-b8f8-5048f0537f6d",
+      "title": "Production AI engineering",
+      "source": {
+        "page": 5,
+        "heading": "STAGE 05  /  WEEKS 17-20"
+      },
+      "modules": [
+        {
+          "id": "f3097d46-1ed0-58d4-94ce-f8b6cb79f311",
+          "title": "Testing & evaluations",
+          "source": {
+            "page": 5,
+            "heading": "WEEK 17"
+          },
+          "concepts": [
+            {
+              "id": "dfb0e588-1c53-509d-9bd5-2d579ef503ca",
+              "title": "Pytest and test fixtures",
+              "completed": false,
+              "source": {
+                "page": 5,
+                "bbox": [
+                  55.0,
+                  183.9499969482422,
+                  156.88999938964844,
+                  193.9499969482422
+                ]
+              }
+            },
+            {
+              "id": "8dad94e6-b726-5222-b5b9-836c9e2d061b",
+              "title": "Unit and integration tests",
+              "completed": false,
+              "source": {
+                "page": 5,
+                "bbox": [
+                  55.0,
+                  201.9499969482422,
+                  166.7799835205078,
+                  211.9499969482422
+                ]
+              }
+            },
+            {
+              "id": "5bd778f6-b1ff-519f-b519-a7050b7ae86a",
+              "title": "Evaluation datasets and test cases",
+              "completed": false,
+              "source": {
+                "page": 5,
+                "bbox": [
+                  55.0,
+                  219.9499969482422,
+                  204.58999633789062,
+                  229.9499969482422
+                ]
+              }
+            },
+            {
+              "id": "e8d6e234-7a26-50b3-a919-373a346bdda7",
+              "title": "Hallucinations and groundedness",
+              "completed": false,
+              "source": {
+                "page": 5,
+                "bbox": [
+                  55.0,
+                  237.9499969482422,
+                  200.1500244140625,
+                  247.9499969482422
+                ]
+              }
+            },
+            {
+              "id": "ecbf0eb7-1840-5ba1-bdec-63df337fda9d",
+              "title": "Regression testing and prompt comparison",
+              "completed": false,
+              "source": {
+                "page": 5,
+                "bbox": [
+                  315.0,
+                  183.9499969482422,
+                  502.5699768066406,
+                  193.9499969482422
+                ]
+              }
+            },
+            {
+              "id": "d2225724-7e15-56b7-83d4-3f2fdccb61cf",
+              "title": "Failure analysis and quality metrics",
+              "completed": false,
+              "source": {
+                "page": 5,
+                "bbox": [
+                  315.0,
+                  201.9499969482422,
+                  467.2898864746094,
+                  211.9499969482422
+                ]
+              }
+            },
+            {
+              "id": "74bb12f3-d369-5b7a-9355-ac4ecc014ee5",
+              "title": "Agent evals: tool-selection correctness, task completion and multi-step trajectory checks",
+              "completed": false,
+              "source": {
+                "page": 5,
+                "bbox": [
+                  315.0,
+                  219.9499969482422,
+                  507.7999267578125,
+                  241.9499969482422
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "6f7c8b55-1184-513d-bd34-d9681108d12b",
+          "title": "Security & privacy",
+          "source": {
+            "page": 5,
+            "heading": "WEEK 18"
+          },
+          "concepts": [
+            {
+              "id": "b7d8a357-6ca4-54bb-b397-1036d72fa22b",
+              "title": "Authentication and authorization",
+              "completed": false,
+              "source": {
+                "page": 5,
+                "bbox": [
+                  55.0,
+                  334.9499816894531,
+                  199.7899932861328,
+                  344.9499816894531
+                ]
+              }
+            },
+            {
+              "id": "5343d088-c916-51eb-bb88-c1ba8f424a17",
+              "title": "Secret management",
+              "completed": false,
+              "source": {
+                "page": 5,
+                "bbox": [
+                  55.0,
+                  352.9499816894531,
+                  142.47000122070312,
+                  362.9499816894531
+                ]
+              }
+            },
+            {
+              "id": "7aa466da-83d0-57f0-80a5-7c2952ea5f62",
+              "title": "Prompt injection and untrusted inputs",
+              "completed": false,
+              "source": {
+                "page": 5,
+                "bbox": [
+                  55.0,
+                  370.9499816894531,
+                  221.6800079345703,
+                  380.9499816894531
+                ]
+              }
+            },
+            {
+              "id": "563e5cb7-06d3-5be7-8f82-f6a9bb408fd0",
+              "title": "Access controls and least privilege",
+              "completed": false,
+              "source": {
+                "page": 5,
+                "bbox": [
+                  315.0,
+                  334.9499816894531,
+                  465.1399230957031,
+                  344.9499816894531
+                ]
+              }
+            },
+            {
+              "id": "80942447-59b2-5b27-a42b-b818c729b373",
+              "title": "Data minimization and privacy",
+              "completed": false,
+              "source": {
+                "page": 5,
+                "bbox": [
+                  315.0,
+                  352.9499816894531,
+                  447.6599426269531,
+                  362.9499816894531
+                ]
+              }
+            },
+            {
+              "id": "26e028bc-029d-5e7e-9ccc-4c4c5b535e48",
+              "title": "Threat modeling and security testing",
+              "completed": false,
+              "source": {
+                "page": 5,
+                "bbox": [
+                  315.0,
+                  370.9499816894531,
+                  475.4099426269531,
+                  380.9499816894531
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "c58652e0-8b44-55bf-aada-d760f982b801",
+          "title": "Deployment & reliability",
+          "source": {
+            "page": 5,
+            "heading": "WEEK 19"
+          },
+          "concepts": [
+            {
+              "id": "8295b870-2c0b-5d38-ba17-08314cf66e7d",
+              "title": "Dockerfiles, image builds and runtime configuration",
+              "completed": false,
+              "source": {
+                "page": 5,
+                "bbox": [
+                  55.0,
+                  485.9499816894531,
+                  280.97998046875,
+                  495.9499816894531
+                ]
+              }
+            },
+            {
+              "id": "01aefce7-ce59-5e0a-a7af-2389a71c573b",
+              "title": "CI/CD and GitHub Actions",
+              "completed": false,
+              "source": {
+                "page": 5,
+                "bbox": [
+                  55.0,
+                  503.9499816894531,
+                  172.36000061035156,
+                  513.949951171875
+                ]
+              }
+            },
+            {
+              "id": "287ff461-3bd8-50dc-ac86-de02a1b219f8",
+              "title": "AWS: ECR, ECS on Fargate, IAM and service configuration",
+              "completed": false,
+              "source": {
+                "page": 5,
+                "bbox": [
+                  55.0,
+                  521.9500122070312,
+                  249.5800018310547,
+                  543.9500122070312
+                ]
+              }
+            },
+            {
+              "id": "6cd8e0fb-7d51-5ae5-afe6-89aa103be487",
+              "title": "Health checks and service reliability",
+              "completed": false,
+              "source": {
+                "page": 5,
+                "bbox": [
+                  55.0,
+                  551.9500122070312,
+                  211.66998291015625,
+                  561.9500122070312
+                ]
+              }
+            },
+            {
+              "id": "caebbc02-76f3-54b4-a7ea-f1aa2b42595e",
+              "title": "Caching and rate limiting",
+              "completed": false,
+              "source": {
+                "page": 5,
+                "bbox": [
+                  315.0,
+                  485.9499816894531,
+                  423.6599426269531,
+                  495.9499816894531
+                ]
+              }
+            },
+            {
+              "id": "97537020-072e-53f3-a720-e12b0a19b391",
+              "title": "Retries and exponential backoff",
+              "completed": false,
+              "source": {
+                "page": 5,
+                "bbox": [
+                  315.0,
+                  503.9499816894531,
+                  454.03997802734375,
+                  513.949951171875
+                ]
+              }
+            },
+            {
+              "id": "03f0e4d3-0ba7-5b30-bf31-959711bb15ee",
+              "title": "Background jobs and task queues (ingestion, agent runs)",
+              "completed": false,
+              "source": {
+                "page": 5,
+                "bbox": [
+                  315.0,
+                  521.9500122070312,
+                  536.2899780273438,
+                  543.9500122070312
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "a837362c-d367-57ad-8928-d83a1d70f4c8",
+          "title": "Observability & optimization",
+          "source": {
+            "page": 5,
+            "heading": "WEEK 20"
+          },
+          "concepts": [
+            {
+              "id": "f94cad7d-2109-5d6e-b21e-27161a3e2440",
+              "title": "Logging, tracing and metrics",
+              "completed": false,
+              "source": {
+                "page": 5,
+                "bbox": [
+                  55.0,
+                  636.9500122070312,
+                  177.89996337890625,
+                  646.9500122070312
+                ]
+              }
+            },
+            {
+              "id": "608a7e05-3688-597e-8585-4517f288c0c2",
+              "title": "Latency and token usage",
+              "completed": false,
+              "source": {
+                "page": 5,
+                "bbox": [
+                  55.0,
+                  654.9500122070312,
+                  163.88999938964844,
+                  664.9500122070312
+                ]
+              }
+            },
+            {
+              "id": "1cf32198-f5d5-55b8-98a1-10e8b2b0ac57",
+              "title": "Cost budgets and resource limits",
+              "completed": false,
+              "source": {
+                "page": 5,
+                "bbox": [
+                  55.0,
+                  672.9500122070312,
+                  198.3499755859375,
+                  682.9500122070312
+                ]
+              }
+            },
+            {
+              "id": "49362710-0896-5cd9-bd00-ba237bce0152",
+              "title": "Model selection and quality trade-offs",
+              "completed": false,
+              "source": {
+                "page": 5,
+                "bbox": [
+                  55.0,
+                  690.9500122070312,
+                  222.33998107910156,
+                  700.9500122070312
+                ]
+              }
+            },
+            {
+              "id": "be4d93b7-84a2-5820-8f3a-e7c36bbf6c7d",
+              "title": "Performance bottleneck analysis",
+              "completed": false,
+              "source": {
+                "page": 5,
+                "bbox": [
+                  315.0,
+                  636.9500122070312,
+                  457.6199645996094,
+                  646.9500122070312
+                ]
+              }
+            },
+            {
+              "id": "9399a36a-7885-5a75-8419-ab2ae27b00e8",
+              "title": "Optional: fine-tuning and LoRA",
+              "completed": false,
+              "source": {
+                "page": 5,
+                "bbox": [
+                  315.0,
+                  654.9500122070312,
+                  451.7899169921875,
+                  664.9500122070312
+                ]
+              }
+            },
+            {
+              "id": "b465cb64-f09d-5e89-93d9-d0d5a826b269",
+              "title": "Prompt caching and context engineering",
+              "completed": false,
+              "source": {
+                "page": 5,
+                "bbox": [
+                  315.0,
+                  672.9500122070312,
+                  492.3199768066406,
+                  682.9500122070312
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dcd4295c-78ca-5697-9a78-40c177f8e9ea",
+      "title": "Full-stack AI & career readiness",
+      "source": {
+        "page": 6,
+        "heading": "STAGE 06  /  WEEKS 21-24"
+      },
+      "modules": [
+        {
+          "id": "86d73d68-3aae-5891-ac94-db938a5c9bec",
+          "title": "AI system design",
+          "source": {
+            "page": 6,
+            "heading": "WEEK 21"
+          },
+          "concepts": [
+            {
+              "id": "5fa4034a-b86c-5be2-b7cf-5f8f41723b6c",
+              "title": "Functional and nonfunctional requirements",
+              "completed": false,
+              "source": {
+                "page": 6,
+                "bbox": [
+                  55.0,
+                  183.9499969482422,
+                  244.2799835205078,
+                  193.9499969482422
+                ]
+              }
+            },
+            {
+              "id": "82ba846b-2d3b-5ce8-98f3-1001ae6105c7",
+              "title": "System architecture and service boundaries",
+              "completed": false,
+              "source": {
+                "page": 6,
+                "bbox": [
+                  55.0,
+                  201.9499969482422,
+                  246.04000854492188,
+                  211.9499969482422
+                ]
+              }
+            },
+            {
+              "id": "a7809505-b1d7-5d4a-9efb-a7bc047e52e3",
+              "title": "Data flow and storage decisions",
+              "completed": false,
+              "source": {
+                "page": 6,
+                "bbox": [
+                  55.0,
+                  219.9499969482422,
+                  194.97998046875,
+                  229.9499969482422
+                ]
+              }
+            },
+            {
+              "id": "dc76a5ca-33d5-5d64-bbad-a29d6407009f",
+              "title": "Model, retrieval and tool selection",
+              "completed": false,
+              "source": {
+                "page": 6,
+                "bbox": [
+                  315.0,
+                  183.9499969482422,
+                  464.7399597167969,
+                  193.9499969482422
+                ]
+              }
+            },
+            {
+              "id": "fa60b309-35b1-52b7-a87d-1702fd800a86",
+              "title": "Failure modes and resilience",
+              "completed": false,
+              "source": {
+                "page": 6,
+                "bbox": [
+                  315.0,
+                  201.9499969482422,
+                  439.1599426269531,
+                  211.9499969482422
+                ]
+              }
+            },
+            {
+              "id": "5fe902f6-97b3-5456-895a-3836cc46f058",
+              "title": "Scalability and architectural trade-offs",
+              "completed": false,
+              "source": {
+                "page": 6,
+                "bbox": [
+                  315.0,
+                  219.9499969482422,
+                  481.8299560546875,
+                  229.9499969482422
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "ef8c90a1-59fd-5da5-959c-8e882588169d",
+          "title": "Full-stack AI integration",
+          "source": {
+            "page": 6,
+            "heading": "WEEK 22"
+          },
+          "concepts": [
+            {
+              "id": "a36a5e67-d6d6-5d80-af55-eb021f69ad05",
+              "title": "React-to-backend communication",
+              "completed": false,
+              "source": {
+                "page": 6,
+                "bbox": [
+                  55.0,
+                  334.9499816894531,
+                  203.49996948242188,
+                  344.9499816894531
+                ]
+              }
+            },
+            {
+              "id": "0af68383-104a-5edc-afd0-2658248e5e0e",
+              "title": "Model, retrieval and tool integration",
+              "completed": false,
+              "source": {
+                "page": 6,
+                "bbox": [
+                  55.0,
+                  352.9499816894531,
+                  213.36996459960938,
+                  362.9499816894531
+                ]
+              }
+            },
+            {
+              "id": "944d0a02-6e56-5a80-81ab-39602a960ce3",
+              "title": "State and asynchronous interactions",
+              "completed": false,
+              "source": {
+                "page": 6,
+                "bbox": [
+                  55.0,
+                  370.9499816894531,
+                  214.36997985839844,
+                  380.9499816894531
+                ]
+              }
+            },
+            {
+              "id": "eb4d25c8-f0e3-5792-b6bb-47a2e5417d56",
+              "title": "Input and output validation",
+              "completed": false,
+              "source": {
+                "page": 6,
+                "bbox": [
+                  55.0,
+                  388.9499816894531,
+                  174.30999755859375,
+                  398.9499816894531
+                ]
+              }
+            },
+            {
+              "id": "58a48d69-93d7-5817-92b0-e1c94e333bad",
+              "title": "End-to-end application architecture",
+              "completed": false,
+              "source": {
+                "page": 6,
+                "bbox": [
+                  315.0,
+                  334.9499816894531,
+                  471.2899475097656,
+                  344.9499816894531
+                ]
+              }
+            },
+            {
+              "id": "d32b1a8c-6df2-5286-9fe9-038dbcbcb9a7",
+              "title": "End-to-end testing and success criteria",
+              "completed": false,
+              "source": {
+                "page": 6,
+                "bbox": [
+                  315.0,
+                  352.9499816894531,
+                  485.58990478515625,
+                  362.9499816894531
+                ]
+              }
+            },
+            {
+              "id": "8949fb5c-4440-524d-a8a4-f4220b9afcb5",
+              "title": "Rendering streamed responses in React",
+              "completed": false,
+              "source": {
+                "page": 6,
+                "bbox": [
+                  315.0,
+                  370.9499816894531,
+                  487.909912109375,
+                  380.9499816894531
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "bba43620-9f7e-5459-8037-251554258f8f",
+          "title": "Refinement & documentation",
+          "source": {
+            "page": 6,
+            "heading": "WEEK 23"
+          },
+          "concepts": [
+            {
+              "id": "7694c840-ba6d-53b2-bf92-81671c95fd13",
+              "title": "Application performance and profiling",
+              "completed": false,
+              "source": {
+                "page": 6,
+                "bbox": [
+                  55.0,
+                  485.9499816894531,
+                  221.12998962402344,
+                  495.9499816894531
+                ]
+              }
+            },
+            {
+              "id": "bf6ca258-65a6-50e9-a1de-256e40e5b2d6",
+              "title": "Accessibility and usable AI interfaces",
+              "completed": false,
+              "source": {
+                "page": 6,
+                "bbox": [
+                  55.0,
+                  503.9499816894531,
+                  216.62001037597656,
+                  513.949951171875
+                ]
+              }
+            },
+            {
+              "id": "47920da4-acb7-5db9-ab73-f72c8add7c61",
+              "title": "Evaluation and quality assurance",
+              "completed": false,
+              "source": {
+                "page": 6,
+                "bbox": [
+                  55.0,
+                  521.9500122070312,
+                  198.00999450683594,
+                  531.9500122070312
+                ]
+              }
+            },
+            {
+              "id": "e922ad1e-0d26-52a0-9579-77d6da5955b6",
+              "title": "Technical documentation and README files",
+              "completed": false,
+              "source": {
+                "page": 6,
+                "bbox": [
+                  315.0,
+                  485.9499816894531,
+                  508.9299011230469,
+                  495.9499816894531
+                ]
+              }
+            },
+            {
+              "id": "0df8918f-7129-5740-9e8f-f92b80979c8f",
+              "title": "Architecture diagrams and limitations",
+              "completed": false,
+              "source": {
+                "page": 6,
+                "bbox": [
+                  315.0,
+                  503.9499816894531,
+                  478.5999450683594,
+                  513.949951171875
+                ]
+              }
+            },
+            {
+              "id": "36b2d125-ecf0-5fce-bcb1-8bf955287ca9",
+              "title": "Product case study structure",
+              "completed": false,
+              "source": {
+                "page": 6,
+                "bbox": [
+                  315.0,
+                  521.9500122070312,
+                  441.1799621582031,
+                  531.9500122070312
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "aec90d56-4b44-566f-b528-13844650e94a",
+          "title": "Technical interview concepts",
+          "source": {
+            "page": 6,
+            "heading": "WEEK 24"
+          },
+          "concepts": [
+            {
+              "id": "28947e06-3aa3-5ae5-b46d-25537c5938a1",
+              "title": "SQL queries and joins",
+              "completed": false,
+              "source": {
+                "page": 6,
+                "bbox": [
+                  55.0,
+                  636.9500122070312,
+                  149.89999389648438,
+                  646.9500122070312
+                ]
+              }
+            },
+            {
+              "id": "3ab65d93-3706-56a3-a8e9-e167642e8332",
+              "title": "Practical coding and problem solving",
+              "completed": false,
+              "source": {
+                "page": 6,
+                "bbox": [
+                  55.0,
+                  654.9500122070312,
+                  215.20999145507812,
+                  664.9500122070312
+                ]
+              }
+            },
+            {
+              "id": "0b2bfb93-f5e8-5bc9-a1be-6e495c92f1ae",
+              "title": "AI system design questions",
+              "completed": false,
+              "source": {
+                "page": 6,
+                "bbox": [
+                  55.0,
+                  672.9500122070312,
+                  173.9199981689453,
+                  682.9500122070312
+                ]
+              }
+            },
+            {
+              "id": "b663999b-09be-5253-957a-0dc3e4cbd4c5",
+              "title": "Model and retrieval trade-offs",
+              "completed": false,
+              "source": {
+                "page": 6,
+                "bbox": [
+                  315.0,
+                  636.9500122070312,
+                  447.1700439453125,
+                  646.9500122070312
+                ]
+              }
+            },
+            {
+              "id": "7ac5083a-ba19-5014-9771-e7ae863c83df",
+              "title": "Explaining architecture and evaluations",
+              "completed": false,
+              "source": {
+                "page": 6,
+                "bbox": [
+                  315.0,
+                  654.9500122070312,
+                  486.68988037109375,
+                  664.9500122070312
+                ]
+              }
+            },
+            {
+              "id": "6e8cfaa1-9dde-5b4b-85db-538b0c7e1fee",
+              "title": "Technical project communication",
+              "completed": false,
+              "source": {
+                "page": 6,
+                "bbox": [
+                  315.0,
+                  672.9500122070312,
+                  460.18994140625,
+                  682.9500122070312
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sourceReferencePages": [
+    {
+      "page": 7,
+      "text": "AI ENGINEERING  /  CONCEPT SYLLABUS\nV3.1  /  24 WEEKS\nREVISION LOG\n07 / 07\nV3.0  /  V3.1\nRevision log\nEight requested updates; all original concepts retained or consolidated.\n01  /  WEEK 19\nBackground jobs and task queues\nAdded long-running work, specifically document ingestion and agent runs.\n02  /  WEEK 20\nPrompt caching and context engineering\nAdded as one checklist item alongside cost, latency and optimization.\n03  /  WEEK 02\nMultimodal inputs\nAdded images, PDF pages as images, and voice inputs to LLM integration.\n04  /  WEEK 17\nAgent evaluation\nAdded tool-selection correctness, task completion and multi-step trajectory checks.\n05  /  WEEK 22\nReact streaming\nAdded rendering streamed responses in React; Week 4 retains streaming\nfundamentals.\n06  /  WEEK 19\nNamed cloud deployment: AWS\nReplaced generic cloud deployment with ECR, ECS on Fargate, IAM and service\nconfiguration.\n07  /  WEEKS 04 & 17\nEvaluation sequencing\nAdded small eval sets and pass/fail test cases in Week 4. Kept deeper evaluations in\nWeek 17.\n08  /  WEEKS 03 & 19\nDocker sequencing\nMoved images and containers to Week 3, before pgvector. Week 19 now covers\nDockerfiles, image builds and runtime configuration.\nUNCHANGED\nSix stages, 24 weeks, 6–7 checklist items per week; raw tool calling precedes frameworks; ML stays exposure-level;\nfine-tuning and LoRA remain optional. No projects, schedules or dates added.\n"
+    }
+  ]
+}

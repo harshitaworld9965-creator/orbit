@@ -1,0 +1,2351 @@
+{
+  "schemaVersion": 1,
+  "id": "5f04dcd0-162e-5ea7-ab55-ca2287a9b1b2",
+  "key": "design-engineering",
+  "title": "Design Engineering",
+  "version": "V1.0",
+  "source": {
+    "filename": "Design_Engineering_Concept_Syllabus_V1.0.pdf",
+    "sha256": "88b03ba3395bcdefae6a96220a5ca513f5b6ffcc4832f6b07595c15dc302e7c1"
+  },
+  "stages": [
+    {
+      "id": "ba53745a-8783-5e00-ba34-154aaa0ec2ab",
+      "title": "Visual design & art direction",
+      "source": {
+        "page": 2,
+        "heading": "STAGE 01   /   WEEKS 01–04"
+      },
+      "modules": [
+        {
+          "id": "1f1714c4-7ff7-5410-9932-d6ad3865a05a",
+          "title": "Advanced typography",
+          "source": {
+            "page": 2,
+            "heading": "WEEK 01"
+          },
+          "concepts": [
+            {
+              "id": "9b3e95ad-a47f-5d6b-ab3f-2c9eb423a036",
+              "title": "Type anatomy and font classification",
+              "completed": false,
+              "source": {
+                "page": 2,
+                "bbox": [
+                  68.0,
+                  179.3524932861328,
+                  220.89300537109375,
+                  188.8524932861328
+                ]
+              }
+            },
+            {
+              "id": "fbf415f2-3c20-516e-acd2-73efe582ebb7",
+              "title": "Typographic hierarchy and modular scales",
+              "completed": false,
+              "source": {
+                "page": 2,
+                "bbox": [
+                  68.0,
+                  202.3524932861328,
+                  242.84750366210938,
+                  211.8524932861328
+                ]
+              }
+            },
+            {
+              "id": "899ddbc5-2680-52e3-a8e4-1bc6e459502c",
+              "title": "Font pairing and typographic contrast",
+              "completed": false,
+              "source": {
+                "page": 2,
+                "bbox": [
+                  68.0,
+                  225.3524932861328,
+                  224.7975311279297,
+                  234.8524932861328
+                ]
+              }
+            },
+            {
+              "id": "ca03556b-12c9-5927-a556-61abf7ed215b",
+              "title": "Kerning, tracking and leading",
+              "completed": false,
+              "source": {
+                "page": 2,
+                "bbox": [
+                  318.0,
+                  179.3524932861328,
+                  438.6879577636719,
+                  188.8524932861328
+                ]
+              }
+            },
+            {
+              "id": "c1cef4b0-747c-50f4-91e7-32079afac27d",
+              "title": "Variable fonts and fluid typography",
+              "completed": false,
+              "source": {
+                "page": 2,
+                "bbox": [
+                  318.0,
+                  202.3524932861328,
+                  464.96502685546875,
+                  211.8524932861328
+                ]
+              }
+            },
+            {
+              "id": "d0b196c8-9ef9-5f11-9bab-b235de94ac19",
+              "title": "Editorial and experimental typography",
+              "completed": false,
+              "source": {
+                "page": 2,
+                "bbox": [
+                  318.0,
+                  225.3524932861328,
+                  477.2485046386719,
+                  234.8524932861328
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "2b0cfe99-58d3-5bdc-8300-e137e5de1f29",
+          "title": "Composition and layout",
+          "source": {
+            "page": 2,
+            "heading": "WEEK 02"
+          },
+          "concepts": [
+            {
+              "id": "8db9caae-b73f-58f5-bbad-8f9a104b63b6",
+              "title": "Visual hierarchy and focal points",
+              "completed": false,
+              "source": {
+                "page": 2,
+                "bbox": [
+                  68.0,
+                  320.3525085449219,
+                  203.18502807617188,
+                  329.8525085449219
+                ]
+              }
+            },
+            {
+              "id": "1689ce2b-f955-5f15-9498-1871edc3e8c9",
+              "title": "Editorial grid systems",
+              "completed": false,
+              "source": {
+                "page": 2,
+                "bbox": [
+                  68.0,
+                  343.35247802734375,
+                  156.93898010253906,
+                  352.85247802734375
+                ]
+              }
+            },
+            {
+              "id": "4553c90d-54a6-50ee-b79e-3c1b90df310e",
+              "title": "Asymmetrical composition",
+              "completed": false,
+              "source": {
+                "page": 2,
+                "bbox": [
+                  68.0,
+                  366.35247802734375,
+                  178.41848754882812,
+                  375.85247802734375
+                ]
+              }
+            },
+            {
+              "id": "341c009a-4070-5f1c-8e0e-5081520a09ad",
+              "title": "Optical alignment and visual balance",
+              "completed": false,
+              "source": {
+                "page": 2,
+                "bbox": [
+                  318.0,
+                  320.3525085449219,
+                  469.657958984375,
+                  329.8525085449219
+                ]
+              }
+            },
+            {
+              "id": "33d5e5ef-4a71-57cd-b36f-820dd8e33c0a",
+              "title": "Negative space and visual rhythm",
+              "completed": false,
+              "source": {
+                "page": 2,
+                "bbox": [
+                  318.0,
+                  343.35247802734375,
+                  458.08697509765625,
+                  352.85247802734375
+                ]
+              }
+            },
+            {
+              "id": "7e2e3205-f92a-59b9-a9c8-dadff586d787",
+              "title": "Responsive composition strategies",
+              "completed": false,
+              "source": {
+                "page": 2,
+                "bbox": [
+                  318.0,
+                  366.35247802734375,
+                  461.9914855957031,
+                  375.85247802734375
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "81fed6c3-2f00-5eec-8f7b-fb292748f9b7",
+          "title": "Colour and visual language",
+          "source": {
+            "page": 2,
+            "heading": "WEEK 03"
+          },
+          "concepts": [
+            {
+              "id": "953c63f9-f37c-5909-a799-1770860efebb",
+              "title": "Colour relationships and perception",
+              "completed": false,
+              "source": {
+                "page": 2,
+                "bbox": [
+                  68.0,
+                  461.35247802734375,
+                  216.7794952392578,
+                  470.85247802734375
+                ]
+              }
+            },
+            {
+              "id": "8d60b4b9-1b02-58c7-b876-b175d4abb97d",
+              "title": "HSL, OKLCH and perceptual colour spaces",
+              "completed": false,
+              "source": {
+                "page": 2,
+                "bbox": [
+                  68.0,
+                  484.35247802734375,
+                  245.86856079101562,
+                  493.85247802734375
+                ]
+              }
+            },
+            {
+              "id": "42543d1b-58a1-5e61-bed4-711676a9f18d",
+              "title": "Building sophisticated colour palettes",
+              "completed": false,
+              "source": {
+                "page": 2,
+                "bbox": [
+                  68.0,
+                  507.3525085449219,
+                  223.90457153320312,
+                  516.8524780273438
+                ]
+              }
+            },
+            {
+              "id": "1bc8925c-6747-5b3a-a19e-2fe12e1ffa05",
+              "title": "Contrast, accessibility and legibility",
+              "completed": false,
+              "source": {
+                "page": 2,
+                "bbox": [
+                  318.0,
+                  461.35247802734375,
+                  463.6159973144531,
+                  470.85247802734375
+                ]
+              }
+            },
+            {
+              "id": "0b137c01-41c0-5701-bc90-7be179c4fd42",
+              "title": "Gradients, textures and depth",
+              "completed": false,
+              "source": {
+                "page": 2,
+                "bbox": [
+                  318.0,
+                  484.35247802734375,
+                  442.19342041015625,
+                  493.85247802734375
+                ]
+              }
+            },
+            {
+              "id": "6f58d83a-13ec-5cfc-b828-1e2ef2a0ca18",
+              "title": "Colour as a storytelling mechanism",
+              "completed": false,
+              "source": {
+                "page": 2,
+                "bbox": [
+                  318.0,
+                  507.3525085449219,
+                  463.0175476074219,
+                  516.8524780273438
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "866819e3-e7a4-592b-9efd-f0676b33f01f",
+          "title": "Art direction and visual storytelling",
+          "source": {
+            "page": 2,
+            "heading": "WEEK 04"
+          },
+          "concepts": [
+            {
+              "id": "d27c4349-b761-53df-9669-c225bc794647",
+              "title": "Concept development and visual research",
+              "completed": false,
+              "source": {
+                "page": 2,
+                "bbox": [
+                  68.0,
+                  602.3524780273438,
+                  242.3440399169922,
+                  611.8524780273438
+                ]
+              }
+            },
+            {
+              "id": "83662118-781c-5bfa-bd8e-015e6d864306",
+              "title": "Moodboards and visual references",
+              "completed": false,
+              "source": {
+                "page": 2,
+                "bbox": [
+                  68.0,
+                  625.3524780273438,
+                  211.70652770996094,
+                  634.8524780273438
+                ]
+              }
+            },
+            {
+              "id": "a623a58a-9579-505d-9e8b-3765e2f54a76",
+              "title": "Brand personality and visual identity",
+              "completed": false,
+              "source": {
+                "page": 2,
+                "bbox": [
+                  68.0,
+                  648.3524780273438,
+                  219.65805053710938,
+                  657.8524780273438
+                ]
+              }
+            },
+            {
+              "id": "4366d624-462f-5fdf-9966-1df8a0b15c18",
+              "title": "Photography and image treatment",
+              "completed": false,
+              "source": {
+                "page": 2,
+                "bbox": [
+                  318.0,
+                  602.3524780273438,
+                  460.822998046875,
+                  611.8524780273438
+                ]
+              }
+            },
+            {
+              "id": "eb6d7eda-a330-5151-8ee0-9af6e6598fc7",
+              "title": "Narrative-driven web experiences",
+              "completed": false,
+              "source": {
+                "page": 2,
+                "bbox": [
+                  318.0,
+                  625.3524780273438,
+                  459.5214538574219,
+                  634.8524780273438
+                ]
+              }
+            },
+            {
+              "id": "b81ce129-be55-56fa-aa43-f88357865841",
+              "title": "Design critique and visual refinement",
+              "completed": false,
+              "source": {
+                "page": 2,
+                "bbox": [
+                  318.0,
+                  648.3524780273438,
+                  473.0684509277344,
+                  657.8524780273438
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "description": "Develop the ability to create compelling designs independently.",
+      "optionalProjectSourceText": "PROPOSED STAGE PROJECT\nTYPE / UNHINGED\nAn experimental digital magazine exploring typography, composition and art direction."
+    },
+    {
+      "id": "1d11e00a-accf-593d-a041-f28583c33aab",
+      "title": "Product design & design systems",
+      "source": {
+        "page": 3,
+        "heading": "STAGE 02   /   WEEKS 05–08"
+      },
+      "modules": [
+        {
+          "id": "7c155898-8662-5c01-98f4-b192943cf572",
+          "title": "Advanced Figma",
+          "source": {
+            "page": 3,
+            "heading": "WEEK 05"
+          },
+          "concepts": [
+            {
+              "id": "f210524c-d1fe-5ae5-8ad3-316cd5274743",
+              "title": "Advanced Auto Layout",
+              "completed": false,
+              "source": {
+                "page": 3,
+                "bbox": [
+                  68.0,
+                  179.3524932861328,
+                  163.55101013183594,
+                  188.8524932861328
+                ]
+              }
+            },
+            {
+              "id": "4f44ccb0-016d-5458-9210-2b0ebceccad6",
+              "title": "Components and variants",
+              "completed": false,
+              "source": {
+                "page": 3,
+                "bbox": [
+                  68.0,
+                  202.3524932861328,
+                  174.5235137939453,
+                  211.8524932861328
+                ]
+              }
+            },
+            {
+              "id": "7f5d0017-0194-54c9-add0-f6e6a1e74f00",
+              "title": "Component properties and nested instances",
+              "completed": false,
+              "source": {
+                "page": 3,
+                "bbox": [
+                  68.0,
+                  225.3524932861328,
+                  252.13851928710938,
+                  234.8524932861328
+                ]
+              }
+            },
+            {
+              "id": "bc409b8c-ee6e-5934-ac4a-24db42004204",
+              "title": "Variables, modes and styles",
+              "completed": false,
+              "source": {
+                "page": 3,
+                "bbox": [
+                  318.0,
+                  179.3524932861328,
+                  432.5509948730469,
+                  188.8524932861328
+                ]
+              }
+            },
+            {
+              "id": "d6110787-dc69-54fc-b675-a0654f74f49d",
+              "title": "Responsive interface prototyping",
+              "completed": false,
+              "source": {
+                "page": 3,
+                "bbox": [
+                  318.0,
+                  202.3524932861328,
+                  456.4909973144531,
+                  211.8524932861328
+                ]
+              }
+            },
+            {
+              "id": "5f37e03c-a0de-52eb-8c93-059e601e5b0c",
+              "title": "Design-to-code translation",
+              "completed": false,
+              "source": {
+                "page": 3,
+                "bbox": [
+                  318.0,
+                  225.3524932861328,
+                  429.78643798828125,
+                  234.8524932861328
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "e49adfc4-5862-5afb-956a-7b9bfe81c64e",
+          "title": "UX and product thinking",
+          "source": {
+            "page": 3,
+            "heading": "WEEK 06"
+          },
+          "concepts": [
+            {
+              "id": "75ffb137-8098-5f89-97c0-f00059f6693c",
+              "title": "User journeys and task flows",
+              "completed": false,
+              "source": {
+                "page": 3,
+                "bbox": [
+                  68.0,
+                  320.3525085449219,
+                  188.0230255126953,
+                  329.8525085449219
+                ]
+              }
+            },
+            {
+              "id": "1479fa65-8353-5de5-8eb3-423f0176ef4f",
+              "title": "Information architecture",
+              "completed": false,
+              "source": {
+                "page": 3,
+                "bbox": [
+                  68.0,
+                  343.35247802734375,
+                  169.9445037841797,
+                  352.85247802734375
+                ]
+              }
+            },
+            {
+              "id": "377bb4ee-6ea7-5ef0-b9cf-0801b6a034d1",
+              "title": "Mental models and cognitive load",
+              "completed": false,
+              "source": {
+                "page": 3,
+                "bbox": [
+                  68.0,
+                  366.35247802734375,
+                  208.2105255126953,
+                  375.85247802734375
+                ]
+              }
+            },
+            {
+              "id": "2d23f84f-2d78-529d-81b4-d573973b8321",
+              "title": "Interaction patterns and affordances",
+              "completed": false,
+              "source": {
+                "page": 3,
+                "bbox": [
+                  318.0,
+                  320.3525085449219,
+                  470.1329650878906,
+                  329.8525085449219
+                ]
+              }
+            },
+            {
+              "id": "c7cdebb0-85eb-5ba6-ab31-71f761cfdf98",
+              "title": "Progressive disclosure",
+              "completed": false,
+              "source": {
+                "page": 3,
+                "bbox": [
+                  318.0,
+                  343.35247802734375,
+                  410.5965270996094,
+                  352.85247802734375
+                ]
+              }
+            },
+            {
+              "id": "8f991ed0-3a2b-5650-8d3b-6ca3cc25b685",
+              "title": "Usability testing and iteration",
+              "completed": false,
+              "source": {
+                "page": 3,
+                "bbox": [
+                  318.0,
+                  366.35247802734375,
+                  440.6354675292969,
+                  375.85247802734375
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "0b4853d0-7659-5223-b037-3ee7ff21427f",
+          "title": "Design systems",
+          "source": {
+            "page": 3,
+            "heading": "WEEK 07"
+          },
+          "concepts": [
+            {
+              "id": "aeb42727-2791-5eb7-acf8-dbfe967071c0",
+              "title": "Primitive, semantic and component tokens",
+              "completed": false,
+              "source": {
+                "page": 3,
+                "bbox": [
+                  68.0,
+                  461.35247802734375,
+                  245.12753295898438,
+                  470.85247802734375
+                ]
+              }
+            },
+            {
+              "id": "1da19d19-5e17-5cca-b6db-610ef1676c6e",
+              "title": "Typography, spacing and colour systems",
+              "completed": false,
+              "source": {
+                "page": 3,
+                "bbox": [
+                  68.0,
+                  484.35247802734375,
+                  236.14051818847656,
+                  493.85247802734375
+                ]
+              }
+            },
+            {
+              "id": "79bf65e5-e371-5431-9d24-c6209c0c44f6",
+              "title": "Component anatomy and variants",
+              "completed": false,
+              "source": {
+                "page": 3,
+                "bbox": [
+                  68.0,
+                  507.3525085449219,
+                  209.10350036621094,
+                  516.8524780273438
+                ]
+              }
+            },
+            {
+              "id": "05dd82c0-e4b8-5cd9-925a-e1cc4935db47",
+              "title": "Theme architecture and dark mode",
+              "completed": false,
+              "source": {
+                "page": 3,
+                "bbox": [
+                  318.0,
+                  461.35247802734375,
+                  464.1575012207031,
+                  470.85247802734375
+                ]
+              }
+            },
+            {
+              "id": "6509228b-36f6-5944-833c-7fe0d5ae1849",
+              "title": "Figma-to-code token mapping",
+              "completed": false,
+              "source": {
+                "page": 3,
+                "bbox": [
+                  318.0,
+                  484.35247802734375,
+                  443.7895202636719,
+                  493.85247802734375
+                ]
+              }
+            },
+            {
+              "id": "5304432e-e1fa-5a14-b870-9fb7827f128a",
+              "title": "Design system documentation",
+              "completed": false,
+              "source": {
+                "page": 3,
+                "bbox": [
+                  318.0,
+                  507.3525085449219,
+                  444.31195068359375,
+                  516.8524780273438
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "8fad1fc9-cfb9-5560-ba50-5e8da988216b",
+          "title": "Interface craftsmanship and accessibility",
+          "source": {
+            "page": 3,
+            "heading": "WEEK 08"
+          },
+          "concepts": [
+            {
+              "id": "b08c75ee-fabb-5268-b65c-f85145c2e0a6",
+              "title": "Complex forms and validation patterns",
+              "completed": false,
+              "source": {
+                "page": 3,
+                "bbox": [
+                  68.0,
+                  602.3524780273438,
+                  229.37652587890625,
+                  611.8524780273438
+                ]
+              }
+            },
+            {
+              "id": "6ece1ca2-56c8-5dbc-abac-e4791f357236",
+              "title": "Loading, empty, error and success states",
+              "completed": false,
+              "source": {
+                "page": 3,
+                "bbox": [
+                  68.0,
+                  625.3524780273438,
+                  236.425537109375,
+                  634.8524780273438
+                ]
+              }
+            },
+            {
+              "id": "ee65660b-521e-51ca-af75-1a6c43e030bb",
+              "title": "Keyboard navigation and focus management",
+              "completed": false,
+              "source": {
+                "page": 3,
+                "bbox": [
+                  68.0,
+                  648.3524780273438,
+                  253.47801208496094,
+                  657.8524780273438
+                ]
+              }
+            },
+            {
+              "id": "05ec30aa-7356-5584-b5a3-92417f6a272a",
+              "title": "Semantic HTML, ARIA and WCAG principles",
+              "completed": false,
+              "source": {
+                "page": 3,
+                "bbox": [
+                  318.0,
+                  602.3524780273438,
+                  503.4209899902344,
+                  611.8524780273438
+                ]
+              }
+            },
+            {
+              "id": "cddf10f3-5bec-5568-8f66-d4fc78b7f501",
+              "title": "Accessible dialogs, menus and tooltips",
+              "completed": false,
+              "source": {
+                "page": 3,
+                "bbox": [
+                  318.0,
+                  625.3524780273438,
+                  476.9539794921875,
+                  634.8524780273438
+                ]
+              }
+            },
+            {
+              "id": "38ceab6d-6e4a-5773-8c5f-4277aeee94ec",
+              "title": "Responsive and accessible product interfaces",
+              "completed": false,
+              "source": {
+                "page": 3,
+                "bbox": [
+                  318.0,
+                  648.3524780273438,
+                  506.3279724121094,
+                  657.8524780273438
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "description": "Design complete, usable digital products with a coherent visual language.",
+      "optionalProjectSourceText": "PROPOSED STAGE PROJECT\nThe Learning Atelier\nA productivity product with its own visual language and design system."
+    },
+    {
+      "id": "8833ccb1-8ba6-50b3-8949-6ff3e4ef1534",
+      "title": "Advanced frontend engineering",
+      "source": {
+        "page": 4,
+        "heading": "STAGE 03   /   WEEKS 09–12"
+      },
+      "modules": [
+        {
+          "id": "05fbff08-bdb1-5e7c-8a08-5983e0f82eb5",
+          "title": "Modern CSS architecture",
+          "source": {
+            "page": 4,
+            "heading": "WEEK 09"
+          },
+          "concepts": [
+            {
+              "id": "1743917d-c03a-5d6d-9735-c901549426e6",
+              "title": "Container queries and subgrid",
+              "completed": false,
+              "source": {
+                "page": 4,
+                "bbox": [
+                  68.0,
+                  179.3524932861328,
+                  193.09600830078125,
+                  188.8524932861328
+                ]
+              }
+            },
+            {
+              "id": "4ea74117-7beb-5a64-ad1f-312428b9c31f",
+              "title": "CSS cascade layers and specificity",
+              "completed": false,
+              "source": {
+                "page": 4,
+                "bbox": [
+                  68.0,
+                  202.3524932861328,
+                  209.18902587890625,
+                  211.8524932861328
+                ]
+              }
+            },
+            {
+              "id": "4f219109-dbde-55fc-9b61-8ed8bf6a926c",
+              "title": "Logical properties and intrinsic sizing",
+              "completed": false,
+              "source": {
+                "page": 4,
+                "bbox": [
+                  68.0,
+                  225.3524932861328,
+                  221.03550720214844,
+                  234.8524932861328
+                ]
+              }
+            },
+            {
+              "id": "e0dc41d4-5e3a-5f00-b40b-1e7c5d532a46",
+              "title": "Fluid layouts using clamp()",
+              "completed": false,
+              "source": {
+                "page": 4,
+                "bbox": [
+                  318.0,
+                  179.3524932861328,
+                  427.55401611328125,
+                  188.8524932861328
+                ]
+              }
+            },
+            {
+              "id": "70287513-222c-58f9-89fa-cdfa80cfbf94",
+              "title": "Custom properties and CSS theming",
+              "completed": false,
+              "source": {
+                "page": 4,
+                "bbox": [
+                  318.0,
+                  202.3524932861328,
+                  468.9740295410156,
+                  211.8524932861328
+                ]
+              }
+            },
+            {
+              "id": "2161987c-886b-5148-b069-5ac5a8ec4c75",
+              "title": "Scalable CSS architecture",
+              "completed": false,
+              "source": {
+                "page": 4,
+                "bbox": [
+                  318.0,
+                  225.3524932861328,
+                  423.94403076171875,
+                  234.8524932861328
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "123d96e0-8f86-5a09-bb5b-d56e582fceea",
+          "title": "Advanced CSS and SVG graphics",
+          "source": {
+            "page": 4,
+            "heading": "WEEK 10"
+          },
+          "concepts": [
+            {
+              "id": "72f024a0-f603-500f-80f4-fe8d1e5f419e",
+              "title": "CSS masking and clipping",
+              "completed": false,
+              "source": {
+                "page": 4,
+                "bbox": [
+                  68.0,
+                  320.3525085449219,
+                  173.5449981689453,
+                  329.8525085449219
+                ]
+              }
+            },
+            {
+              "id": "9c785870-c433-5bcc-b39e-a3e1a74bc8c0",
+              "title": "Blend modes and compositing",
+              "completed": false,
+              "source": {
+                "page": 4,
+                "bbox": [
+                  68.0,
+                  343.35247802734375,
+                  193.10549926757812,
+                  352.85247802734375
+                ]
+              }
+            },
+            {
+              "id": "f5390c38-a7dd-5bfb-959f-f762ad459702",
+              "title": "Advanced gradients and filters",
+              "completed": false,
+              "source": {
+                "page": 4,
+                "bbox": [
+                  68.0,
+                  366.35247802734375,
+                  194.60653686523438,
+                  375.85247802734375
+                ]
+              }
+            },
+            {
+              "id": "5e0072be-7d84-5d5c-87dd-411329a36ef8",
+              "title": "SVG paths and coordinate systems",
+              "completed": false,
+              "source": {
+                "page": 4,
+                "bbox": [
+                  318.0,
+                  320.3525085449219,
+                  462.7894592285156,
+                  329.8525085449219
+                ]
+              }
+            },
+            {
+              "id": "268b3102-c79c-58de-9f5c-36eb394d0af3",
+              "title": "SVG masks, gradients and filters",
+              "completed": false,
+              "source": {
+                "page": 4,
+                "bbox": [
+                  318.0,
+                  343.35247802734375,
+                  451.76947021484375,
+                  352.85247802734375
+                ]
+              }
+            },
+            {
+              "id": "583ecb84-2fe6-58f5-b134-cd4d410a21ab",
+              "title": "Procedural visual effects using CSS",
+              "completed": false,
+              "source": {
+                "page": 4,
+                "bbox": [
+                  318.0,
+                  366.35247802734375,
+                  463.8060302734375,
+                  375.85247802734375
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "9747f696-c8b1-5ed4-9601-a4bacaa957d7",
+          "title": "TypeScript and React architecture",
+          "source": {
+            "page": 4,
+            "heading": "WEEK 11"
+          },
+          "concepts": [
+            {
+              "id": "976550c4-f03e-5cc8-872a-c9e06a252208",
+              "title": "TypeScript types, interfaces and generics",
+              "completed": false,
+              "source": {
+                "page": 4,
+                "bbox": [
+                  68.0,
+                  461.35247802734375,
+                  238.89552307128906,
+                  470.85247802734375
+                ]
+              }
+            },
+            {
+              "id": "e86cec99-8859-502b-9119-cbfddaa837aa",
+              "title": "Typing React props, events and hooks",
+              "completed": false,
+              "source": {
+                "page": 4,
+                "bbox": [
+                  68.0,
+                  484.35247802734375,
+                  226.06101989746094,
+                  493.85247802734375
+                ]
+              }
+            },
+            {
+              "id": "f80ae952-81e0-5801-84a7-58bff147a5df",
+              "title": "Compound components and composition",
+              "completed": false,
+              "source": {
+                "page": 4,
+                "bbox": [
+                  68.0,
+                  507.3525085449219,
+                  239.66500854492188,
+                  516.8524780273438
+                ]
+              }
+            },
+            {
+              "id": "79a2bad4-2508-54f9-b96b-51f86f252daa",
+              "title": "Controlled and uncontrolled components",
+              "completed": false,
+              "source": {
+                "page": 4,
+                "bbox": [
+                  318.0,
+                  461.35247802734375,
+                  489.25653076171875,
+                  470.85247802734375
+                ]
+              }
+            },
+            {
+              "id": "a6441d84-074e-5175-af13-1fe666f769b1",
+              "title": "Headless component architecture",
+              "completed": false,
+              "source": {
+                "page": 4,
+                "bbox": [
+                  318.0,
+                  484.35247802734375,
+                  458.60943603515625,
+                  493.85247802734375
+                ]
+              }
+            },
+            {
+              "id": "2b340ebd-ba38-571f-88b4-bb1fa1bb0dea",
+              "title": "Custom hooks and state boundaries",
+              "completed": false,
+              "source": {
+                "page": 4,
+                "bbox": [
+                  318.0,
+                  507.3525085449219,
+                  467.3494873046875,
+                  516.8524780273438
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "11669e83-4c4d-59aa-8748-e88229ad2664",
+          "title": "Frontend quality and performance",
+          "source": {
+            "page": 4,
+            "heading": "WEEK 12"
+          },
+          "concepts": [
+            {
+              "id": "3fa0c675-08d1-5fca-8acb-b9146bf38bc0",
+              "title": "React rendering and reconciliation",
+              "completed": false,
+              "source": {
+                "page": 4,
+                "bbox": [
+                  68.0,
+                  602.3524780273438,
+                  210.51901245117188,
+                  611.8524780273438
+                ]
+              }
+            },
+            {
+              "id": "451df91d-6439-56c1-b70b-abaa83bbd01c",
+              "title": "Profiling, memoisation and state optimisation",
+              "completed": false,
+              "source": {
+                "page": 4,
+                "bbox": [
+                  68.0,
+                  625.3524780273438,
+                  256.0810546875,
+                  634.8524780273438
+                ]
+              }
+            },
+            {
+              "id": "3d2ac72f-2e51-57cf-97b2-6ed78eefa839",
+              "title": "Code splitting, lazy loading and Suspense",
+              "completed": false,
+              "source": {
+                "page": 4,
+                "bbox": [
+                  68.0,
+                  648.3524780273438,
+                  238.73402404785156,
+                  657.8524780273438
+                ]
+              }
+            },
+            {
+              "id": "4b1dcfbd-3924-57af-ac2a-99470bea341c",
+              "title": "Storybook and component documentation",
+              "completed": false,
+              "source": {
+                "page": 4,
+                "bbox": [
+                  318.0,
+                  602.3524780273438,
+                  494.55755615234375,
+                  611.8524780273438
+                ]
+              }
+            },
+            {
+              "id": "78172046-fdbe-53de-a5e0-b27cb88232f5",
+              "title": "Component and interaction testing",
+              "completed": false,
+              "source": {
+                "page": 4,
+                "bbox": [
+                  318.0,
+                  625.3524780273438,
+                  463.5114440917969,
+                  634.8524780273438
+                ]
+              }
+            },
+            {
+              "id": "f762640f-49a3-51da-9517-fcd30ffe1f99",
+              "title": "Browser rendering and performance debugging",
+              "completed": false,
+              "source": {
+                "page": 4,
+                "bbox": [
+                  318.0,
+                  648.3524780273438,
+                  514.9445190429688,
+                  657.8524780273438
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "description": "Build maintainable, scalable interfaces without sacrificing visual quality or performance.",
+      "optionalProjectSourceText": "PROPOSED STAGE PROJECT\nELEMENTS\nA reusable, accessible, TypeScript-based React component library."
+    },
+    {
+      "id": "511e250b-b270-5926-b7d6-c3ff592f19f9",
+      "title": "Motion & interaction engineering",
+      "source": {
+        "page": 5,
+        "heading": "STAGE 04   /   WEEKS 13–16"
+      },
+      "modules": [
+        {
+          "id": "f1ace44e-ef9a-595b-a80a-41f437add0d3",
+          "title": "Motion design principles",
+          "source": {
+            "page": 5,
+            "heading": "WEEK 13"
+          },
+          "concepts": [
+            {
+              "id": "2a061094-9dea-530c-abde-4f6ae6fa0e58",
+              "title": "Timing, spacing and easing",
+              "completed": false,
+              "source": {
+                "page": 5,
+                "bbox": [
+                  68.0,
+                  179.3524932861328,
+                  178.62750244140625,
+                  188.8524932861328
+                ]
+              }
+            },
+            {
+              "id": "b8b635d1-551c-5802-8e3a-cea5de68a95d",
+              "title": "Anticipation and follow-through",
+              "completed": false,
+              "source": {
+                "page": 5,
+                "bbox": [
+                  68.0,
+                  202.3524932861328,
+                  201.57000732421875,
+                  211.8524932861328
+                ]
+              }
+            },
+            {
+              "id": "1c3b573d-41fa-5a46-a5ca-d5920eb94fb5",
+              "title": "Motion hierarchy and choreography",
+              "completed": false,
+              "source": {
+                "page": 5,
+                "bbox": [
+                  68.0,
+                  225.3524932861328,
+                  217.947998046875,
+                  234.8524932861328
+                ]
+              }
+            },
+            {
+              "id": "a3612c09-cc80-5432-ad05-5a436ace95f9",
+              "title": "State-driven microinteractions",
+              "completed": false,
+              "source": {
+                "page": 5,
+                "bbox": [
+                  318.0,
+                  179.3524932861328,
+                  444.6634826660156,
+                  188.8524932861328
+                ]
+              }
+            },
+            {
+              "id": "50b9a402-716b-5268-b969-71e3ebb87a11",
+              "title": "Interruptible and reversible animations",
+              "completed": false,
+              "source": {
+                "page": 5,
+                "bbox": [
+                  318.0,
+                  202.3524932861328,
+                  478.9964904785156,
+                  211.8524932861328
+                ]
+              }
+            },
+            {
+              "id": "8539899a-3c5e-55f4-904c-014ad53b9e2b",
+              "title": "Motion accessibility and reduced-motion design",
+              "completed": false,
+              "source": {
+                "page": 5,
+                "bbox": [
+                  318.0,
+                  225.3524932861328,
+                  517.4810180664062,
+                  234.8524932861328
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "7bd30781-04a7-5764-aa7b-3d9af7dc26d0",
+          "title": "Advanced GSAP",
+          "source": {
+            "page": 5,
+            "heading": "WEEK 14"
+          },
+          "concepts": [
+            {
+              "id": "f1f6f59a-76b6-5523-836d-2d311b086577",
+              "title": "Reusable timeline architecture",
+              "completed": false,
+              "source": {
+                "page": 5,
+                "bbox": [
+                  68.0,
+                  320.3525085449219,
+                  194.36900329589844,
+                  329.8525085449219
+                ]
+              }
+            },
+            {
+              "id": "7d553aa2-6a9f-51e9-b4ad-d652cbad20ab",
+              "title": "useGSAP and animation lifecycle management",
+              "completed": false,
+              "source": {
+                "page": 5,
+                "bbox": [
+                  68.0,
+                  343.35247802734375,
+                  261.14453125,
+                  352.85247802734375
+                ]
+              }
+            },
+            {
+              "id": "29116606-65c8-5d34-bf93-0e6a97b1dc56",
+              "title": "SplitText and advanced text animation",
+              "completed": false,
+              "source": {
+                "page": 5,
+                "bbox": [
+                  68.0,
+                  366.35247802734375,
+                  227.89453125,
+                  375.85247802734375
+                ]
+              }
+            },
+            {
+              "id": "149d1947-dede-52dd-bc45-317cad1a338d",
+              "title": "MotionPath and SVG morphing",
+              "completed": false,
+              "source": {
+                "page": 5,
+                "bbox": [
+                  318.0,
+                  320.3525085449219,
+                  448.7200012207031,
+                  329.8525085449219
+                ]
+              }
+            },
+            {
+              "id": "525b72f9-b9b6-5171-9304-2a23fda2abc8",
+              "title": "FLIP and layout transitions",
+              "completed": false,
+              "source": {
+                "page": 5,
+                "bbox": [
+                  318.0,
+                  343.35247802734375,
+                  429.00750732421875,
+                  352.85247802734375
+                ]
+              }
+            },
+            {
+              "id": "51416bf2-fe49-5e54-983e-284363a58108",
+              "title": "Responsive animation with matchMedia",
+              "completed": false,
+              "source": {
+                "page": 5,
+                "bbox": [
+                  318.0,
+                  366.35247802734375,
+                  484.344970703125,
+                  375.85247802734375
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "a74feae8-bbbe-5aa3-88d1-1804389784b0",
+          "title": "Scroll-driven experiences",
+          "source": {
+            "page": 5,
+            "heading": "WEEK 15"
+          },
+          "concepts": [
+            {
+              "id": "cacc8ece-2159-588e-a919-9c9136e7d82c",
+              "title": "Advanced ScrollTrigger orchestration",
+              "completed": false,
+              "source": {
+                "page": 5,
+                "bbox": [
+                  68.0,
+                  461.35247802734375,
+                  222.93553161621094,
+                  470.85247802734375
+                ]
+              }
+            },
+            {
+              "id": "fd5feef2-7de4-5725-8138-923fc72cd88a",
+              "title": "Scroll velocity and progress mapping",
+              "completed": false,
+              "source": {
+                "page": 5,
+                "bbox": [
+                  68.0,
+                  484.35247802734375,
+                  220.31350708007812,
+                  493.85247802734375
+                ]
+              }
+            },
+            {
+              "id": "9b7c8284-ce61-5e53-891e-b560a3499421",
+              "title": "Horizontal scrolling experiences",
+              "completed": false,
+              "source": {
+                "page": 5,
+                "bbox": [
+                  68.0,
+                  507.3525085449219,
+                  200.9240264892578,
+                  516.8524780273438
+                ]
+              }
+            },
+            {
+              "id": "5c958ed4-2708-5063-8b21-9a7afdf73ff4",
+              "title": "Parallax and layered depth",
+              "completed": false,
+              "source": {
+                "page": 5,
+                "bbox": [
+                  318.0,
+                  461.35247802734375,
+                  428.2380065917969,
+                  470.85247802734375
+                ]
+              }
+            },
+            {
+              "id": "fd6f8340-01b0-5778-b6d9-e9f11ea245a2",
+              "title": "Scroll-based narrative sequencing",
+              "completed": false,
+              "source": {
+                "page": 5,
+                "bbox": [
+                  318.0,
+                  484.35247802734375,
+                  458.31500244140625,
+                  493.85247802734375
+                ]
+              }
+            },
+            {
+              "id": "1254586b-8f44-530d-8400-ecb67754de53",
+              "title": "CSS scroll-driven animations and fallbacks",
+              "completed": false,
+              "source": {
+                "page": 5,
+                "bbox": [
+                  318.0,
+                  507.3525085449219,
+                  492.9235534667969,
+                  516.8524780273438
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "73247c3a-b8e3-5b5b-be55-384767fcc69e",
+          "title": "Interactive interface engineering",
+          "source": {
+            "page": 5,
+            "heading": "WEEK 16"
+          },
+          "concepts": [
+            {
+              "id": "a4c8d27b-7562-5d1e-bcf5-561417642530",
+              "title": "Pointer events and coordinate mapping",
+              "completed": false,
+              "source": {
+                "page": 5,
+                "bbox": [
+                  68.0,
+                  602.3524780273438,
+                  231.93202209472656,
+                  611.8524780273438
+                ]
+              }
+            },
+            {
+              "id": "412f9e0e-80f1-5b62-b238-251850b0c2f0",
+              "title": "Magnetic and cursor-driven interactions",
+              "completed": false,
+              "source": {
+                "page": 5,
+                "bbox": [
+                  68.0,
+                  625.3524780273438,
+                  234.9625244140625,
+                  634.8524780273438
+                ]
+              }
+            },
+            {
+              "id": "6133fb8f-3655-58ec-8133-00854876cc51",
+              "title": "Drag, gesture and touch interactions",
+              "completed": false,
+              "source": {
+                "page": 5,
+                "bbox": [
+                  68.0,
+                  648.3524780273438,
+                  219.99053955078125,
+                  657.8524780273438
+                ]
+              }
+            },
+            {
+              "id": "061fb416-7e98-5cc2-8b88-74ea6477a417",
+              "title": "Spring motion and inertia",
+              "completed": false,
+              "source": {
+                "page": 5,
+                "bbox": [
+                  318.0,
+                  602.3524780273438,
+                  423.155517578125,
+                  611.8524780273438
+                ]
+              }
+            },
+            {
+              "id": "e6e765f4-3634-5a32-a930-269d1e05951a",
+              "title": "Shared-element and View Transition API animations",
+              "completed": false,
+              "source": {
+                "page": 5,
+                "bbox": [
+                  318.0,
+                  625.3524780273438,
+                  535.027587890625,
+                  634.8524780273438
+                ]
+              }
+            },
+            {
+              "id": "0c625bbb-bb29-5a46-a502-574c8fdb1872",
+              "title": "Animation performance and interaction cleanup",
+              "completed": false,
+              "source": {
+                "page": 5,
+                "bbox": [
+                  318.0,
+                  648.3524780273438,
+                  516.9395141601562,
+                  657.8524780273438
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "description": "Make interfaces feel intentional, expressive, responsive and alive.",
+      "optionalProjectSourceText": "PROPOSED STAGE PROJECT\nAnimation Diaries\nA curated collection of sophisticated motion and interaction experiments."
+    },
+    {
+      "id": "0de34113-8082-5cb6-b7c0-13fc0648563d",
+      "title": "Creative coding & graphics",
+      "source": {
+        "page": 6,
+        "heading": "STAGE 05   /   WEEKS 17–21"
+      },
+      "modules": [
+        {
+          "id": "55787567-48a3-582f-8125-be83dd248e43",
+          "title": "Computational design foundations",
+          "source": {
+            "page": 6,
+            "heading": "WEEK 17"
+          },
+          "concepts": [
+            {
+              "id": "14beedbb-cd4f-576b-813d-8a1a2084c8cc",
+              "title": "Canvas 2D rendering",
+              "completed": false,
+              "source": {
+                "page": 6,
+                "bbox": [
+                  68.0,
+                  179.3524932861328,
+                  155.79901123046875,
+                  188.8524932861328
+                ]
+              }
+            },
+            {
+              "id": "f30b3b42-d393-5ef2-bf80-f380afed67c8",
+              "title": "Vectors and coordinate systems",
+              "completed": false,
+              "source": {
+                "page": 6,
+                "bbox": [
+                  68.0,
+                  198.3524932861328,
+                  201.3040313720703,
+                  207.8524932861328
+                ]
+              }
+            },
+            {
+              "id": "fd5697fb-b9db-5e51-9834-b190387eb6a9",
+              "title": "Trigonometry for visual motion",
+              "completed": false,
+              "source": {
+                "page": 6,
+                "bbox": [
+                  68.0,
+                  217.3524932861328,
+                  197.58950805664062,
+                  226.8524932861328
+                ]
+              }
+            },
+            {
+              "id": "da8b9bb1-65c1-51b3-ad1b-b5c7dd070635",
+              "title": "Linear interpolation and easing functions",
+              "completed": false,
+              "source": {
+                "page": 6,
+                "bbox": [
+                  318.0,
+                  179.3524932861328,
+                  487.5939636230469,
+                  188.8524932861328
+                ]
+              }
+            },
+            {
+              "id": "26e6dcf4-14ef-5d00-b056-bb3565d757bb",
+              "title": "Animation loops and delta time",
+              "completed": false,
+              "source": {
+                "page": 6,
+                "bbox": [
+                  318.0,
+                  198.3524932861328,
+                  447.6940002441406,
+                  207.8524932861328
+                ]
+              }
+            },
+            {
+              "id": "84474e96-9e30-5bbd-b8cc-0dfa614a00af",
+              "title": "Noise, randomness and procedural patterns",
+              "completed": false,
+              "source": {
+                "page": 6,
+                "bbox": [
+                  318.0,
+                  217.3524932861328,
+                  499.364501953125,
+                  226.8524932861328
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "1f9e421c-7117-5fff-a38e-3495072d7090",
+          "title": "Generative art and physics",
+          "source": {
+            "page": 6,
+            "heading": "WEEK 18"
+          },
+          "concepts": [
+            {
+              "id": "f6ab7b08-6691-5316-9868-0713426ddc72",
+              "title": "Particle systems and emitters",
+              "completed": false,
+              "source": {
+                "page": 6,
+                "bbox": [
+                  68.0,
+                  303.3525085449219,
+                  190.02752685546875,
+                  312.8525085449219
+                ]
+              }
+            },
+            {
+              "id": "e6ca33de-01ea-5457-8ef4-faab1bec8391",
+              "title": "Forces, acceleration and velocity",
+              "completed": false,
+              "source": {
+                "page": 6,
+                "bbox": [
+                  68.0,
+                  322.35247802734375,
+                  204.00201416015625,
+                  331.85247802734375
+                ]
+              }
+            },
+            {
+              "id": "86f5753c-248f-52ef-b7b1-fa38b3710b2a",
+              "title": "Collision detection and boundaries",
+              "completed": false,
+              "source": {
+                "page": 6,
+                "bbox": [
+                  68.0,
+                  341.35247802734375,
+                  212.11500549316406,
+                  350.85247802734375
+                ]
+              }
+            },
+            {
+              "id": "c3dce2cb-1a34-5853-8261-75a65e45ad99",
+              "title": "Flow fields and organic movement",
+              "completed": false,
+              "source": {
+                "page": 6,
+                "bbox": [
+                  318.0,
+                  303.3525085449219,
+                  461.14605712890625,
+                  312.8525085449219
+                ]
+              }
+            },
+            {
+              "id": "5cfd3ba9-25c7-5476-9940-1e2be7b69c54",
+              "title": "Generative visual compositions",
+              "completed": false,
+              "source": {
+                "page": 6,
+                "bbox": [
+                  318.0,
+                  322.35247802734375,
+                  447.8364562988281,
+                  331.85247802734375
+                ]
+              }
+            },
+            {
+              "id": "3ff131ad-27a6-53b1-92cc-4bc2c6f0ebc3",
+              "title": "Physics simulation with Rapier",
+              "completed": false,
+              "source": {
+                "page": 6,
+                "bbox": [
+                  318.0,
+                  341.35247802734375,
+                  444.33099365234375,
+                  350.85247802734375
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "8e0eb0fc-80d4-5e44-b14a-2eb8e84a706c",
+          "title": "Three.js foundations",
+          "source": {
+            "page": 6,
+            "heading": "WEEK 19"
+          },
+          "concepts": [
+            {
+              "id": "10b4c578-1b5b-542d-891b-59261ed1fde8",
+              "title": "Scene graphs and the rendering pipeline",
+              "completed": false,
+              "source": {
+                "page": 6,
+                "bbox": [
+                  68.0,
+                  427.35247802734375,
+                  235.01007080078125,
+                  436.85247802734375
+                ]
+              }
+            },
+            {
+              "id": "874404f0-78f1-59d6-9bf0-03d9f595801d",
+              "title": "Perspective and orthographic cameras",
+              "completed": false,
+              "source": {
+                "page": 6,
+                "bbox": [
+                  68.0,
+                  446.35247802734375,
+                  227.33401489257812,
+                  455.85247802734375
+                ]
+              }
+            },
+            {
+              "id": "e314fdb5-84c2-5f79-b0cc-a6d7e220a195",
+              "title": "Geometry, meshes and transformations",
+              "completed": false,
+              "source": {
+                "page": 6,
+                "bbox": [
+                  68.0,
+                  465.35247802734375,
+                  232.34051513671875,
+                  474.85247802734375
+                ]
+              }
+            },
+            {
+              "id": "9938f0ba-978c-5050-a1e8-d4a6b56c98b8",
+              "title": "Materials and texture mapping",
+              "completed": false,
+              "source": {
+                "page": 6,
+                "bbox": [
+                  318.0,
+                  427.35247802734375,
+                  445.4899597167969,
+                  436.85247802734375
+                ]
+              }
+            },
+            {
+              "id": "e3052b36-19ea-5ad5-b6eb-ab4230267fb4",
+              "title": "Lighting, shadows and environments",
+              "completed": false,
+              "source": {
+                "page": 6,
+                "bbox": [
+                  318.0,
+                  446.35247802734375,
+                  469.85748291015625,
+                  455.85247802734375
+                ]
+              }
+            },
+            {
+              "id": "fa3b0910-44dc-592b-8544-5c5105916823",
+              "title": "Raycasting and object interaction",
+              "completed": false,
+              "source": {
+                "page": 6,
+                "bbox": [
+                  318.0,
+                  465.35247802734375,
+                  456.58599853515625,
+                  474.85247802734375
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "e733d561-f111-58e1-8eeb-fc7930598bf5",
+          "title": "React Three Fiber",
+          "source": {
+            "page": 6,
+            "heading": "WEEK 20"
+          },
+          "concepts": [
+            {
+              "id": "8f59c4cc-269e-5134-a832-7904de4625f8",
+              "title": "Declarative 3D scene architecture",
+              "completed": false,
+              "source": {
+                "page": 6,
+                "bbox": [
+                  68.0,
+                  551.3524780273438,
+                  210.01551818847656,
+                  560.8524780273438
+                ]
+              }
+            },
+            {
+              "id": "bdfa1b0f-c6eb-5d76-ae52-5d5c078bed23",
+              "title": "useFrame and render-loop integration",
+              "completed": false,
+              "source": {
+                "page": 6,
+                "bbox": [
+                  68.0,
+                  570.3524780273438,
+                  226.4125518798828,
+                  579.8524780273438
+                ]
+              }
+            },
+            {
+              "id": "a4aa9236-5a61-511f-87e6-231e1dd0600e",
+              "title": "Drei helpers and camera controls",
+              "completed": false,
+              "source": {
+                "page": 6,
+                "bbox": [
+                  68.0,
+                  589.3524780273438,
+                  205.64553833007812,
+                  598.8524780273438
+                ]
+              }
+            },
+            {
+              "id": "788f61bd-7fad-5e69-9a0f-11803f35f6cc",
+              "title": "GLTF models and asset loading",
+              "completed": false,
+              "source": {
+                "page": 6,
+                "bbox": [
+                  318.0,
+                  551.3524780273438,
+                  447.3520202636719,
+                  560.8524780273438
+                ]
+              }
+            },
+            {
+              "id": "ac4e2a6b-9f2a-5c9c-a446-4e4066fd041c",
+              "title": "Interactive 3D components and physics",
+              "completed": false,
+              "source": {
+                "page": 6,
+                "bbox": [
+                  318.0,
+                  570.3524780273438,
+                  482.7109680175781,
+                  579.8524780273438
+                ]
+              }
+            },
+            {
+              "id": "9ac7cd53-7394-5ca5-bb31-4b2d63df5a19",
+              "title": "Instancing and 3D performance optimisation",
+              "completed": false,
+              "source": {
+                "page": 6,
+                "bbox": [
+                  318.0,
+                  589.3524780273438,
+                  503.4779968261719,
+                  598.8524780273438
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "331b3dc2-4913-5edc-96ca-ed16b19c6edb",
+          "title": "Shaders and visual effects",
+          "source": {
+            "page": 6,
+            "heading": "WEEK 21"
+          },
+          "concepts": [
+            {
+              "id": "a8889834-f4e7-57e3-a645-1b13c54dadb2",
+              "title": "GPU rendering and the shader pipeline",
+              "completed": false,
+              "source": {
+                "page": 6,
+                "bbox": [
+                  68.0,
+                  675.3524780273438,
+                  229.6900634765625,
+                  684.8524780273438
+                ]
+              }
+            },
+            {
+              "id": "c3befae8-7987-5d5f-a368-66e8738adb09",
+              "title": "GLSL vertex and fragment shaders",
+              "completed": false,
+              "source": {
+                "page": 6,
+                "bbox": [
+                  68.0,
+                  694.3524780273438,
+                  211.51654052734375,
+                  703.8524780273438
+                ]
+              }
+            },
+            {
+              "id": "a59d3c63-3eb1-545a-87ab-49424260e03a",
+              "title": "Uniforms, varyings and UV coordinates",
+              "completed": false,
+              "source": {
+                "page": 6,
+                "bbox": [
+                  68.0,
+                  713.3524780273438,
+                  230.88705444335938,
+                  722.8524780273438
+                ]
+              }
+            },
+            {
+              "id": "20ce8b3d-98af-56a3-b472-6b8c41e0fe06",
+              "title": "Shader mathematics and procedural noise",
+              "completed": false,
+              "source": {
+                "page": 6,
+                "bbox": [
+                  318.0,
+                  675.3524780273438,
+                  492.0685119628906,
+                  684.8524780273438
+                ]
+              }
+            },
+            {
+              "id": "72decd7b-52dc-57b8-8ab3-8fffa54be1e9",
+              "title": "Texture distortion and interactive shaders",
+              "completed": false,
+              "source": {
+                "page": 6,
+                "bbox": [
+                  318.0,
+                  694.3524780273438,
+                  492.34393310546875,
+                  703.8524780273438
+                ]
+              }
+            },
+            {
+              "id": "393bbdcb-6c91-5d32-967d-8bb085bba56f",
+              "title": "Post-processing, bloom and visual effects",
+              "completed": false,
+              "source": {
+                "page": 6,
+                "bbox": [
+                  318.0,
+                  713.3524780273438,
+                  490.33953857421875,
+                  722.8524780273438
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "description": "Explore mathematics, graphics and real-time interaction beyond conventional websites.",
+      "optionalProjectSourceText": "PROJECT  /  The Impossible Machine\nAn experimental playground combining mathematics, physics, shaders and interactive 3D."
+    },
+    {
+      "id": "cb3562c8-f023-5e8a-b2a6-1572bb1a2cfb",
+      "title": "Specialisation & production",
+      "source": {
+        "page": 7,
+        "heading": "STAGE 06   /   WEEKS 22–24"
+      },
+      "modules": [
+        {
+          "id": "b84b7c8e-41c2-5740-aacb-6694583fef90",
+          "title": "Data visualisation engineering",
+          "source": {
+            "page": 7,
+            "heading": "WEEK 22"
+          },
+          "concepts": [
+            {
+              "id": "f3bcf91c-91a4-5bff-8524-7eac72f9f2ae",
+              "title": "Visual encoding and chart selection",
+              "completed": false,
+              "source": {
+                "page": 7,
+                "bbox": [
+                  68.0,
+                  179.3524932861328,
+                  214.98402404785156,
+                  188.8524932861328
+                ]
+              }
+            },
+            {
+              "id": "e3f1a4b5-44fe-593c-b813-d246f3c98988",
+              "title": "D3 scales, domains and ranges",
+              "completed": false,
+              "source": {
+                "page": 7,
+                "bbox": [
+                  68.0,
+                  202.3524932861328,
+                  195.2050018310547,
+                  211.8524932861328
+                ]
+              }
+            },
+            {
+              "id": "17486450-37ef-5fc4-a31d-d4a65fd44df1",
+              "title": "SVG data binding and data joins",
+              "completed": false,
+              "source": {
+                "page": 7,
+                "bbox": [
+                  68.0,
+                  225.3524932861328,
+                  200.4870147705078,
+                  234.8524932861328
+                ]
+              }
+            },
+            {
+              "id": "441539e7-911c-5425-ae19-95fc611fde44",
+              "title": "Interactive charts and tooltips",
+              "completed": false,
+              "source": {
+                "page": 7,
+                "bbox": [
+                  318.0,
+                  179.3524932861328,
+                  442.4594421386719,
+                  188.8524932861328
+                ]
+              }
+            },
+            {
+              "id": "e5e60aa5-2b68-5cc4-a111-e666fd7e1b55",
+              "title": "Hierarchical and network visualisations",
+              "completed": false,
+              "source": {
+                "page": 7,
+                "bbox": [
+                  318.0,
+                  202.3524932861328,
+                  480.48797607421875,
+                  211.8524932861328
+                ]
+              }
+            },
+            {
+              "id": "80ad2acc-7750-5a72-9a84-29a488d1265f",
+              "title": "Accessible data storytelling",
+              "completed": false,
+              "source": {
+                "page": 7,
+                "bbox": [
+                  318.0,
+                  225.3524932861328,
+                  431.3539733886719,
+                  234.8524932861328
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "a3b67225-70c8-5e5f-a5ce-ad1d11111d65",
+          "title": "AI product design engineering",
+          "source": {
+            "page": 7,
+            "heading": "WEEK 23"
+          },
+          "concepts": [
+            {
+              "id": "b24e24e9-750a-56ec-a4dd-26211979ebf0",
+              "title": "Conversational interface patterns",
+              "completed": false,
+              "source": {
+                "page": 7,
+                "bbox": [
+                  68.0,
+                  320.3525085449219,
+                  207.28903198242188,
+                  329.8525085449219
+                ]
+              }
+            },
+            {
+              "id": "effd63c0-b782-510d-b9a1-bab53cf3d081",
+              "title": "Streaming response interfaces",
+              "completed": false,
+              "source": {
+                "page": 7,
+                "bbox": [
+                  68.0,
+                  343.35247802734375,
+                  193.89401245117188,
+                  352.85247802734375
+                ]
+              }
+            },
+            {
+              "id": "cc5e4eb2-fc05-5222-a848-5ad8a52a3102",
+              "title": "Generative UI and structured outputs",
+              "completed": false,
+              "source": {
+                "page": 7,
+                "bbox": [
+                  68.0,
+                  366.35247802734375,
+                  224.3700408935547,
+                  375.85247802734375
+                ]
+              }
+            },
+            {
+              "id": "45babd43-ac4a-5894-81db-7822cb458016",
+              "title": "Agent status and tool-execution visualisation",
+              "completed": false,
+              "source": {
+                "page": 7,
+                "bbox": [
+                  318.0,
+                  320.3525085449219,
+                  505.2353820800781,
+                  329.8525085449219
+                ]
+              }
+            },
+            {
+              "id": "8dd012b1-2f3b-5d23-981e-15bd47445ca3",
+              "title": "Human-in-the-loop approval interactions",
+              "completed": false,
+              "source": {
+                "page": 7,
+                "bbox": [
+                  318.0,
+                  343.35247802734375,
+                  488.8289489746094,
+                  352.85247802734375
+                ]
+              }
+            },
+            {
+              "id": "328dcd98-abf1-5046-a68b-6e5fe12f4127",
+              "title": "Designing for AI uncertainty, trust and failure",
+              "completed": false,
+              "source": {
+                "page": 7,
+                "bbox": [
+                  318.0,
+                  366.35247802734375,
+                  506.4514465332031,
+                  375.85247802734375
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": "cd7058db-cd76-599e-9479-9b59a7bfcbfe",
+          "title": "Production engineering and portfolio",
+          "source": {
+            "page": 7,
+            "heading": "WEEK 24"
+          },
+          "concepts": [
+            {
+              "id": "1f784bd6-7f4a-5b69-8bac-a73ddd5cab20",
+              "title": "Core Web Vitals and performance budgets",
+              "completed": false,
+              "source": {
+                "page": 7,
+                "bbox": [
+                  68.0,
+                  461.35247802734375,
+                  245.88755798339844,
+                  470.85247802734375
+                ]
+              }
+            },
+            {
+              "id": "c7872b75-7931-5400-9f41-1710861b6ae9",
+              "title": "Asset, font and bundle optimisation",
+              "completed": false,
+              "source": {
+                "page": 7,
+                "bbox": [
+                  68.0,
+                  484.35247802734375,
+                  215.96253967285156,
+                  493.85247802734375
+                ]
+              }
+            },
+            {
+              "id": "c3d207d3-0f4e-5ac5-893d-327f75b8514a",
+              "title": "Progressive enhancement and browser compatibility",
+              "completed": false,
+              "source": {
+                "page": 7,
+                "bbox": [
+                  68.0,
+                  507.3525085449219,
+                  286.3480224609375,
+                  516.8524780273438
+                ]
+              }
+            },
+            {
+              "id": "be4241df-cc79-54a1-a89a-9d8734be77bc",
+              "title": "Cross-device testing and accessibility audits",
+              "completed": false,
+              "source": {
+                "page": 7,
+                "bbox": [
+                  318.0,
+                  461.35247802734375,
+                  500.4759826660156,
+                  470.85247802734375
+                ]
+              }
+            },
+            {
+              "id": "1c4641d1-9748-5d31-9bba-da62054d1c77",
+              "title": "Technical and design case studies",
+              "completed": false,
+              "source": {
+                "page": 7,
+                "bbox": [
+                  318.0,
+                  484.35247802734375,
+                  457.54547119140625,
+                  493.85247802734375
+                ]
+              }
+            },
+            {
+              "id": "f934629f-42e1-5c9a-b672-28e15a88f8df",
+              "title": "Portfolio architecture and presentation",
+              "completed": false,
+              "source": {
+                "page": 7,
+                "bbox": [
+                  318.0,
+                  507.3525085449219,
+                  480.4309387207031,
+                  516.8524780273438
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "description": "Combine design, engineering and AI in professional, production-ready experiences.",
+      "optionalProjectSourceText": "PROPOSED STAGE PROJECT\nThe Human Atlas\nAn AI-assisted interactive exploration of human psychology, neuroscience and behaviour."
+    }
+  ],
+  "sourceReferencePages": [
+    {
+      "page": 1,
+      "text": "DESIGN ENGINEERING  /  V1.0\n01 / 08\nTHE DESIGN ENGINEERING CURRICULUM\nDesign\nEngineering\nCONCEPT SYLLABUS  /  V1.0\nIntermediate to advanced  •  December 2026 – May 2027\n24\nWEEKS\n144\nCONCEPTS\n180\nEST. HOURS\n6\nSTAGES\nObjective\nDesign, build and deploy visually exceptional, technically sophisticated digital products. Build on existing\nReact, JavaScript, CSS and GSAP foundations rather than repeating beginner tutorials.\nSix-stage roadmap\n01\nVisual design & art direction\nWeeks 01–04  •  24 concepts\n02\nProduct design & design systems\nWeeks 05–08  •  24 concepts\n03\nAdvanced frontend engineering\nWeeks 09–12  •  24 concepts\n04\nMotion & interaction engineering\nWeeks 13–16  •  24 concepts\n05\nCreative coding & graphics\nWeeks 17–21  •  30 concepts\n06\nSpecialisation & production\nWeeks 22–24  •  18 concepts\nDesigned to run in parallel with AI Engineering V3.1. Suggested pace: 90 minutes per day, five days per week. Dates\nare indicative; progress matters more than strict deadlines.\n"
+    },
+    {
+      "page": 8,
+      "text": "DESIGN ENGINEERING  /  V1.0\n08 / 08\nLEARNING FRAMEWORK\nHow we will work\nWeekly rhythm\nDay 1\nConcepts & visual research\n90 min\nDay 2\nGuided implementation\n90 min\nDay 3\nIndependent exercises\n90 min\nDay 4\nCreative experimentation\n90 min\nDay 5\nProject development & refinement\n90 min\nDays 6–7\nRest, catch-up or recreational coding\nOptional\nTechnology stack\nVisual design\nFigma\nFrontend\nReact 19, Vite\nProgramming\nJavaScript, TypeScript\nStyling\nVanilla CSS, SVG\nAnimation\nGSAP\nComponents\nStorybook\nTesting\nVitest, React Testing Library, Playwright\nCreative coding\nCanvas API\n3D\nThree.js, React Three Fiber, Drei\nPhysics\nRapier\nShaders\nGLSL, WebGL\nData visualisation\nD3.js\nDeployment\nVercel\nLearning principles\nObserve → understand → recreate → experiment → refine. Use small exercises, hints before complete\nsolutions, and visible results. On lower-energy days, visual research and creative experiments are valid\nalternatives.\nTHE BIGGER PICTURE\nAI Product Engineering\nPair AI Engineering V3.1 with strong design and frontend skills. The 180-hour estimate is a structured\nintroduction to advanced practice, not a promise of mastery in every specialisation. Stage projects are optional\nbriefs.\n"
+    }
+  ]
+}

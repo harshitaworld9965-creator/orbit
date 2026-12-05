@@ -1,0 +1,73 @@
+{
+  "verified": true,
+  "results": [
+    {
+      "curriculum": "ai-engineering",
+      "stages": 6,
+      "modules": 24,
+      "concepts": 152,
+      "allUnchecked": true,
+      "verification": "Every concept matches independently extracted words in its PDF bounding box; column order retained (left top-to-bottom, then right top-to-bottom).",
+      "moduleConceptCounts": [
+        7,
+        7,
+        7,
+        7,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        7,
+        6,
+        7,
+        7,
+        6,
+        7,
+        6,
+        6
+      ]
+    },
+    {
+      "curriculum": "design-engineering",
+      "stages": 6,
+      "modules": 24,
+      "concepts": 144,
+      "allUnchecked": true,
+      "verification": "Every concept matches independently extracted words in its PDF bounding box; column order retained (left top-to-bottom, then right top-to-bottom).",
+      "moduleConceptCounts": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ]
+    }
+  ]
+}
