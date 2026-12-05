@@ -9,6 +9,7 @@ import './style.css';
 import AuthGate from './AuthGate.jsx';
 import { useOrbitState } from './useOrbitState.js';
 import SyncPanel, { syncLabel } from './SyncPanel.jsx';
+import PwaPrompt from './PwaPrompt.jsx';
 
 const seeds = [ai, design];
 function download(name, content, type = 'application/json') {
@@ -169,4 +170,11 @@ function App({ user }) {
     {toast && <div className="toast" role="status">{toast}</div>}
   </div>;
 }
-createRoot(document.getElementById('root')).render(<AuthGate><App /></AuthGate>);
+createRoot(document.getElementById('root')).render(
+  <>
+    <AuthGate>
+      <App />
+    </AuthGate>
+    <PwaPrompt />
+  </>
+);
