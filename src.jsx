@@ -4,15 +4,13 @@ import gsap from 'gsap';
 import ai from './data/ai-engineering.json';
 import design from './data/design-engineering.json';
 import { Icon, Mascot, EnergyFace } from './illustrations.jsx';
-import { ENERGY_LEVELS, STORAGE_KEY, localDay, flatten, progress, nextUnfinished, createInitialState, locate, renameNode, addNode, toggleTopic, moveNode, removeNode, restoreNode, validateState, readSavedState, saveState } from './model.mjs';
+import { ENERGY_LEVELS, localDay, flatten, progress, nextUnfinished, createInitialState, locate, renameNode, addNode, toggleTopic, moveNode, removeNode, restoreNode, validateState } from './model.mjs';
 import './style.css';
 import AuthGate from './AuthGate.jsx';
+import { useOrbitState } from './useOrbitState.js';
+import SyncPanel, { syncLabel } from './SyncPanel.jsx';
 
 const seeds = [ai, design];
-function boot() {
-  try { return readSavedState(window.localStorage, seeds); }
-  catch { return readSavedState({ getItem() { throw new Error(); } }, seeds); }
-}
 function download(name, content, type = 'application/json') {
   const url = URL.createObjectURL(new Blob([content], { type }));
   const anchor = document.createElement('a'); anchor.href = url; anchor.download = name; anchor.click();
@@ -46,14 +44,13 @@ function Dialog({ config, onClose, onSubmit }) {
     </form>
   </dialog>;
 }
-function App({user}) {
-  const [loaded] = useState(boot), [state, setState] = useState(loaded.state);
+function App({ user }) {
+  const { loaded, state, setState, storageError, blocked, setBlocked, sync, retrySync, useCloudCopy } = useOrbitState(user.id, seeds);
   const [page, setPage] = useState('Today'), [activeId, setActiveId] = useState(loaded.state.curricula[0]?.id), [stageId, setStageId] = useState(loaded.state.curricula[0]?.stages[0]?.id);
   const [open, setOpen] = useState(new Set([loaded.state.curricula[0]?.stages[0]?.modules[0]?.id]));
   const [editing, setEditing] = useState(false), [dialog, setDialog] = useState(null), [toast, setToast] = useState(null), [removed, setRemoved] = useState(null);
-  const [storageError, setStorageError] = useState(loaded.error), [blocked, setBlocked] = useState(loaded.recovery !== null);
   const [today, setToday] = useState(localDay()), [importError, setImportError] = useState('');
-  const root = useRef(), importInput = useRef(), skipSave = useRef(false), toastTimer = useRef(null);
+  const root = useRef(), importInput = useRef(), toastTimer = useRef(null);
   const curricula = state.curricula;
   const active = curricula.find(c => c.id === activeId) || curricula[0];
   const selectedStage = active?.stages.find(s => s.id === stageId) || active?.stages[0];
@@ -62,21 +59,10 @@ function App({user}) {
   const all = progress(state), allTopics = curricula.flatMap(flatten);
 
   useEffect(() => {
-    if (blocked) return;
-    if (skipSave.current) { skipSave.current = false; return; }
-    let error; try { error = saveState(window.localStorage, state); } catch { error = 'This browser is blocking saving. Keep this page open and download a backup.'; }
-    setStorageError(error);
-  }, [state, blocked]);
-  useEffect(() => {
-    const onStorage = event => {
-      if (event.key !== STORAGE_KEY || !event.newValue || blocked) return;
-      try { const next = validateState(JSON.parse(event.newValue)); skipSave.current = true; setState(next); setStorageError(null); }
-      catch { setStorageError('A change in another tab could not be read. This roadmap is still open; download a backup to keep a copy.'); }
-    };
     const tick = () => setToday(localDay());
-    const timer = setInterval(tick, 60000); window.addEventListener('storage', onStorage); window.addEventListener('focus', tick);
-    return () => { clearInterval(timer); window.removeEventListener('storage', onStorage); window.removeEventListener('focus', tick); };
-  }, [blocked]);
+    const timer = setInterval(tick, 60000); window.addEventListener('focus', tick);
+    return () => { clearInterval(timer); window.removeEventListener('focus', tick); };
+  }, []);
   useEffect(() => () => clearTimeout(toastTimer.current), []);
   useLayoutEffect(() => {
     const context = gsap.context(() => {
@@ -85,7 +71,7 @@ function App({user}) {
       gsap.to('.hero-art .mascot-body', { y: -9, rotation: 2, transformOrigin: '50% 70%', duration: 2.4, repeat: -1, yoyo: true, ease: 'sine.inOut' });
     }, root);
     return () => context.revert();
-  }, [page]);
+  }, [page, sync.ready]);
 
   function notify(text) { clearTimeout(toastTimer.current); setToast(text); toastTimer.current = setTimeout(() => setToast(null), 4500); }
   function changePage(next) { setPage(next); window.scrollTo({ top: 0 }); }
@@ -138,12 +124,15 @@ function App({user}) {
     } catch (error) { setImportError(error instanceof SyntaxError ? 'That file is not a valid JSON backup.' : error.message); }
   }
 
+  if (!sync.ready && !blocked) return <div ref={root} className={`app ${state.palette}`} style={{ minHeight: '100svh', display: 'grid', placeItems: 'center' }}><p role="status">Opening your cloud roadmap…</p></div>;
+
   return <div ref={root} className={`app ${state.palette}`}>
     <header><a className="brand" href="#" onClick={e => { e.preventDefault(); changePage('Today'); }} aria-label="Orbit home"><span className="brand-symbol"><Icon name="orbit" size={38} /></span>orbit<span className="brand-star"><Icon name="spark" size={20} /></span></a>
       <nav aria-label="Main navigation">{['Today', 'Roadmap', 'Progress'].map(p => <button key={p} className={page === p ? 'selected' : ''} aria-current={page === p ? 'page' : undefined} onClick={() => changePage(p)}><Icon name={p} />{p}</button>)}</nav>
       <div className="header-end"><span className="preview-tag">YOUR LEARNING SPACE</span><span className="avatar" title="Your personal space"><EnergyFace level={energy ?? 2} /></span></div>
     </header>
     <main>
+      <SyncPanel sync={sync} onBackup={backup} onRetry={retrySync} onUseCloud={useCloudCopy} />
       {(storageError || blocked) && <section className="save-warning" role="alert"><p>{storageError}</p><div><button className="text-button" onClick={blocked ? () => download('Orbit_Recovery.json', loaded.recovery) : backup}>{blocked ? 'Download recovery copy' : 'Download backup'}</button>{blocked && <button className="text-button" onClick={() => setDialog({ type: 'reset', heading: 'Begin a fresh roadmap?', description: 'Your unreadable save will be replaced. Download its recovery copy first to keep the original data.' })}>Start fresh</button>}</div></section>}
       {page === 'Today' && <>
         <section className="hero"><div className="hero-copy enter"><p className="eyebrow"><span className="spark"><Icon name="spark" size={18} /></span>YOUR OWN LITTLE LEARNING UNIVERSE</p><h1>Your pace.<br /><em>Your orbit.</em></h1><p className="intro">A place for your curiosity to grow.<br />One concept at a time. In your own rhythm.</p><div className="hero-foot"><span className="tiny-orbit"><Icon name="check" size={16} /></span>No deadlines. Just possibilities.</div></div><div className="hero-art enter"><div className="mascot-sticker">HELLO, CURIOUS HUMAN!</div><Mascot /><span className="orbit-badge">SMALL STEPS.<br />BIG UNIVERSE.</span></div></section>
@@ -168,20 +157,16 @@ function App({user}) {
           </> : <div className="empty-panel"><h3>Your first stage starts here.</h3><p>Add a stage to this subject, then give it a module and some topics.</p><button className="outline-button" onClick={() => { setEditing(true); askAdd(active.id, 'stage'); }}>Add stage</button></div>}</div>
         </div> : <div className="empty-panel"><h2>A fresh orbit.</h2><p>Add a subject to create your first learning path.</p><button className="outline-button" onClick={() => { setEditing(true); askAdd(null, 'subject'); }}>Add subject</button></div>}
         {removed && <div className="undo-banner" role="status"><span>Deleted “{removed.node.title}”.</span><button className="text-button" onClick={undoDelete}>Undo deletion</button></div>}
-        <div className="backup-panel"><div><h3>Your roadmap, kept close.</h3><p>Saved in this browser. A backup keeps a copy you can restore here or on another device. Account sync comes later.</p></div><div className="backup-actions"><button className="outline-button" onClick={backup}>Save backup</button><button className="text-button" onClick={() => importInput.current.click()}>Restore backup</button></div></div>
+        <div className="backup-panel"><div><h3>Your roadmap, kept close.</h3><p>Changes sync to your account when connected. Keep a backup of this copy before resolving edits made on different devices.</p></div><div className="backup-actions"><button className="outline-button" onClick={backup}>Save backup</button><button className="text-button" onClick={() => importInput.current.click()}>Restore backup</button></div></div>
         {importError && <p className="form-error" role="alert">{importError}</p>}
       </section>}
       {page === 'Progress' && <section className="progress-page enter"><p className="eyebrow">EVERY LITTLE THING YOU LEARN STAYS WITH YOU</p><div className="page-title"><h1>A growing<br /><em>universe.</em></h1><p>No streak to protect.<br />Just everything you’ve discovered.</p></div><div className="progress-hero"><div><span className="big-count">{all.completed}<span> / {all.total}</span></span><h2>{all.completed ? 'New connections, made by you.' : 'A whole universe ahead.'}</h2><p>{all.completed ? 'Concepts marked complete. Every one is yours to keep.' : 'Your first completed concept will appear here.'}</p><Meter node={state} label="All curricula progress" /><button className="outline-button" onClick={() => changePage('Roadmap')}>Explore your roadmap</button></div><div className="constellation" aria-label={`${all.completed} of ${all.total} concepts completed`}><svg viewBox="0 0 440 340" aria-hidden="true"><ellipse cx="220" cy="170" rx="180" ry="117" fill="none" stroke="currentColor" opacity=".15" transform="rotate(-24 220 170)" />{allTopics.length <= 600 ? allTopics.map((t, i) => { const a = i * 2.39996, r = all.total === 1 ? 35 : 20 + Math.sqrt(i / Math.max(1, all.total - 1)) * 167, x = 220 + Math.cos(a) * r, y = 170 + Math.sin(a) * r * .76; return <circle key={t.id} cx={x} cy={y} r={all.total > 80 ? 3.5 : 7} fill={t.completed ? (i % 2 ? '#fff5b4' : '#d9f49f') : '#aa91ed'} className={t.completed ? 'learned-dot' : 'waiting-dot'} />; }) : <text x="220" y="180" textAnchor="middle" fontSize="36" fontWeight="800">{all.percent}%</text>}<circle cx="220" cy="170" r="16" fill="#ffab94" /></svg><span>{allTopics.length <= 600 ? 'ONE LITTLE PLANET FOR EVERY CONCEPT' : 'YOUR UNIVERSE OF LEARNING'}</span></div></div>
         <div className="progress-tracks">{curricula.map((c, i) => { const p = progress(c); return <article key={c.id}><div className={`progress-ring ring-${i % 2}`} style={{ '--angle': `${p.total ? p.completed / p.total * 360 : 0}deg` }}><span>{p.percent}<small>%</small></span></div><div><p className="eyebrow">YOUR LEARNING PATH</p><h2>{c.title}</h2><p>{p.completed} of {p.total} concepts complete</p><button className="text-button" onClick={() => explore(c)}>Visit your path</button></div><div className="stage-progress-list">{c.stages.map(s => <div key={s.id}><span>{s.title}</span><small>{progress(s).completed} / {progress(s).total}</small><Meter node={s} label={`${c.title}: ${s.title}`} /></div>)}</div></article>; })}</div><p className="progress-note">A break doesn’t erase a thing. Your learning belongs to you.</p></section>}
-      <footer><span className="footer-brand"><Icon name="orbit" />Learn in your own rhythm.</span><div className="palette-picker" aria-label="Colour direction"><span>PICK YOUR FLAVOUR</span><button aria-pressed={state.palette === 'ink'} className={state.palette === 'ink' ? 'active' : ''} onClick={() => update(old => ({ ...old, palette: 'ink' }))}><i className="ink-swatch" />Lilac</button><button aria-pressed={state.palette === 'plum'} className={state.palette === 'plum' ? 'active' : ''} onClick={() => update(old => ({ ...old, palette: 'plum' }))}><i className="plum-swatch" />Bubblegum</button></div><span className="footer-note" role="status">{blocked ? 'Saving paused' : storageError ? 'Couldn’t save · Keep this page open' : 'Saved on this device'}</span></footer>
+      <footer><span className="footer-brand"><Icon name="orbit" />Learn in your own rhythm.</span><div className="palette-picker" aria-label="Colour direction"><span>PICK YOUR FLAVOUR</span><button aria-pressed={state.palette === 'ink'} className={state.palette === 'ink' ? 'active' : ''} onClick={() => update(old => ({ ...old, palette: 'ink' }))}><i className="ink-swatch" />Lilac</button><button aria-pressed={state.palette === 'plum'} className={state.palette === 'plum' ? 'active' : ''} onClick={() => update(old => ({ ...old, palette: 'plum' }))}><i className="plum-swatch" />Bubblegum</button></div><span className="footer-note" role="status">{blocked ? 'Saving paused' : storageError ? 'Local backup unavailable' : syncLabel(sync)}</span></footer>
     </main>
     <input ref={importInput} className="visually-hidden" type="file" accept="application/json,.json" onChange={readImport} aria-label="Restore Orbit backup file" tabIndex={-1} />
     {dialog && <Dialog key={`${dialog.type}-${dialog.id || dialog.parentId || 'root'}`} config={dialog} onClose={() => setDialog(null)} onSubmit={submitDialog} />}
     {toast && <div className="toast" role="status">{toast}</div>}
   </div>;
 }
-createRoot(document.getElementById('root')).render(
-  <AuthGate>
-    <App />
-  </AuthGate>
-);
+createRoot(document.getElementById('root')).render(<AuthGate><App /></AuthGate>);
