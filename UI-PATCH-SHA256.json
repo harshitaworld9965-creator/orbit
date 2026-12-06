@@ -1,0 +1,12 @@
+{
+  "baseline_commit": "74b1ae53c47b4364fea97f5ed649cfe5adac0b52",
+  "files": {
+    "src.jsx": "8bc1870e897cb2f5b17385979f2f6c5739a741a9f45c25bb34b4300a05d03a3e",
+    "ProjectLab.jsx": "f35879b069205edeab9739ddf369eca998853a969eb8090a35739737b11289eb",
+    "ProgressPage.jsx": "8b6c15bc1a2150bd4891a6bc889f81b7dc22f09cafc4353be7a0fe541d76a4e1",
+    "progress-view.mjs": "e642dfe92eb9740e7122492813cd78960d082df2dc4fa3481934fd340cfe7190",
+    "orbit-ux.css": "1660458d75fdf25dfcec271ea4f8b9d531144a5fa2145d333ee1a5baf74ea7f1",
+    "progress-view.test.mjs": "2eded30503e770039d7acb0f807c579cbc3ccbafaa190f2fc7b5a508d4603cea",
+    "ORBIT-UI-HANDOFF.md": "40fc08b29f7fed1c7288e961f56978c8ddcff161c2bb21e4c1b159c43825d1b4"
+  }
+}
