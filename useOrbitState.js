@@ -1,8 +1,9 @@
+import { upgradeCurricula } from './curriculum-upgrade.mjs';
 import { useState, useRef, useEffect, useCallback } from 'react';
 import { bootstrapAccount, accountCacheKey, createSyncController } from './sync-core.mjs';
 import { loadOrbitState, saveOrbitState } from './cloudStore.js';
 
-export function useOrbitState(userId, seeds) {
+export function useOrbitState(userId, seeds, fluencySeed) {
   const [loaded] = useState(() => {
     try { return bootstrapAccount(window.localStorage, userId, seeds); }
     catch { return bootstrapAccount({ getItem() { throw new Error(); } }, userId, seeds); }
@@ -25,6 +26,7 @@ export function useOrbitState(userId, seeds) {
     if (blocked) { setSync({ phase: 'blocked', error: null, dirty: false, ready: true }); return; }
     const instance = createSyncController({
       userId,
+      upgrade: value => upgradeCurricula(value, fluencySeed),
       initial: cacheMeta.current,
       getLocal: () => latest.current,
       replaceLocal: next => { latest.current = next; renderState(next); },
@@ -55,7 +57,7 @@ export function useOrbitState(userId, seeds) {
       document.removeEventListener('visibilitychange', refresh);
       instance.dispose(); if (controller.current === instance) controller.current = null;
     };
-  }, [userId, blocked]);
+  }, [userId, blocked, fluencySeed]);
 
   return {
     loaded, state, setState, blocked, setBlocked, storageError, sync,
@@ -63,3 +65,4 @@ export function useOrbitState(userId, seeds) {
     useCloudCopy: () => controller.current?.useCloud(),
   };
 }
+

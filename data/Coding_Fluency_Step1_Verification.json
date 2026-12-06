@@ -1,0 +1,229 @@
+{
+  "step": 1,
+  "status": "verified-data-only-not-active-in-app",
+  "repository": "harshitaworld9965-creator/orbit",
+  "auditedCommit": "c1ae5c61ff63076ab0c4484796e370454aabaa34",
+  "sources": {
+    "filename": "Coding_Fluency_Lab_Curriculum_V1.0.pdf",
+    "sha256": "73aacff63e5c5aea8600a6dc230ef54b460864d073a2afee52106b6154f53b39",
+    "structuredFilename": "coding-fluency-curriculum-v1.0.json",
+    "structuredSha256": "cbbe1bc6c98d1b4fd74c95cad0a339f7d93ff7beba9555d495c775a88835f11b"
+  },
+  "counts": {
+    "stages": 6,
+    "modules": 24,
+    "topics": 144,
+    "uniqueIds": 175
+  },
+  "checks": [
+    {
+      "stageId": "cfl-s01",
+      "moduleId": "cfl-m01",
+      "page": 2,
+      "topicCount": 6,
+      "exactMatch": true
+    },
+    {
+      "stageId": "cfl-s01",
+      "moduleId": "cfl-m02",
+      "page": 2,
+      "topicCount": 6,
+      "exactMatch": true
+    },
+    {
+      "stageId": "cfl-s01",
+      "moduleId": "cfl-m03",
+      "page": 2,
+      "topicCount": 6,
+      "exactMatch": true
+    },
+    {
+      "stageId": "cfl-s01",
+      "moduleId": "cfl-m04",
+      "page": 2,
+      "topicCount": 6,
+      "exactMatch": true
+    },
+    {
+      "stageId": "cfl-s02",
+      "moduleId": "cfl-m05",
+      "page": 3,
+      "topicCount": 6,
+      "exactMatch": true
+    },
+    {
+      "stageId": "cfl-s02",
+      "moduleId": "cfl-m06",
+      "page": 3,
+      "topicCount": 6,
+      "exactMatch": true
+    },
+    {
+      "stageId": "cfl-s02",
+      "moduleId": "cfl-m07",
+      "page": 3,
+      "topicCount": 6,
+      "exactMatch": true
+    },
+    {
+      "stageId": "cfl-s02",
+      "moduleId": "cfl-m08",
+      "page": 3,
+      "topicCount": 6,
+      "exactMatch": true
+    },
+    {
+      "stageId": "cfl-s03",
+      "moduleId": "cfl-m09",
+      "page": 4,
+      "topicCount": 6,
+      "exactMatch": true
+    },
+    {
+      "stageId": "cfl-s03",
+      "moduleId": "cfl-m10",
+      "page": 4,
+      "topicCount": 6,
+      "exactMatch": true
+    },
+    {
+      "stageId": "cfl-s03",
+      "moduleId": "cfl-m11",
+      "page": 4,
+      "topicCount": 6,
+      "exactMatch": true
+    },
+    {
+      "stageId": "cfl-s03",
+      "moduleId": "cfl-m12",
+      "page": 4,
+      "topicCount": 6,
+      "exactMatch": true
+    },
+    {
+      "stageId": "cfl-s04",
+      "moduleId": "cfl-m13",
+      "page": 5,
+      "topicCount": 6,
+      "exactMatch": true
+    },
+    {
+      "stageId": "cfl-s04",
+      "moduleId": "cfl-m14",
+      "page": 5,
+      "topicCount": 6,
+      "exactMatch": true
+    },
+    {
+      "stageId": "cfl-s04",
+      "moduleId": "cfl-m15",
+      "page": 5,
+      "topicCount": 6,
+      "exactMatch": true
+    },
+    {
+      "stageId": "cfl-s04",
+      "moduleId": "cfl-m16",
+      "page": 5,
+      "topicCount": 6,
+      "exactMatch": true
+    },
+    {
+      "stageId": "cfl-s05",
+      "moduleId": "cfl-m17",
+      "page": 6,
+      "topicCount": 6,
+      "exactMatch": true
+    },
+    {
+      "stageId": "cfl-s05",
+      "moduleId": "cfl-m18",
+      "page": 6,
+      "topicCount": 6,
+      "exactMatch": true
+    },
+    {
+      "stageId": "cfl-s05",
+      "moduleId": "cfl-m19",
+      "page": 6,
+      "topicCount": 6,
+      "exactMatch": true
+    },
+    {
+      "stageId": "cfl-s05",
+      "moduleId": "cfl-m20",
+      "page": 6,
+      "topicCount": 6,
+      "exactMatch": true
+    },
+    {
+      "stageId": "cfl-s06",
+      "moduleId": "cfl-m21",
+      "page": 7,
+      "topicCount": 6,
+      "exactMatch": true
+    },
+    {
+      "stageId": "cfl-s06",
+      "moduleId": "cfl-m22",
+      "page": 7,
+      "topicCount": 6,
+      "exactMatch": true
+    },
+    {
+      "stageId": "cfl-s06",
+      "moduleId": "cfl-m23",
+      "page": 7,
+      "topicCount": 6,
+      "exactMatch": true
+    },
+    {
+      "stageId": "cfl-s06",
+      "moduleId": "cfl-m24",
+      "page": 7,
+      "topicCount": 6,
+      "exactMatch": true
+    }
+  ],
+  "sourceLabelsVerified": true,
+  "energyDescriptionsVerified": true,
+  "initialFluency": "not-started",
+  "existingModelValidation": "passed: adapted track accepted by current model; existing two track objects and simulated 4 AI + 2 Design completions remain identical",
+  "liveDatabaseInspection": {
+    "projectName": "daily-ledger",
+    "table": "public.orbit_user_state",
+    "storage": "jsonb state",
+    "schemaVersion": 1,
+    "primaryKey": "user_id",
+    "rlsEnabled": true,
+    "ownerPolicies": [
+      "SELECT",
+      "INSERT",
+      "UPDATE"
+    ],
+    "revisionTriggerPresent": true,
+    "observedExistingProgress": {
+      "AI Engineering": 4,
+      "Design Engineering": 2
+    },
+    "schemaChangeNeededForNewTrack": false,
+    "mutationsPerformed": false
+  },
+  "remainingSteps": [
+    "canonical JSON equality for sync comparisons",
+    "additive idempotent state upgrade after cloud hydration",
+    "five-state fluency model and validation",
+    "distinct track accent and icon",
+    "energy-aware practice UI",
+    "migration and sync regression checks",
+    "local UI and PWA build checks",
+    "user-led device checks and deployment"
+  ],
+  "syncFinding": {
+    "issue": "Raw JSON.stringify equality depends on object property order",
+    "reproduction": "Mock cloud reordered object keys after saving a single new-track edit",
+    "writesForOneEdit": 2,
+    "dirtyAfterAcknowledgement": true,
+    "status": "Fix required before enabling the new track; no live writes were performed"
+  }
+}

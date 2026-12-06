@@ -1,3 +1,4 @@
+import { stableStringify } from './stable-json.mjs';
 import { createInitialState, validateState, STORAGE_KEY } from './model.mjs';
 
 export const accountCacheKey = userId => `orbit.sync.v1.${userId}`;
@@ -24,7 +25,7 @@ export function bootstrapAccount(storage, userId, seeds) {
     if (legacy !== null && (!owner || owner === userId)) {
       try {
         const state = validateState(JSON.parse(legacy));
-        const localChanges = JSON.stringify(state.curricula) !== JSON.stringify(fresh.curricula) || state.palette !== 'ink' || state.paused || state.checkIn.energy !== null;
+        const localChanges = stableStringify(state.curricula) !== stableStringify(fresh.curricula) || state.palette !== 'ink' || state.paused || state.checkIn.energy !== null;
         storage.setItem(ownerKey, userId);
         const result = { state, baseline: null, revision: null, localChanges };
         storage.setItem(accountCacheKey(userId), JSON.stringify(result));
@@ -35,12 +36,12 @@ export function bootstrapAccount(storage, userId, seeds) {
   } catch { return { ...fallback, error: 'This browser is blocking local saving. Keep a downloaded backup of your changes.' }; }
 }
 
-export function createSyncController({ userId, initial, getLocal, replaceLocal, load, save, writeCache, archiveLocal, onStatus, debounceMs = 600, requestTimeoutMs = 20000 }) {
-  let baseline = initial.baseline, revision = initial.revision;
+export function createSyncController({ userId, initial, getLocal, replaceLocal, load, save, writeCache, archiveLocal, onStatus, debounceMs = 600, requestTimeoutMs = 20000, upgrade = state => state }) {
+  let baseline = initial.baseline === null ? null : stableStringify(JSON.parse(initial.baseline)), revision = initial.revision;
   let localChanges = initial.localChanges, loaded = false, busy = false, conflict = false, disposed = false, timer;
   let phase = 'loading', lastError = null;
-  const initialJSON = JSON.stringify(getLocal());
-  const encode = () => JSON.stringify(getLocal());
+  const initialJSON = stableStringify(getLocal());
+  const encode = () => stableStringify(getLocal());
   const dirty = () => baseline === null ? localChanges || encode() !== initialJSON : encode() !== baseline;
   function emit(next, error = null) {
     phase = next; lastError = error;
@@ -54,8 +55,17 @@ export function createSyncController({ userId, initial, getLocal, replaceLocal, 
     validateState(row.state);
     if (!Number.isSafeInteger(row.revision) || row.revision < 0) throw new Error('Invalid cloud revision.');
     if (apply) replaceLocal(row.state);
-    baseline = JSON.stringify(row.state); revision = row.revision; loaded = true; localChanges = false;
+    baseline = stableStringify(row.state); revision = row.revision; loaded = true; localChanges = false;
     cache();
+  }
+  function applyUpgrade() {
+    const before = getLocal(), next = upgrade(before);
+    if (next !== before) {
+      validateState(next);
+      archiveLocal(before);
+      replaceLocal(next); localChanges = true;
+    }
+    cache(); return dirty();
   }
   async function request(work) {
     let timeout;
@@ -80,15 +90,15 @@ export function createSyncController({ userId, initial, getLocal, replaceLocal, 
       if (!row) {
         if (force) throw new Error('There is no cloud copy to load. Your local copy has been kept.');
         loaded = true; revision = null; baseline = null; localChanges = true;
-        cache(); emit('pending'); followUp = true;
+        applyUpgrade(); emit('pending'); followUp = true;
       } else {
         validateState(row.state);
-        const remoteJSON = JSON.stringify(row.state), localJSON = encode();
+        const remoteJSON = stableStringify(row.state), localJSON = encode();
         if (force || !dirty() || remoteJSON === localJSON) {
-          conflict = false; acknowledge(row, remoteJSON !== localJSON); emit('synced');
+          conflict = false; acknowledge(row, remoteJSON !== localJSON); followUp = applyUpgrade(); emit(followUp ? 'pending' : 'synced');
         } else if (baseline !== null && remoteJSON === baseline) {
           // Only this device changed; retain its pending work and use the current server revision.
-          revision = row.revision; loaded = true; cache(); emit('pending'); followUp = true;
+          revision = row.revision; loaded = true; applyUpgrade(); emit('pending'); followUp = true;
         } else {
           conflict = true; emit('conflict', 'Both this device and the cloud have changes. Your local copy is kept; automatic saving is paused.');
         }
@@ -136,3 +146,4 @@ export function createSyncController({ userId, initial, getLocal, replaceLocal, 
     inspect: () => ({ baseline, revision, phase, dirty: dirty(), loaded, conflict }),
   };
 }
+

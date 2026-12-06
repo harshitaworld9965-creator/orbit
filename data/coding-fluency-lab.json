@@ -1,0 +1,1539 @@
+{
+  "id": "coding-fluency-lab",
+  "version": "1.0.0",
+  "title": "Coding Fluency Lab",
+  "format": "sequential, practice-first, self-paced",
+  "stages": [
+    {
+      "id": "cfl-s01",
+      "title": "CSS Fluency",
+      "outcome": "Independently recreate responsive website layouts from visual references without copying their source code.",
+      "milestone": "The Editorial Studio",
+      "modules": [
+        {
+          "id": "cfl-m01",
+          "title": "Foundations and visual styling",
+          "concepts": [
+            {
+              "id": "cfl-m01-t01",
+              "title": "Semantic HTML and CSS selectors",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 2
+              }
+            },
+            {
+              "id": "cfl-m01-t02",
+              "title": "Cascade, specificity and inheritance",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 2
+              }
+            },
+            {
+              "id": "cfl-m01-t03",
+              "title": "Box model and box sizing",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 2
+              }
+            },
+            {
+              "id": "cfl-m01-t04",
+              "title": "CSS units and sizing",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 2
+              }
+            },
+            {
+              "id": "cfl-m01-t05",
+              "title": "Typography, colours, backgrounds and gradients",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 2
+              }
+            },
+            {
+              "id": "cfl-m01-t06",
+              "title": "CSS custom properties",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 2
+              }
+            }
+          ]
+        },
+        {
+          "id": "cfl-m02",
+          "title": "Layout engineering",
+          "concepts": [
+            {
+              "id": "cfl-m02-t01",
+              "title": "Normal document flow",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 2
+              }
+            },
+            {
+              "id": "cfl-m02-t02",
+              "title": "Display properties",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 2
+              }
+            },
+            {
+              "id": "cfl-m02-t03",
+              "title": "Flexbox",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 2
+              }
+            },
+            {
+              "id": "cfl-m02-t04",
+              "title": "CSS Grid",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 2
+              }
+            },
+            {
+              "id": "cfl-m02-t05",
+              "title": "Alignment, spacing and sizing relationships",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 2
+              }
+            },
+            {
+              "id": "cfl-m02-t06",
+              "title": "Nested and complex layouts",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 2
+              }
+            }
+          ]
+        },
+        {
+          "id": "cfl-m03",
+          "title": "Positioning and responsiveness",
+          "concepts": [
+            {
+              "id": "cfl-m03-t01",
+              "title": "Relative and absolute positioning",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 2
+              }
+            },
+            {
+              "id": "cfl-m03-t02",
+              "title": "Fixed and sticky positioning",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 2
+              }
+            },
+            {
+              "id": "cfl-m03-t03",
+              "title": "Z-index and stacking contexts",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 2
+              }
+            },
+            {
+              "id": "cfl-m03-t04",
+              "title": "Overflow and clipping",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 2
+              }
+            },
+            {
+              "id": "cfl-m03-t05",
+              "title": "Media and container queries",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 2
+              }
+            },
+            {
+              "id": "cfl-m03-t06",
+              "title": "Fluid sizing using min(), max() and clamp()",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 2
+              }
+            }
+          ]
+        },
+        {
+          "id": "cfl-m04",
+          "title": "Creative CSS",
+          "concepts": [
+            {
+              "id": "cfl-m04-t01",
+              "title": "Pseudo-elements and pseudo-classes",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 2
+              }
+            },
+            {
+              "id": "cfl-m04-t02",
+              "title": "CSS transforms",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 2
+              }
+            },
+            {
+              "id": "cfl-m04-t03",
+              "title": "Transitions and keyframe animations",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 2
+              }
+            },
+            {
+              "id": "cfl-m04-t04",
+              "title": "Filters and backdrop filters",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 2
+              }
+            },
+            {
+              "id": "cfl-m04-t05",
+              "title": "Clip paths, masks and blend modes",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 2
+              }
+            },
+            {
+              "id": "cfl-m04-t06",
+              "title": "Interactive states and advanced styling",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 2
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cfl-s02",
+      "title": "JavaScript Fluency",
+      "outcome": "Independently implement interactive browser functionality, manipulate data and communicate with APIs.",
+      "milestone": "The Interaction Playground",
+      "modules": [
+        {
+          "id": "cfl-m05",
+          "title": "Core programming",
+          "concepts": [
+            {
+              "id": "cfl-m05-t01",
+              "title": "Variables, data types and operators",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 3
+              }
+            },
+            {
+              "id": "cfl-m05-t02",
+              "title": "Conditional logic",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 3
+              }
+            },
+            {
+              "id": "cfl-m05-t03",
+              "title": "Loops and iteration",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 3
+              }
+            },
+            {
+              "id": "cfl-m05-t04",
+              "title": "Functions and arrow functions",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 3
+              }
+            },
+            {
+              "id": "cfl-m05-t05",
+              "title": "Scope and closures",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 3
+              }
+            },
+            {
+              "id": "cfl-m05-t06",
+              "title": "Destructuring, spread and rest syntax",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 3
+              }
+            }
+          ]
+        },
+        {
+          "id": "cfl-m06",
+          "title": "Working with data",
+          "concepts": [
+            {
+              "id": "cfl-m06-t01",
+              "title": "Arrays and objects",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 3
+              }
+            },
+            {
+              "id": "cfl-m06-t02",
+              "title": "Map, filter and reduce",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 3
+              }
+            },
+            {
+              "id": "cfl-m06-t03",
+              "title": "Find, some, every and sorting",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 3
+              }
+            },
+            {
+              "id": "cfl-m06-t04",
+              "title": "Object manipulation",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 3
+              }
+            },
+            {
+              "id": "cfl-m06-t05",
+              "title": "References, copying and immutability",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 3
+              }
+            },
+            {
+              "id": "cfl-m06-t06",
+              "title": "Data transformation and problem decomposition",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 3
+              }
+            }
+          ]
+        },
+        {
+          "id": "cfl-m07",
+          "title": "Browser programming",
+          "concepts": [
+            {
+              "id": "cfl-m07-t01",
+              "title": "DOM selection and manipulation",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 3
+              }
+            },
+            {
+              "id": "cfl-m07-t02",
+              "title": "Event listeners and event objects",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 3
+              }
+            },
+            {
+              "id": "cfl-m07-t03",
+              "title": "Event propagation and delegation",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 3
+              }
+            },
+            {
+              "id": "cfl-m07-t04",
+              "title": "Form inputs and validation",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 3
+              }
+            },
+            {
+              "id": "cfl-m07-t05",
+              "title": "Element dimensions, coordinates and scrolling",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 3
+              }
+            },
+            {
+              "id": "cfl-m07-t06",
+              "title": "Timers and browser storage",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 3
+              }
+            }
+          ]
+        },
+        {
+          "id": "cfl-m08",
+          "title": "Asynchronous JavaScript",
+          "concepts": [
+            {
+              "id": "cfl-m08-t01",
+              "title": "Callbacks and asynchronous execution",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 3
+              }
+            },
+            {
+              "id": "cfl-m08-t02",
+              "title": "Promises",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 3
+              }
+            },
+            {
+              "id": "cfl-m08-t03",
+              "title": "Async/await",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 3
+              }
+            },
+            {
+              "id": "cfl-m08-t04",
+              "title": "Fetch API and JSON",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 3
+              }
+            },
+            {
+              "id": "cfl-m08-t05",
+              "title": "Error handling and debugging",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 3
+              }
+            },
+            {
+              "id": "cfl-m08-t06",
+              "title": "ES modules, imports and exports",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 3
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cfl-s03",
+      "title": "React Fluency",
+      "outcome": "Independently build a complete interactive React application from an empty Vite project.",
+      "milestone": "The Personal Workspace",
+      "modules": [
+        {
+          "id": "cfl-m09",
+          "title": "React foundations",
+          "concepts": [
+            {
+              "id": "cfl-m09-t01",
+              "title": "JSX and rendering",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 4
+              }
+            },
+            {
+              "id": "cfl-m09-t02",
+              "title": "Functional components",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 4
+              }
+            },
+            {
+              "id": "cfl-m09-t03",
+              "title": "Props and component composition",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 4
+              }
+            },
+            {
+              "id": "cfl-m09-t04",
+              "title": "Conditional rendering",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 4
+              }
+            },
+            {
+              "id": "cfl-m09-t05",
+              "title": "Rendering lists and keys",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 4
+              }
+            },
+            {
+              "id": "cfl-m09-t06",
+              "title": "Component organization",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 4
+              }
+            }
+          ]
+        },
+        {
+          "id": "cfl-m10",
+          "title": "State and interactivity",
+          "concepts": [
+            {
+              "id": "cfl-m10-t01",
+              "title": "useState",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 4
+              }
+            },
+            {
+              "id": "cfl-m10-t02",
+              "title": "Event handling",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 4
+              }
+            },
+            {
+              "id": "cfl-m10-t03",
+              "title": "Controlled form inputs",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 4
+              }
+            },
+            {
+              "id": "cfl-m10-t04",
+              "title": "Updating objects and arrays in state",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 4
+              }
+            },
+            {
+              "id": "cfl-m10-t05",
+              "title": "Lifting state up",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 4
+              }
+            },
+            {
+              "id": "cfl-m10-t06",
+              "title": "Derived state and state ownership",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 4
+              }
+            }
+          ]
+        },
+        {
+          "id": "cfl-m11",
+          "title": "Hooks and application behaviour",
+          "concepts": [
+            {
+              "id": "cfl-m11-t01",
+              "title": "useEffect and synchronization",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 4
+              }
+            },
+            {
+              "id": "cfl-m11-t02",
+              "title": "Effect dependencies and cleanup",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 4
+              }
+            },
+            {
+              "id": "cfl-m11-t03",
+              "title": "useRef",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 4
+              }
+            },
+            {
+              "id": "cfl-m11-t04",
+              "title": "useReducer",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 4
+              }
+            },
+            {
+              "id": "cfl-m11-t05",
+              "title": "Context and useContext",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 4
+              }
+            },
+            {
+              "id": "cfl-m11-t06",
+              "title": "Custom hooks",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 4
+              }
+            }
+          ]
+        },
+        {
+          "id": "cfl-m12",
+          "title": "Practical React architecture",
+          "concepts": [
+            {
+              "id": "cfl-m12-t01",
+              "title": "Component lifecycle and re-rendering",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 4
+              }
+            },
+            {
+              "id": "cfl-m12-t02",
+              "title": "Client-side routing",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 4
+              }
+            },
+            {
+              "id": "cfl-m12-t03",
+              "title": "API integration and asynchronous state",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 4
+              }
+            },
+            {
+              "id": "cfl-m12-t04",
+              "title": "Loading, error and empty states",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 4
+              }
+            },
+            {
+              "id": "cfl-m12-t05",
+              "title": "Reusable component patterns",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 4
+              }
+            },
+            {
+              "id": "cfl-m12-t06",
+              "title": "Performance fundamentals and memoization",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 4
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cfl-s04",
+      "title": "GSAP Fluency",
+      "outcome": "Independently choreograph complex, interactive animations inside React applications.",
+      "milestone": "The Motion Laboratory",
+      "modules": [
+        {
+          "id": "cfl-m13",
+          "title": "Animation foundations",
+          "concepts": [
+            {
+              "id": "cfl-m13-t01",
+              "title": "GSAP setup and element targeting",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 5
+              }
+            },
+            {
+              "id": "cfl-m13-t02",
+              "title": "gsap.to(), gsap.from() and gsap.fromTo()",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 5
+              }
+            },
+            {
+              "id": "cfl-m13-t03",
+              "title": "Duration, delay and easing",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 5
+              }
+            },
+            {
+              "id": "cfl-m13-t04",
+              "title": "Transform properties and transform origin",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 5
+              }
+            },
+            {
+              "id": "cfl-m13-t05",
+              "title": "Staggered animations",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 5
+              }
+            },
+            {
+              "id": "cfl-m13-t06",
+              "title": "Repeat and yoyo behaviour",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 5
+              }
+            }
+          ]
+        },
+        {
+          "id": "cfl-m14",
+          "title": "Timelines and choreography",
+          "concepts": [
+            {
+              "id": "cfl-m14-t01",
+              "title": "Creating GSAP timelines",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 5
+              }
+            },
+            {
+              "id": "cfl-m14-t02",
+              "title": "Timeline position parameters",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 5
+              }
+            },
+            {
+              "id": "cfl-m14-t03",
+              "title": "Labels and relative positioning",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 5
+              }
+            },
+            {
+              "id": "cfl-m14-t04",
+              "title": "Sequencing and overlapping animations",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 5
+              }
+            },
+            {
+              "id": "cfl-m14-t05",
+              "title": "Playback controls and callbacks",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 5
+              }
+            },
+            {
+              "id": "cfl-m14-t06",
+              "title": "Nested and reusable timelines",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 5
+              }
+            }
+          ]
+        },
+        {
+          "id": "cfl-m15",
+          "title": "Scroll-driven animation",
+          "concepts": [
+            {
+              "id": "cfl-m15-t01",
+              "title": "ScrollTrigger fundamentals",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 5
+              }
+            },
+            {
+              "id": "cfl-m15-t02",
+              "title": "Start and end positions",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 5
+              }
+            },
+            {
+              "id": "cfl-m15-t03",
+              "title": "Scrubbing and pinning",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 5
+              }
+            },
+            {
+              "id": "cfl-m15-t04",
+              "title": "Scroll-triggered timelines",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 5
+              }
+            },
+            {
+              "id": "cfl-m15-t05",
+              "title": "Responsive animations with matchMedia",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 5
+              }
+            },
+            {
+              "id": "cfl-m15-t06",
+              "title": "ScrollTrigger refreshing and cleanup",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 5
+              }
+            }
+          ]
+        },
+        {
+          "id": "cfl-m16",
+          "title": "Interactive motion in React",
+          "concepts": [
+            {
+              "id": "cfl-m16-t01",
+              "title": "GSAP integration using useGSAP",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 5
+              }
+            },
+            {
+              "id": "cfl-m16-t02",
+              "title": "Scoped selectors and animation contexts",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 5
+              }
+            },
+            {
+              "id": "cfl-m16-t03",
+              "title": "Hover and click-driven animations",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 5
+              }
+            },
+            {
+              "id": "cfl-m16-t04",
+              "title": "Cursor-following and pointer-driven motion",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 5
+              }
+            },
+            {
+              "id": "cfl-m16-t05",
+              "title": "SVG animation fundamentals",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 5
+              }
+            },
+            {
+              "id": "cfl-m16-t06",
+              "title": "Animation cleanup and reduced-motion support",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 5
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cfl-s05",
+      "title": "Creative Frontend Engineering",
+      "outcome": "Build distinctive, visually sophisticated portfolio experiences rather than generic template-based websites.",
+      "milestone": "The Digital Experience",
+      "modules": [
+        {
+          "id": "cfl-m17",
+          "title": "Interface implementation",
+          "concepts": [
+            {
+              "id": "cfl-m17-t01",
+              "title": "Translating design references into code",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 6
+              }
+            },
+            {
+              "id": "cfl-m17-t02",
+              "title": "Design tokens and CSS variables",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 6
+              }
+            },
+            {
+              "id": "cfl-m17-t03",
+              "title": "Responsive typography systems",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 6
+              }
+            },
+            {
+              "id": "cfl-m17-t04",
+              "title": "Reusable visual components",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 6
+              }
+            },
+            {
+              "id": "cfl-m17-t05",
+              "title": "Component variants and interaction states",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 6
+              }
+            },
+            {
+              "id": "cfl-m17-t06",
+              "title": "Pixel-level visual refinement",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 6
+              }
+            }
+          ]
+        },
+        {
+          "id": "cfl-m18",
+          "title": "Advanced interaction patterns",
+          "concepts": [
+            {
+              "id": "cfl-m18-t01",
+              "title": "Custom cursors and magnetic buttons",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 6
+              }
+            },
+            {
+              "id": "cfl-m18-t02",
+              "title": "Animated navigation menus",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 6
+              }
+            },
+            {
+              "id": "cfl-m18-t03",
+              "title": "Accordions, tabs and overlays",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 6
+              }
+            },
+            {
+              "id": "cfl-m18-t04",
+              "title": "Interactive carousels and galleries",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 6
+              }
+            },
+            {
+              "id": "cfl-m18-t05",
+              "title": "Page and route transitions",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 6
+              }
+            },
+            {
+              "id": "cfl-m18-t06",
+              "title": "Drag-based interactions",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 6
+              }
+            }
+          ]
+        },
+        {
+          "id": "cfl-m19",
+          "title": "Experimental frontend",
+          "concepts": [
+            {
+              "id": "cfl-m19-t01",
+              "title": "SVG shapes, paths and coordinate systems",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 6
+              }
+            },
+            {
+              "id": "cfl-m19-t02",
+              "title": "SVG masks and clipping",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 6
+              }
+            },
+            {
+              "id": "cfl-m19-t03",
+              "title": "Canvas API fundamentals",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 6
+              }
+            },
+            {
+              "id": "cfl-m19-t04",
+              "title": "Generative visual patterns",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 6
+              }
+            },
+            {
+              "id": "cfl-m19-t05",
+              "title": "Pointer-responsive visual effects",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 6
+              }
+            },
+            {
+              "id": "cfl-m19-t06",
+              "title": "Combining DOM, SVG and Canvas experiences",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 6
+              }
+            }
+          ]
+        },
+        {
+          "id": "cfl-m20",
+          "title": "Immersive web experiences",
+          "concepts": [
+            {
+              "id": "cfl-m20-t01",
+              "title": "Scroll-based storytelling",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 6
+              }
+            },
+            {
+              "id": "cfl-m20-t02",
+              "title": "Parallax and layered compositions",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 6
+              }
+            },
+            {
+              "id": "cfl-m20-t03",
+              "title": "Text reveal and typography animations",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 6
+              }
+            },
+            {
+              "id": "cfl-m20-t04",
+              "title": "Image and media transitions",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 6
+              }
+            },
+            {
+              "id": "cfl-m20-t05",
+              "title": "Motion systems and animation consistency",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 6
+              }
+            },
+            {
+              "id": "cfl-m20-t06",
+              "title": "Creative experience composition",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 6
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cfl-s06",
+      "title": "Independent Frontend Engineering",
+      "outcome": "Take an idea from concept to a deployed, functional and polished frontend product with minimal assistance.",
+      "milestone": "The Independent Product",
+      "modules": [
+        {
+          "id": "cfl-m21",
+          "title": "Application architecture",
+          "concepts": [
+            {
+              "id": "cfl-m21-t01",
+              "title": "Requirements and problem decomposition",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 7
+              }
+            },
+            {
+              "id": "cfl-m21-t02",
+              "title": "Planning component hierarchies",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 7
+              }
+            },
+            {
+              "id": "cfl-m21-t03",
+              "title": "Separation of concerns",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 7
+              }
+            },
+            {
+              "id": "cfl-m21-t04",
+              "title": "Reusable utilities and abstractions",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 7
+              }
+            },
+            {
+              "id": "cfl-m21-t05",
+              "title": "State architecture",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 7
+              }
+            },
+            {
+              "id": "cfl-m21-t06",
+              "title": "Scalable folder and file organization",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 7
+              }
+            }
+          ]
+        },
+        {
+          "id": "cfl-m22",
+          "title": "Debugging and testing",
+          "concepts": [
+            {
+              "id": "cfl-m22-t01",
+              "title": "Browser developer tools",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 7
+              }
+            },
+            {
+              "id": "cfl-m22-t02",
+              "title": "CSS layout debugging",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 7
+              }
+            },
+            {
+              "id": "cfl-m22-t03",
+              "title": "JavaScript error tracing",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 7
+              }
+            },
+            {
+              "id": "cfl-m22-t04",
+              "title": "React DevTools",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 7
+              }
+            },
+            {
+              "id": "cfl-m22-t05",
+              "title": "Component and integration testing fundamentals",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 7
+              }
+            },
+            {
+              "id": "cfl-m22-t06",
+              "title": "Refactoring and resolving technical debt",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 7
+              }
+            }
+          ]
+        },
+        {
+          "id": "cfl-m23",
+          "title": "Production-quality frontend",
+          "concepts": [
+            {
+              "id": "cfl-m23-t01",
+              "title": "Semantic markup and accessibility",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 7
+              }
+            },
+            {
+              "id": "cfl-m23-t02",
+              "title": "Keyboard navigation and focus management",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 7
+              }
+            },
+            {
+              "id": "cfl-m23-t03",
+              "title": "Rendering and animation performance",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 7
+              }
+            },
+            {
+              "id": "cfl-m23-t04",
+              "title": "Asset optimization and lazy loading",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 7
+              }
+            },
+            {
+              "id": "cfl-m23-t05",
+              "title": "Cross-browser and responsive testing",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 7
+              }
+            },
+            {
+              "id": "cfl-m23-t06",
+              "title": "Frontend security fundamentals",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 7
+              }
+            }
+          ]
+        },
+        {
+          "id": "cfl-m24",
+          "title": "Independent product development",
+          "concepts": [
+            {
+              "id": "cfl-m24-t01",
+              "title": "Translating requirements into implementation plans",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 7
+              }
+            },
+            {
+              "id": "cfl-m24-t02",
+              "title": "Building from a blank project",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 7
+              }
+            },
+            {
+              "id": "cfl-m24-t03",
+              "title": "Integrating external APIs and services",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 7
+              }
+            },
+            {
+              "id": "cfl-m24-t04",
+              "title": "Git and version control workflows",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 7
+              }
+            },
+            {
+              "id": "cfl-m24-t05",
+              "title": "Environment configuration and deployment",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 7
+              }
+            },
+            {
+              "id": "cfl-m24-t06",
+              "title": "Independent product review and iteration",
+              "completed": false,
+              "fluency": "not-started",
+              "source": {
+                "page": 7
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "fluencyLevels": [
+    {
+      "id": "not-started",
+      "label": "Not started",
+      "value": 0
+    },
+    {
+      "id": "understood",
+      "label": "Understood",
+      "value": 25
+    },
+    {
+      "id": "practised-with-guidance",
+      "label": "Practised with guidance",
+      "value": 50
+    },
+    {
+      "id": "independently-implemented",
+      "label": "Independently implemented",
+      "value": 75
+    },
+    {
+      "id": "fluent",
+      "label": "Fluent",
+      "value": 100
+    }
+  ],
+  "energyModes": {
+    "empty": "Optional code reading or rest",
+    "low": "One tiny coding exercise",
+    "steady": "Concept and practical exercises",
+    "high": "Independent implementation or creative exploration"
+  },
+  "schemaVersion": 1,
+  "tracking": "fluency",
+  "accent": "#8edbd3",
+  "icon": "code",
+  "source": {
+    "filename": "Coding_Fluency_Lab_Curriculum_V1.0.pdf",
+    "sha256": "73aacff63e5c5aea8600a6dc230ef54b460864d073a2afee52106b6154f53b39",
+    "structuredFilename": "coding-fluency-curriculum-v1.0.json",
+    "structuredSha256": "cbbe1bc6c98d1b4fd74c95cad0a339f7d93ff7beba9555d495c775a88835f11b"
+  }
+}

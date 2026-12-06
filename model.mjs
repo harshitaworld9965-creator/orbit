@@ -8,22 +8,49 @@ export const ENERGY_LEVELS = [
 export function localDay(date = new Date()) {
   return `${date.getFullYear()}-${String(date.getMonth()+1).padStart(2,'0')}-${String(date.getDate()).padStart(2,'0')}`;
 }
+
+export const FLUENCY_LEVELS = [
+  { id: 'not-started', label: 'Not started', value: 0 },
+  { id: 'understood', label: 'Understood', value: 25 },
+  { id: 'practised-with-guidance', label: 'Practised with guidance', value: 50 },
+  { id: 'independently-implemented', label: 'Independently implemented', value: 75 },
+  { id: 'fluent', label: 'Fluent', value: 100 },
+];
+export const isFluencyTrack = c => c?.tracking === 'fluency' || c?.id === 'coding-fluency-lab';
+export function topicFluency(topic) {
+  // Older app versions can only toggle completed. Respect that explicit binary change.
+  if (topic.completed) return 'fluent';
+  if (topic.fluency === 'fluent') return 'not-started';
+  return topic.fluency ?? 'not-started';
+}
+export function topicPoints(topic) {
+  if (topic.fluency !== undefined) return FLUENCY_LEVELS.find(l => l.id === topicFluency(topic))?.value ?? 0;
+  return topic.completed ? 100 : 0;
+}
+export const topicComplete = topic => topicPoints(topic) === 100;
+export function setTopicFluency(state, id, fluency) {
+  if (!FLUENCY_LEVELS.some(level => level.id === fluency)) throw new Error('Choose a valid fluency level.');
+  const copy = structuredClone(state); const item = locate(copy, id);
+  if (item.kind !== 'topic' || !isFluencyTrack(item.curriculum)) throw new Error('This topic uses a completion checkbox.');
+  item.node.fluency = fluency; item.node.completed = fluency === 'fluent'; return copy;
+}
+
 export const flatten = curriculum => curriculum.stages.flatMap(s => s.modules.flatMap(m => m.concepts));
 export function progress(node) {
   const topics = node.curricula ? node.curricula.flatMap(flatten) : node.stages ? flatten(node) : node.modules ? node.modules.flatMap(m => m.concepts) : node.concepts;
-  const total = topics.length, completed = topics.filter(t => t.completed).length;
-  return { total, completed, percent: total ? Math.round(completed / total * 100) : 0 };
+  const total = topics.length, completed = topics.filter(topicComplete).length;
+  return { total, completed, percent: total ? Math.round(topics.reduce((sum, topic) => sum + topicPoints(topic), 0) / total) : 0 };
 }
 export function nextUnfinished(curriculum) {
   for (const stage of curriculum.stages)
     for (const module of stage.modules)
       for (const concept of module.concepts)
-        if (!concept.completed) return { stage, module, concept };
+        if (!topicComplete(concept)) return { stage, module, concept };
   return null;
 }
 export function createInitialState(curricula) {
   const copy = structuredClone(curricula);
-  for (const c of copy) for (const t of flatten(c)) t.completed = false;
+  for (const c of copy) for (const t of flatten(c)) { t.completed = false; if (isFluencyTrack(c)) t.fluency = 'not-started'; }
   return { schemaVersion: 1, curricula: copy, palette: 'ink', checkIn: { date: localDay(), energy: null }, paused: false };
 }
 function arrayAt(state, parentId) {
@@ -35,13 +62,13 @@ function arrayAt(state, parentId) {
 }
 export function locate(state, id) {
   for (const c of state.curricula) {
-    if (c.id === id) return { node: c, siblings: state.curricula, parentId: null, kind: 'subject' };
+    if (c.id === id) return { node: c, siblings: state.curricula, parentId: null, kind: 'subject', curriculum: c };
     for (const s of c.stages) {
-      if (s.id === id) return { node: s, siblings: c.stages, parentId: c.id, kind: 'stage' };
+      if (s.id === id) return { node: s, siblings: c.stages, parentId: c.id, kind: 'stage', curriculum: c };
       for (const m of s.modules) {
-        if (m.id === id) return { node: m, siblings: s.modules, parentId: s.id, kind: 'module' };
+        if (m.id === id) return { node: m, siblings: s.modules, parentId: s.id, kind: 'module', curriculum: c };
         for (const t of m.concepts)
-          if (t.id === id) return { node: t, siblings: m.concepts, parentId: m.id, kind: 'topic' };
+          if (t.id === id) return { node: t, siblings: m.concepts, parentId: m.id, kind: 'topic', curriculum: c };
       }
     }
   }
@@ -63,14 +90,16 @@ export function addNode(state, parentId, title) {
   if (kind === 'subject') { node.stages = []; node.schemaVersion = 1; }
   if (kind === 'stage') node.modules = [];
   if (kind === 'module') node.concepts = [];
-  if (kind === 'topic') node.completed = false;
+  if (kind === 'topic') { node.completed = false; if (isFluencyTrack(locate(copy, parentId).curriculum)) node.fluency = 'not-started'; }
   arrayAt(copy, parentId).push(node);
   return { state: copy, node };
 }
 export function toggleTopic(state, id) {
   const copy = structuredClone(state); const item = locate(copy, id);
   if (item.kind !== 'topic') throw new Error('Only topics have completion checkboxes.');
-  item.node.completed = !item.node.completed; return copy;
+  item.node.completed = !topicComplete(item.node);
+  if (isFluencyTrack(item.curriculum)) item.node.fluency = item.node.completed ? 'fluent' : 'not-started';
+  return copy;
 }
 export function moveNode(state, id, direction) {
   if (![1,-1].includes(direction)) throw new Error('Choose an adjacent position.');
@@ -104,7 +133,7 @@ export function validateState(value) {
       node(s); if (!Array.isArray(s.modules)) throw new Error('Missing modules.');
       for (const m of s.modules) {
         node(m); if (!Array.isArray(m.concepts)) throw new Error('Missing topics.');
-        for (const t of m.concepts) { node(t); if (typeof t.completed !== 'boolean') throw new Error('Invalid completion state.'); }
+        for (const t of m.concepts) { node(t); if (typeof t.completed !== 'boolean') throw new Error('Invalid completion state.'); if (t.fluency !== undefined && !FLUENCY_LEVELS.some(level => level.id === t.fluency)) throw new Error('Invalid fluency state.'); }
       }
     }
   }
@@ -125,3 +154,4 @@ export function saveState(storage, state) {
   try { storage.setItem(STORAGE_KEY, JSON.stringify(state)); return null; }
   catch { return 'Orbit could not save your latest changes on this device. Keep this page open and download a backup.'; }
 }
+

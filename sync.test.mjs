@@ -35,7 +35,7 @@ test('stale write detected by CAS pauses saving',async t=>{
  const base=fresh();const h=harness(t,{remote:{state:base,revision:0}});await h.controller.start();h.edit(s=>s.paused=true);h.external({state:{...base,palette:'plum'},revision:1});await h.controller.flush();assert.equal(h.status.phase,'conflict');assert.equal(h.current.paused,true);assert.equal(h.row.state.paused,false);
 });
 test('failed request keeps local changes and reports failure',async t=>{
- const base=fresh();const h=harness(t,{remote:{state:base,revision:0},writeError:true});await h.controller.start();h.edit(s=>s.paused=true);await h.controller.flush();assert.equal(h.status.phase,'error');assert.equal(h.cache.state.paused,true);assert.equal(h.cache.baseline,JSON.stringify(base));
+ const base=fresh();const h=harness(t,{remote:{state:base,revision:0},writeError:true});await h.controller.start();h.edit(s=>s.paused=true);await h.controller.flush();assert.equal(h.status.phase,'error');assert.equal(h.cache.state.paused,true);assert.deepEqual(JSON.parse(h.cache.baseline),base);
 });
 test('failed initial fetch permits local work without writing to cloud',async t=>{
  const h=harness(t,{readError:true});await h.controller.start();assert.equal(h.status.ready,true);h.edit(s=>s.paused=true);await h.controller.flush();assert.equal(h.writes,0);assert.equal(h.cache.state.paused,true);
@@ -57,3 +57,4 @@ test('account caches are isolated and pre-login progress is claimed by only one 
 test('a stalled cloud request releases the loading screen with a retryable error',async t=>{
  let status;const state=fresh();const c=createSyncController({userId:'a',initial:{baseline:null,revision:null,localChanges:false},getLocal:()=>state,replaceLocal:()=>{},load:()=>new Promise(()=>{}),save:async()=>{},writeCache:()=>{},archiveLocal:()=>{},onStatus:s=>{status=s},requestTimeoutMs:5});t.after(()=>c.dispose());await c.start();assert.equal(status.phase,'error');assert.equal(status.ready,true);
 });
+
