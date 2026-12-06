@@ -1,8 +1,9 @@
+import { migrateProjectTrack } from './project-roadmap.mjs';
 import { validateState, topicFluency } from './model.mjs';
 export const FLUENCY_IMPORT = 'coding-fluency-lab@1.0.0';
 
 // Apply only after the cloud baseline has been read. Existing tracks stay untouched.
-export function upgradeCurricula(state, seed) {
+function upgradeV1(state, seed) {
   validateState(state);
   const imports = Array.isArray(state.curriculumImports) ? state.curriculumImports : [];
   const index = state.curricula.findIndex(c => c.id === seed.id);
@@ -35,4 +36,11 @@ export function upgradeCurricula(state, seed) {
   if (!changed && imports.includes(FLUENCY_IMPORT)) return state;
   const next = { ...state, curricula, curriculumImports: imports.includes(FLUENCY_IMPORT) ? imports : [...imports, FLUENCY_IMPORT] };
   validateState(next); return next;
+}
+
+
+export function upgradeCurricula(state, seed) {
+ const base=upgradeV1(state,seed);
+ const curricula=base.curricula.map(migrateProjectTrack);
+ return curricula.some((c,i)=>c!==base.curricula[i])?{...base,curricula}:base;
 }

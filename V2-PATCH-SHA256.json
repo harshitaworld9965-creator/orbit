@@ -1,0 +1,18 @@
+{
+  "baseline_commit": "e4bfe62cadf58328e3a7aa9bb4a7bc46e863981b",
+  "files": {
+    "src.jsx": "0401264e06b04a93fdbed28074078c402be2647933a92488d22baff2f672012c",
+    "model.mjs": "50997d5205ec68cf6c56c897ef704188af69201e915a8d221ecac7fa7b82a2e1",
+    "curriculum-upgrade.mjs": "4eea21c054d6ae1f54964d2e9fff290dd928cf8f336edb225a93a4d2db4b2e28",
+    "FluencyTopic.jsx": "8511b1612323ffe94a6167e6d4c32c89e0a95326ca5711eda59e34c765dbd40f",
+    "fluency.test.mjs": "742e1afe1a66d0e59379b340e635a191f96439f7ef2fc1af17a8a0fc532ab44a",
+    "ProjectLab.jsx": "350f55411e5331b9b8f082e532b4bf6dd6b6f15064c29adf7782fda692e3e5f3",
+    "project-lab.css": "c223aaed1ea1cd0f16f568bc33476256ae589a4954abe64bbd4703dd05805bf0",
+    "project-roadmap.mjs": "319a76fc8c863312efa3bfeb2a5d2768151c18973ec5c616faddd3a38d9c99bf",
+    "project-roadmap.test.mjs": "138fb39740e8e4f9a0299b59e6c4a544cd19c10b5362280d311dbebacf5b031c",
+    "offline-check.mjs": "830160d25610321d88afc589fcebdf44f72db80a42d80cb5c126a2b6a3122f52",
+    "data/coding-fluency-v2.json": "4d494f45d801785b9292ffaebcad8330a1bdd7fd0a3fd3318826d933a0fd4743",
+    "data/coding-fluency-v2.verification.json": "9c4bf6428a070d6361ddbbd73a52c64594e86ecc952836d9035d9825799997a2",
+    "ORBIT-V2-HANDOFF.md": "b4f9c5a7ea4581795b3f977809c28171236670ef6e30c90c343184dbecfaac95"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "stages": {
+    "count": 7,
+    "missing_titles": []
+  },
+  "projects": {
+    "count": 29,
+    "missing_titles": []
+  },
+  "milestones": {
+    "count": 184,
+    "missing_titles": []
+  },
+  "subsections": {
+    "count": 553,
+    "missing_titles": []
+  },
+  "original_concepts": {
+    "count": 144,
+    "missing_titles": []
+  },
+  "integration_concepts": {
+    "count": 19,
+    "missing_titles": []
+  },
+  "subsection_sequence_mismatches": [],
+  "source_sha256": {
+    "Coding_Fluency_Lab_V2.0 (1).pdf": "382f5a29a4f655beea542edce705867245ae8f67671ee52514faf708ac60147d",
+    "Coding_Fluency_Lab_V2.0 (1).json": "4d494f45d801785b9292ffaebcad8330a1bdd7fd0a3fd3318826d933a0fd4743"
+  }
+}

@@ -1,3 +1,4 @@
+import { validateProjectLearning } from './project-roadmap.mjs';
 export const STORAGE_KEY = 'orbit.frontend.v1';
 export const ENERGY_LEVELS = [
   { name: 'Empty', subtitle: 'Rest is enough', duration: '0–5 min' },
@@ -28,10 +29,14 @@ export function topicPoints(topic) {
   return topic.completed ? 100 : 0;
 }
 export const topicComplete = topic => topicPoints(topic) === 100;
-export function setTopicFluency(state, id, fluency) {
+export function setTopicFluency(state, id, fluency, evidence) {
   if (!FLUENCY_LEVELS.some(level => level.id === fluency)) throw new Error('Choose a valid fluency level.');
   const copy = structuredClone(state); const item = locate(copy, id);
   if (item.kind !== 'topic' || !isFluencyTrack(item.curriculum)) throw new Error('This topic uses a completion checkbox.');
+  if (item.curriculum.projectLearning && ['independently-implemented','fluent'].includes(fluency)) {
+    if (!evidence?.trim()) throw new Error('Record evidence of independent work before selecting this level.');
+    item.node.fluencyEvidence = [...(item.node.fluencyEvidence || []), { level: fluency, note: evidence.trim(), recordedAt: new Date().toISOString() }];
+  }
   item.node.fluency = fluency; item.node.completed = fluency === 'fluent'; return copy;
 }
 
@@ -97,6 +102,7 @@ export function addNode(state, parentId, title) {
 export function toggleTopic(state, id) {
   const copy = structuredClone(state); const item = locate(copy, id);
   if (item.kind !== 'topic') throw new Error('Only topics have completion checkboxes.');
+  if (item.curriculum.projectLearning) throw new Error('Use the skill matrix to record fluency and evidence.');
   item.node.completed = !topicComplete(item.node);
   if (isFluencyTrack(item.curriculum)) item.node.fluency = item.node.completed ? 'fluent' : 'not-started';
   return copy;
@@ -128,7 +134,7 @@ export function validateState(value) {
     ids.add(x.id); if (++size > 50000) throw new Error('This roadmap is too large.');
   };
   for (const c of value.curricula) {
-    node(c); if (!Array.isArray(c.stages)) throw new Error('Missing stages.');
+    node(c); if(c.projectLearning) validateProjectLearning(c.projectLearning); if (!Array.isArray(c.stages)) throw new Error('Missing stages.');
     for (const s of c.stages) {
       node(s); if (!Array.isArray(s.modules)) throw new Error('Missing modules.');
       for (const m of s.modules) {
@@ -154,4 +160,5 @@ export function saveState(storage, state) {
   try { storage.setItem(STORAGE_KEY, JSON.stringify(state)); return null; }
   catch { return 'Orbit could not save your latest changes on this device. Keep this page open and download a backup.'; }
 }
+
 
