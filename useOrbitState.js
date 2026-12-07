@@ -1,3 +1,4 @@
+import { captureLearningActivity } from './learning-activity.mjs';
 import { upgradeCurricula } from './curriculum-upgrade.mjs';
 import { useState, useRef, useEffect, useCallback } from 'react';
 import { bootstrapAccount, accountCacheKey, createSyncController } from './sync-core.mjs';
@@ -14,8 +15,10 @@ export function useOrbitState(userId, seeds, fluencySeed) {
   const [storageError, setStorageError] = useState(loaded.error);
   const [sync, setSync] = useState({ phase: 'loading', error: null, dirty: false, ready: false });
 
-  const setState = useCallback(value => {
-    const next = typeof value === 'function' ? value(latest.current) : value;
+  const setState = useCallback((value, { recordActivity = false } = {}) => {
+    const before = latest.current;
+    let next = typeof value === 'function' ? value(before) : value;
+    if (recordActivity) next = captureLearningActivity(before, next);
     if (next === latest.current) return;
     latest.current = next; renderState(next);
     if (!controller.current) cacheMeta.current = { ...cacheMeta.current, localChanges: true };

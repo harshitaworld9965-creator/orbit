@@ -1,0 +1,14 @@
+{
+  "baseline_commit": "5aa4f68f07e5c5260658bcd2d1db63792acf4eb1",
+  "files": {
+    "src.jsx": "60b507ae11fb74c33711bd4fcb055441a5aaa86d115e27c044ecc03b1b91d1e1",
+    "useOrbitState.js": "587f81e6fbf15921081ccfab6f391c2ff836ee810c38c55804c2949a5476c415",
+    "model.mjs": "dd96a4769ddb873bbd53bd77a58450b19585f271ead5ba0c327d9aebf33067c3",
+    "ProgressPage.jsx": "72cc5491effe90c0f02d95ce7c39bd6c1a10c78407ade9d744d1625d55afc3a1",
+    "learning-activity.mjs": "ef59a53ca4aeeb9e7c39256e712a0fc22b628a880f0db06856a776862edd5df7",
+    "LearningRhythm.jsx": "40731a200fd20d2c62adfbea456d4c1052eb5e6cc8f057ec94f40f69a4da8c34",
+    "learning-rhythm.css": "fe917575e9ce379dc646331b6ecadff4464e2bcd7389a5f06b95966825e988c9",
+    "learning-activity.test.mjs": "7d0479c2f6ebfbc6f538351f3b5afa12a63e7abe40e4633c0cf64ed38596e4bb",
+    "ORBIT-RHYTHM-HANDOFF.md": "b37706dc8c5c5a479ad37deaadf3c92974edd20073fd7ec95ec2fb55de9dcd69"
+  }
+}

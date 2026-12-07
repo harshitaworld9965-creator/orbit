@@ -1,3 +1,4 @@
+import { validateLearningActivity } from './learning-activity.mjs';
 import { validateProjectLearning } from './project-roadmap.mjs';
 export const STORAGE_KEY = 'orbit.frontend.v1';
 export const ENERGY_LEVELS = [
@@ -128,6 +129,7 @@ export function restoreNode(state, removed) {
 }
 export function validateState(value) {
   if (!value || value.schemaVersion !== 1 || !Array.isArray(value.curricula)) throw new Error('Unsupported Orbit save.');
+  validateLearningActivity(value.learningActivity);
   const ids = new Set(); let size = 0;
   const node = x => {
     if (!x || typeof x.id !== 'string' || !x.id || ids.has(x.id) || typeof x.title !== 'string' || !x.title.trim()) throw new Error('Invalid or duplicate curriculum item.');

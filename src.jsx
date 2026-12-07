@@ -86,7 +86,7 @@ function App({ user }) {
   function notify(text) { clearTimeout(toastTimer.current); setToast(text); toastTimer.current = setTimeout(() => setToast(null), 4500); }
   function changePage(next) { setPage(next); window.scrollTo({ top: 0 }); }
   function update(fn) {
-    setState(old => fn(old));
+    setState(old => fn(old), { recordActivity: true });
   }
   function toggle(id) { update(old => toggleTopic(old, id)); }
   function changeFluency(id, level, evidence) { update(old => setTopicFluency(old, id, level, evidence)); }
