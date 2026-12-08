@@ -1,0 +1,2679 @@
+{
+  "schemaVersion": 1,
+  "projects": [
+    {
+      "id": "portfolio-system-studio",
+      "name": "System Studio",
+      "description": "Build an accessible, reusable React component library accompanied by an interactive documentation and design system playground.",
+      "targetRoles": [
+        "Design Engineer",
+        "Frontend Engineer",
+        "UI Engineer",
+        "Design Systems Engineer"
+      ],
+      "competencies": [
+        "Accessible React components",
+        "Design tokens and theming",
+        "Component APIs",
+        "Testing",
+        "Interactive documentation"
+      ],
+      "technologies": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "CSS",
+        "Vitest",
+        "React Testing Library",
+        "GitHub Actions"
+      ],
+      "status": "ready",
+      "notes": "Incremental, hands-on engineering with AI used as a tutor and reviewer rather than a replacement for implementation. Budget: ₹0. No visual identity, detailed architecture or mandatory start date has been finalised.",
+      "repositoryUrl": "",
+      "deploymentUrl": "",
+      "resumeCheckpointId": null,
+      "phases": [
+        {
+          "id": "ss-p01",
+          "title": "Product Discovery",
+          "notes": "",
+          "modules": [
+            {
+              "id": "ss-m01-01",
+              "title": "Product Definition",
+              "notes": "",
+              "checkpoints": [
+                {
+                  "id": "ss-c01-01-01",
+                  "title": "Review the approved project concept.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c01-01-02",
+                  "title": "Define the problem statement.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c01-01-03",
+                  "title": "Establish primary and secondary users.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c01-01-04",
+                  "title": "Define the product value proposition.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                }
+              ]
+            },
+            {
+              "id": "ss-m01-02",
+              "title": "Competitive Research",
+              "notes": "",
+              "checkpoints": [
+                {
+                  "id": "ss-c01-02-01",
+                  "title": "Explore existing React component libraries.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c01-02-02",
+                  "title": "Examine their documentation and playground experiences.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c01-02-03",
+                  "title": "Identify strengths and weaknesses.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c01-02-04",
+                  "title": "Identify opportunities for differentiation.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c01-02-05",
+                  "title": "Document research findings.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                }
+              ]
+            },
+            {
+              "id": "ss-m01-03",
+              "title": "Scope and Success Criteria",
+              "notes": "",
+              "checkpoints": [
+                {
+                  "id": "ss-c01-03-01",
+                  "title": "Finalise the apply-ready release scope.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c01-03-02",
+                  "title": "Define the complete V1 scope.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c01-03-03",
+                  "title": "Establish measurable success criteria.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c01-03-04",
+                  "title": "Identify out-of-scope features.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c01-03-05",
+                  "title": "Define release milestones.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ss-p02",
+          "title": "Prerequisite Learning",
+          "notes": "",
+          "modules": [
+            {
+              "id": "ss-m02-01",
+              "title": "TypeScript Foundations",
+              "notes": "",
+              "checkpoints": [
+                {
+                  "id": "ss-c02-01-01",
+                  "title": "Understand basic types and interfaces.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c02-01-02",
+                  "title": "Understand union types and optional properties.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c02-01-03",
+                  "title": "Learn generics.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c02-01-04",
+                  "title": "Practise type narrowing.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c02-01-05",
+                  "title": "Complete foundational TypeScript exercises.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                }
+              ]
+            },
+            {
+              "id": "ss-m02-02",
+              "title": "TypeScript with React",
+              "notes": "",
+              "checkpoints": [
+                {
+                  "id": "ss-c02-02-01",
+                  "title": "Type component props.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c02-02-02",
+                  "title": "Type event handlers and refs.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c02-02-03",
+                  "title": "Understand reusable component APIs.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c02-02-04",
+                  "title": "Understand component composition.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c02-02-05",
+                  "title": "Independently implement a small typed component.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                }
+              ]
+            },
+            {
+              "id": "ss-m02-03",
+              "title": "Testing Foundations",
+              "notes": "",
+              "checkpoints": [
+                {
+                  "id": "ss-c02-03-01",
+                  "title": "Understand unit and interaction testing.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c02-03-02",
+                  "title": "Learn Vitest fundamentals.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c02-03-03",
+                  "title": "Learn React Testing Library fundamentals.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c02-03-04",
+                  "title": "Write a basic component test.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c02-03-05",
+                  "title": "Test user interactions.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                }
+              ]
+            },
+            {
+              "id": "ss-m02-04",
+              "title": "Accessibility Foundations",
+              "notes": "",
+              "checkpoints": [
+                {
+                  "id": "ss-c02-04-01",
+                  "title": "Understand semantic HTML.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c02-04-02",
+                  "title": "Understand accessible names and labels.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c02-04-03",
+                  "title": "Learn foundational ARIA principles.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c02-04-04",
+                  "title": "Explore keyboard navigation.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c02-04-05",
+                  "title": "Understand focus management.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c02-04-06",
+                  "title": "Understand colour contrast requirements.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ss-p03",
+          "title": "Visual Design",
+          "notes": "",
+          "modules": [
+            {
+              "id": "ss-m03-01",
+              "title": "Visual Research",
+              "notes": "",
+              "checkpoints": [
+                {
+                  "id": "ss-c03-01-01",
+                  "title": "Collect visual references.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c03-01-02",
+                  "title": "Explore relevant design styles.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c03-01-03",
+                  "title": "Compare visual directions.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c03-01-04",
+                  "title": "Select a visual direction.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                }
+              ]
+            },
+            {
+              "id": "ss-m03-02",
+              "title": "Visual Identity",
+              "notes": "",
+              "checkpoints": [
+                {
+                  "id": "ss-c03-02-01",
+                  "title": "Define the colour palette.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c03-02-02",
+                  "title": "Select typography.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c03-02-03",
+                  "title": "Establish visual hierarchy.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c03-02-04",
+                  "title": "Explore project branding.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c03-02-05",
+                  "title": "Document design principles.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                }
+              ]
+            },
+            {
+              "id": "ss-m03-03",
+              "title": "Component Design",
+              "notes": "",
+              "checkpoints": [
+                {
+                  "id": "ss-c03-03-01",
+                  "title": "Define spacing and geometry.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c03-03-02",
+                  "title": "Design initial component variants.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c03-03-03",
+                  "title": "Design interaction states.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c03-03-04",
+                  "title": "Design light and dark appearances.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c03-03-05",
+                  "title": "Establish motion principles.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c03-03-06",
+                  "title": "Validate colour contrast.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ss-p04",
+          "title": "Technical Foundations",
+          "notes": "",
+          "modules": [
+            {
+              "id": "ss-m04-01",
+              "title": "Architecture Planning",
+              "notes": "",
+              "checkpoints": [
+                {
+                  "id": "ss-c04-01-01",
+                  "title": "Research component library architecture.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c04-01-02",
+                  "title": "Evaluate repository structures.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c04-01-03",
+                  "title": "Define package boundaries.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c04-01-04",
+                  "title": "Define the documentation architecture.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c04-01-05",
+                  "title": "Document architectural decisions.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                }
+              ]
+            },
+            {
+              "id": "ss-m04-02",
+              "title": "Development Environment",
+              "notes": "",
+              "checkpoints": [
+                {
+                  "id": "ss-c04-02-01",
+                  "title": "Create the Git repository.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c04-02-02",
+                  "title": "Configure React and TypeScript.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c04-02-03",
+                  "title": "Configure development tooling.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c04-02-04",
+                  "title": "Configure linting and formatting.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c04-02-05",
+                  "title": "Establish development scripts.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                }
+              ]
+            },
+            {
+              "id": "ss-m04-03",
+              "title": "Testing and Continuous Integration",
+              "notes": "",
+              "checkpoints": [
+                {
+                  "id": "ss-c04-03-01",
+                  "title": "Configure Vitest.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c04-03-02",
+                  "title": "Configure React Testing Library.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c04-03-03",
+                  "title": "Write initial smoke tests.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c04-03-04",
+                  "title": "Configure GitHub Actions.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c04-03-05",
+                  "title": "Verify that tests execute automatically on pushes.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ss-p05",
+          "title": "Design Token Engineering",
+          "notes": "",
+          "modules": [
+            {
+              "id": "ss-m05-01",
+              "title": "Primitive Tokens",
+              "notes": "",
+              "checkpoints": [
+                {
+                  "id": "ss-c05-01-01",
+                  "title": "Define colour primitives.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c05-01-02",
+                  "title": "Define typography scales.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c05-01-03",
+                  "title": "Define spacing scales.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c05-01-04",
+                  "title": "Define border radius tokens.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c05-01-05",
+                  "title": "Define elevation tokens.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                }
+              ]
+            },
+            {
+              "id": "ss-m05-02",
+              "title": "Semantic Tokens",
+              "notes": "",
+              "checkpoints": [
+                {
+                  "id": "ss-c05-02-01",
+                  "title": "Define semantic colour roles.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c05-02-02",
+                  "title": "Map primitive tokens to semantic tokens.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c05-02-03",
+                  "title": "Define interaction state tokens.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c05-02-04",
+                  "title": "Document token relationships.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                }
+              ]
+            },
+            {
+              "id": "ss-m05-03",
+              "title": "Component Tokens",
+              "notes": "",
+              "checkpoints": [
+                {
+                  "id": "ss-c05-03-01",
+                  "title": "Define component-level token requirements.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c05-03-02",
+                  "title": "Implement CSS custom properties.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c05-03-03",
+                  "title": "Connect components to semantic tokens.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c05-03-04",
+                  "title": "Test token propagation.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                }
+              ]
+            },
+            {
+              "id": "ss-m05-04",
+              "title": "Theming",
+              "notes": "",
+              "checkpoints": [
+                {
+                  "id": "ss-c05-04-01",
+                  "title": "Implement the light theme.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c05-04-02",
+                  "title": "Implement the dark theme.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c05-04-03",
+                  "title": "Implement theme switching.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c05-04-04",
+                  "title": "Test theme consistency.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c05-04-05",
+                  "title": "Document the theming architecture.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ss-p06",
+          "title": "Core Component Engineering",
+          "notes": "",
+          "modules": [
+            {
+              "id": "ss-m06-01",
+              "title": "Button",
+              "notes": "",
+              "checkpoints": [
+                {
+                  "id": "ss-c06-01-01",
+                  "title": "Research button patterns.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c06-01-02",
+                  "title": "Define the component API.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c06-01-03",
+                  "title": "Design variants, sizes and states.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c06-01-04",
+                  "title": "Implement the component.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c06-01-05",
+                  "title": "Test interactions and accessibility.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c06-01-06",
+                  "title": "Document usage.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                }
+              ]
+            },
+            {
+              "id": "ss-m06-02",
+              "title": "Input",
+              "notes": "",
+              "checkpoints": [
+                {
+                  "id": "ss-c06-02-01",
+                  "title": "Research input patterns.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c06-02-02",
+                  "title": "Define the component API.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c06-02-03",
+                  "title": "Implement labels and descriptions.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c06-02-04",
+                  "title": "Implement validation and error states.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c06-02-05",
+                  "title": "Implement disabled states.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c06-02-06",
+                  "title": "Test interactions and accessibility.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c06-02-07",
+                  "title": "Document usage.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                }
+              ]
+            },
+            {
+              "id": "ss-m06-03",
+              "title": "Checkbox",
+              "notes": "",
+              "checkpoints": [
+                {
+                  "id": "ss-c06-03-01",
+                  "title": "Research checkbox semantics.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c06-03-02",
+                  "title": "Define the component API.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c06-03-03",
+                  "title": "Understand controlled and uncontrolled behaviour.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c06-03-04",
+                  "title": "Implement the component and states.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c06-03-05",
+                  "title": "Test keyboard interactions.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c06-03-06",
+                  "title": "Document usage.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                }
+              ]
+            },
+            {
+              "id": "ss-m06-04",
+              "title": "Switch",
+              "notes": "",
+              "checkpoints": [
+                {
+                  "id": "ss-c06-04-01",
+                  "title": "Research accessible switch patterns.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c06-04-02",
+                  "title": "Define the component API.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c06-04-03",
+                  "title": "Implement state management.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c06-04-04",
+                  "title": "Implement interactions and transitions.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c06-04-05",
+                  "title": "Test keyboard accessibility.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c06-04-06",
+                  "title": "Document usage.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                }
+              ]
+            },
+            {
+              "id": "ss-m06-05",
+              "title": "Tabs",
+              "notes": "",
+              "checkpoints": [
+                {
+                  "id": "ss-c06-05-01",
+                  "title": "Research accessible tab patterns.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c06-05-02",
+                  "title": "Define component architecture.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c06-05-03",
+                  "title": "Implement selection and panel behaviour.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c06-05-04",
+                  "title": "Implement keyboard navigation.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c06-05-05",
+                  "title": "Implement focus management.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c06-05-06",
+                  "title": "Test component behaviour.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c06-05-07",
+                  "title": "Document usage.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ss-p07",
+          "title": "Documentation Website",
+          "notes": "",
+          "modules": [
+            {
+              "id": "ss-m07-01",
+              "title": "Information Architecture",
+              "notes": "",
+              "checkpoints": [
+                {
+                  "id": "ss-c07-01-01",
+                  "title": "Define documentation structure.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c07-01-02",
+                  "title": "Plan navigation.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c07-01-03",
+                  "title": "Define component documentation format.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c07-01-04",
+                  "title": "Sketch documentation layouts.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                }
+              ]
+            },
+            {
+              "id": "ss-m07-02",
+              "title": "Website Implementation",
+              "notes": "",
+              "checkpoints": [
+                {
+                  "id": "ss-c07-02-01",
+                  "title": "Implement the documentation layout.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c07-02-02",
+                  "title": "Build navigation.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c07-02-03",
+                  "title": "Implement responsive behaviour.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c07-02-04",
+                  "title": "Integrate theme switching.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c07-02-05",
+                  "title": "Use System Studio components within the documentation website.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                }
+              ]
+            },
+            {
+              "id": "ss-m07-03",
+              "title": "Documentation Content",
+              "notes": "",
+              "checkpoints": [
+                {
+                  "id": "ss-c07-03-01",
+                  "title": "Write installation and usage instructions.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c07-03-02",
+                  "title": "Document design tokens.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c07-03-03",
+                  "title": "Document component APIs.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c07-03-04",
+                  "title": "Add practical code examples.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c07-03-05",
+                  "title": "Document accessibility considerations.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c07-03-06",
+                  "title": "Review documentation clarity.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ss-p08",
+          "title": "Apply-Ready Release",
+          "notes": "",
+          "modules": [
+            {
+              "id": "ss-m08-01",
+              "title": "Release Readiness",
+              "notes": "",
+              "checkpoints": [
+                {
+                  "id": "ss-c08-01-01",
+                  "title": "Verify core component functionality.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c08-01-02",
+                  "title": "Run automated tests.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c08-01-03",
+                  "title": "Perform manual keyboard accessibility testing.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c08-01-04",
+                  "title": "Review responsive layouts.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c08-01-05",
+                  "title": "Fix critical defects.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                }
+              ]
+            },
+            {
+              "id": "ss-m08-02",
+              "title": "Deployment",
+              "notes": "",
+              "checkpoints": [
+                {
+                  "id": "ss-c08-02-01",
+                  "title": "Prepare the project README.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c08-02-02",
+                  "title": "Deploy the documentation website.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c08-02-03",
+                  "title": "Verify public demo functionality.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c08-02-04",
+                  "title": "Publish initial release notes.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c08-02-05",
+                  "title": "Verify GitHub repository accessibility.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                }
+              ]
+            },
+            {
+              "id": "ss-m08-03",
+              "title": "Employment Readiness",
+              "notes": "",
+              "checkpoints": [
+                {
+                  "id": "ss-c08-03-01",
+                  "title": "Prepare initial project screenshots.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c08-03-02",
+                  "title": "Write role-specific résumé bullets.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c08-03-03",
+                  "title": "Add the project to relevant résumés.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c08-03-04",
+                  "title": "Practise explaining the implementation.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c08-03-05",
+                  "title": "Prepare a short project demonstration.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ss-p09",
+          "title": "Interactive Studio",
+          "notes": "",
+          "modules": [
+            {
+              "id": "ss-m09-01",
+              "title": "Component Playground",
+              "notes": "",
+              "checkpoints": [
+                {
+                  "id": "ss-c09-01-01",
+                  "title": "Design the playground experience.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c09-01-02",
+                  "title": "Define configurable component properties.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c09-01-03",
+                  "title": "Implement interactive property controls.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c09-01-04",
+                  "title": "Implement live component previews.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c09-01-05",
+                  "title": "Add reset functionality.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c09-01-06",
+                  "title": "Test playground interactions.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                }
+              ]
+            },
+            {
+              "id": "ss-m09-02",
+              "title": "Live Token Editor",
+              "notes": "",
+              "checkpoints": [
+                {
+                  "id": "ss-c09-02-01",
+                  "title": "Design the token editing workflow.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c09-02-02",
+                  "title": "Implement editable token controls.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c09-02-03",
+                  "title": "Synchronise component previews with token changes.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c09-02-04",
+                  "title": "Implement token validation.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c09-02-05",
+                  "title": "Implement reset functionality.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c09-02-06",
+                  "title": "Test editing behaviour.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                }
+              ]
+            },
+            {
+              "id": "ss-m09-03",
+              "title": "Contrast Checker",
+              "notes": "",
+              "checkpoints": [
+                {
+                  "id": "ss-c09-03-01",
+                  "title": "Research colour contrast calculations.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c09-03-02",
+                  "title": "Implement the contrast calculation algorithm.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c09-03-03",
+                  "title": "Display accessibility results.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c09-03-04",
+                  "title": "Test against known reference values.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c09-03-05",
+                  "title": "Document limitations.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                }
+              ]
+            },
+            {
+              "id": "ss-m09-04",
+              "title": "Export Functionality",
+              "notes": "",
+              "checkpoints": [
+                {
+                  "id": "ss-c09-04-01",
+                  "title": "Define CSS token export format.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c09-04-02",
+                  "title": "Define JSON token export format.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c09-04-03",
+                  "title": "Implement export generation.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c09-04-04",
+                  "title": "Validate generated output.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c09-04-05",
+                  "title": "Test export functionality.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ss-p10",
+          "title": "Quality Engineering",
+          "notes": "",
+          "modules": [
+            {
+              "id": "ss-m10-01",
+              "title": "Comprehensive Testing",
+              "notes": "",
+              "checkpoints": [
+                {
+                  "id": "ss-c10-01-01",
+                  "title": "Review component test coverage.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c10-01-02",
+                  "title": "Test theme switching.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c10-01-03",
+                  "title": "Test playground workflows.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c10-01-04",
+                  "title": "Test token editing workflows.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c10-01-05",
+                  "title": "Add regression tests.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c10-01-06",
+                  "title": "Verify CI results.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                }
+              ]
+            },
+            {
+              "id": "ss-m10-02",
+              "title": "Accessibility Audit",
+              "notes": "",
+              "checkpoints": [
+                {
+                  "id": "ss-c10-02-01",
+                  "title": "Run automated accessibility checks.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c10-02-02",
+                  "title": "Perform manual keyboard testing.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c10-02-03",
+                  "title": "Review focus management.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c10-02-04",
+                  "title": "Review reduced-motion behaviour.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c10-02-05",
+                  "title": "Review colour contrast.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c10-02-06",
+                  "title": "Resolve prioritised accessibility findings.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                }
+              ]
+            },
+            {
+              "id": "ss-m10-03",
+              "title": "Performance and Refactoring",
+              "notes": "",
+              "checkpoints": [
+                {
+                  "id": "ss-c10-03-01",
+                  "title": "Review component rendering behaviour.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c10-03-02",
+                  "title": "Audit bundle size.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c10-03-03",
+                  "title": "Identify unnecessary dependencies.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c10-03-04",
+                  "title": "Refactor duplicated code.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c10-03-05",
+                  "title": "Review component API consistency.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c10-03-06",
+                  "title": "Document performance decisions.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ss-p11",
+          "title": "Final Release",
+          "notes": "",
+          "modules": [
+            {
+              "id": "ss-m11-01",
+              "title": "Library Packaging",
+              "notes": "",
+              "checkpoints": [
+                {
+                  "id": "ss-c11-01-01",
+                  "title": "Research package build requirements.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c11-01-02",
+                  "title": "Configure library exports.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c11-01-03",
+                  "title": "Generate TypeScript declarations.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c11-01-04",
+                  "title": "Test installation in a separate application.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c11-01-05",
+                  "title": "Evaluate npm publication.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                }
+              ]
+            },
+            {
+              "id": "ss-m11-02",
+              "title": "Production Release",
+              "notes": "",
+              "checkpoints": [
+                {
+                  "id": "ss-c11-02-01",
+                  "title": "Review final release criteria.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c11-02-02",
+                  "title": "Resolve remaining critical defects.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c11-02-03",
+                  "title": "Deploy the final release.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c11-02-04",
+                  "title": "Verify all public links.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c11-02-05",
+                  "title": "Publish the changelog.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c11-02-06",
+                  "title": "Freeze the initial library version for use in Signal.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ss-p12",
+          "title": "Portfolio and Interview Preparation",
+          "notes": "",
+          "modules": [
+            {
+              "id": "ss-m12-01",
+              "title": "Engineering Case Study",
+              "notes": "",
+              "checkpoints": [
+                {
+                  "id": "ss-c12-01-01",
+                  "title": "Document the original problem.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c12-01-02",
+                  "title": "Explain design decisions.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c12-01-03",
+                  "title": "Explain component architecture.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c12-01-04",
+                  "title": "Explain token architecture.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c12-01-05",
+                  "title": "Document technical challenges.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c12-01-06",
+                  "title": "Discuss engineering trade-offs.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c12-01-07",
+                  "title": "Identify future improvements.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                }
+              ]
+            },
+            {
+              "id": "ss-m12-02",
+              "title": "Portfolio Presentation",
+              "notes": "",
+              "checkpoints": [
+                {
+                  "id": "ss-c12-02-01",
+                  "title": "Prepare final project screenshots.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c12-02-02",
+                  "title": "Record a project demonstration.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c12-02-03",
+                  "title": "Write tailored résumé bullets.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c12-02-04",
+                  "title": "Organise repository documentation.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c12-02-05",
+                  "title": "Prepare the portfolio case study.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                }
+              ]
+            },
+            {
+              "id": "ss-m12-03",
+              "title": "Interview Readiness",
+              "notes": "",
+              "checkpoints": [
+                {
+                  "id": "ss-c12-03-01",
+                  "title": "Explain the design token architecture independently.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c12-03-02",
+                  "title": "Explain component API decisions.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c12-03-03",
+                  "title": "Explain accessibility decisions.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c12-03-04",
+                  "title": "Explain the testing strategy.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c12-03-05",
+                  "title": "Rebuild a small component independently.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c12-03-06",
+                  "title": "Explain project limitations.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                },
+                {
+                  "id": "ss-c12-03-07",
+                  "title": "Practise answering technical questions about the implementation.",
+                  "notes": "",
+                  "status": "not-started",
+                  "completedAt": null,
+                  "completedDate": null,
+                  "completionTimeZone": null,
+                  "completionHistory": []
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "milestones": [
+        {
+          "id": "ss-release-M01",
+          "code": "M01",
+          "title": "Product defined",
+          "phaseIds": [
+            "ss-p01"
+          ],
+          "notes": ""
+        },
+        {
+          "id": "ss-release-M02",
+          "code": "M02",
+          "title": "Development ready",
+          "phaseIds": [
+            "ss-p02",
+            "ss-p03",
+            "ss-p04"
+          ],
+          "notes": ""
+        },
+        {
+          "id": "ss-release-M03",
+          "code": "M03",
+          "title": "Token system and themes implemented",
+          "phaseIds": [
+            "ss-p05"
+          ],
+          "notes": ""
+        },
+        {
+          "id": "ss-release-M04",
+          "code": "M04",
+          "title": "Core component library completed",
+          "phaseIds": [
+            "ss-p06"
+          ],
+          "notes": ""
+        },
+        {
+          "id": "ss-release-M05",
+          "code": "M05",
+          "title": "Apply-ready public release",
+          "phaseIds": [
+            "ss-p01",
+            "ss-p02",
+            "ss-p03",
+            "ss-p04",
+            "ss-p05",
+            "ss-p06",
+            "ss-p07",
+            "ss-p08"
+          ],
+          "notes": "Completing the entire Studio is not a prerequisite for applying to jobs."
+        },
+        {
+          "id": "ss-release-M06",
+          "code": "M06",
+          "title": "Interactive Studio completed",
+          "phaseIds": [
+            "ss-p09"
+          ],
+          "notes": ""
+        },
+        {
+          "id": "ss-release-M07",
+          "code": "M07",
+          "title": "Final production release",
+          "phaseIds": [
+            "ss-p10",
+            "ss-p11"
+          ],
+          "notes": ""
+        },
+        {
+          "id": "ss-release-M08",
+          "code": "M08",
+          "title": "Portfolio and interview ready",
+          "phaseIds": [
+            "ss-p12"
+          ],
+          "notes": ""
+        }
+      ],
+      "removedNodes": [],
+      "sourceKey": "system-studio-v1.0",
+      "roadmapVersion": "1.0"
+    },
+    {
+      "id": "portfolio-signal",
+      "name": "Signal",
+      "description": "A privacy-conscious product analytics platform with real event ingestion, funnel analysis, retention cohorts and statistical insights.",
+      "targetRoles": [
+        "Frontend Engineer",
+        "Product Engineer",
+        "Data Visualisation Engineer"
+      ],
+      "competencies": [],
+      "technologies": [],
+      "status": "planned",
+      "notes": "Detailed roadmap not planned yet.",
+      "repositoryUrl": "",
+      "deploymentUrl": "",
+      "resumeCheckpointId": null,
+      "phases": [],
+      "milestones": [],
+      "removedNodes": []
+    },
+    {
+      "id": "portfolio-statute",
+      "name": "Statute",
+      "description": "An evidence-grounded legal research platform for Indian statutes, with verifiable sources and reliable AI-assisted research capabilities.",
+      "targetRoles": [
+        "AI Product Engineer",
+        "AI Application Developer"
+      ],
+      "competencies": [],
+      "technologies": [],
+      "status": "planned",
+      "notes": "Detailed roadmap not planned yet.",
+      "repositoryUrl": "",
+      "deploymentUrl": "",
+      "resumeCheckpointId": null,
+      "phases": [],
+      "milestones": [],
+      "removedNodes": []
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+import React from 'react';
+export default function PortfolioIcon({size=28}){return <svg width={size} height={size} viewBox="0 0 64 64" aria-hidden="true" fill="none"><path d="M22 18v-4a5 5 0 0 1 5-5h10a5 5 0 0 1 5 5v4" stroke="#242122" strokeWidth="3"/><rect x="7" y="18" width="50" height="36" rx="9" fill="#ffb28f" stroke="#242122" strokeWidth="3"/><path d="M8 31q24 15 48 0" stroke="#242122" strokeWidth="3"/><rect x="27" y="30" width="10" height="12" rx="3" fill="#d9f49f" stroke="#242122" strokeWidth="3"/></svg>}

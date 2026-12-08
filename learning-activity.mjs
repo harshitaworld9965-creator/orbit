@@ -24,6 +24,19 @@ export function captureLearningActivity(before, after, {now = new Date(), timeZo
   const previousTracks = new Map(before.curricula.map(c=>[c.id,c]));
   for (const track of after.curricula) {
     const previous = previousTracks.get(track.id); if (!previous) continue;
+    if (track.kind === 'portfolio' && previous.kind === 'portfolio') {
+      for (const project of track.projects) {
+        const oldProject = previous.projects.find(p=>p.id===project.id);
+        if(!oldProject || project.status === 'archived') continue;
+        const checkpoints = p=>p.phases.flatMap(ph=>ph.modules.flatMap(m=>m.checkpoints));
+        const oldCheckpoints = new Map(checkpoints(oldProject).map(c=>[c.id,c]));
+        for (const c of checkpoints(project)) {
+          const old=oldCheckpoints.get(c.id);
+          if(old && old.status!=='completed' && c.status==='completed') changes.push({trackId:track.id,trackTitle:track.title,kind:'lesson',source:'portfolio',day:c.completedDate,at:c.completedAt,timeZone:c.completionTimeZone,itemId:c.id,title:`${project.name} · ${c.title}`,completed:true,highestFluency:null});
+        }
+      }
+      continue;
+    }
     const oldTopics = topicMap(previous);
     for (const [id,topic] of topicMap(track)) {
       const old = oldTopics.get(id); if (!old) continue;
@@ -42,11 +55,13 @@ export function captureLearningActivity(before, after, {now = new Date(), timeZo
   const history = after.learningActivity || {version:1,startedAt:at,records:{}};
   const records = {...history.records}; let changed = false;
   for (const change of changes) {
-    const key = activityKey(day,change.trackId,change.kind,change.itemId), old = records[key];
+    const recordedDay=change.day||day,recordedAt=change.at||at,recordedZone=change.timeZone||timeZone;
+    const key = activityKey(recordedDay,change.trackId,change.kind,change.itemId), old = records[key];
     const highestFluency = change.highestFluency===null ? old?.highestFluency ?? null : Math.max(old?.highestFluency ?? 0,change.highestFluency);
     const completed = !!(old?.completed || change.completed);
     if (old && old.completed===completed && old.highestFluency===highestFluency) continue;
-    records[key] = {...change,day,timeZone,firstAt:old?.firstAt||at,lastAt:at,completed,highestFluency}; changed = true;
+    const {day:ignoreDay,at:ignoreAt,timeZone:ignoreZone,...detail}=change;
+    records[key] = {...detail,day:recordedDay,timeZone:recordedZone,firstAt:old?.firstAt||recordedAt,lastAt:recordedAt,completed,highestFluency}; changed = true;
   }
   return changed ? {...after,learningActivity:{...history,records}} : after;
 }
@@ -54,11 +69,11 @@ export function validateLearningActivity(history) {
   if (history === undefined) return;
   if (!history || history.version!==1 || !history.startedAt || Number.isNaN(Date.parse(history.startedAt)) || !history.records || typeof history.records!=='object' || Array.isArray(history.records)) throw new Error('Invalid learning activity history.');
   for (const [key,r] of Object.entries(history.records)) {
-    if (!r || !validDay(r.day) || !['concept','lesson'].includes(r.kind) || ['trackId','trackTitle','itemId','title','timeZone'].some(k=>typeof r[k]!=='string'||!r[k]) || typeof r.completed!=='boolean' || (r.highestFluency!==null && ![25,50,75,100].includes(r.highestFluency)) || Number.isNaN(Date.parse(r.firstAt)) || Number.isNaN(Date.parse(r.lastAt)) || key!==activityKey(r.day,r.trackId,r.kind,r.itemId)) throw new Error('Invalid dated learning record.');
+    if (!r || !validDay(r.day) || !['concept','lesson','portfolio'].includes(r.kind) || ['trackId','trackTitle','itemId','title','timeZone'].some(k=>typeof r[k]!=='string'||!r[k]) || typeof r.completed!=='boolean' || (r.highestFluency!==null && ![25,50,75,100].includes(r.highestFluency)) || Number.isNaN(Date.parse(r.firstAt)) || Number.isNaN(Date.parse(r.lastAt)) || key!==activityKey(r.day,r.trackId,r.kind,r.itemId)) throw new Error('Invalid dated learning record.');
   }
 }
 export function activityRecords(state,{trackId='all',kind='all',year}={}) {
-  return Object.values(state.learningActivity?.records||{}).filter(r=>(trackId==='all'||r.trackId===trackId)&&(kind==='all'||r.kind===kind)&&(year===undefined||r.day.startsWith(`${year}-`))).sort((a,b)=>a.day.localeCompare(b.day)||a.firstAt.localeCompare(b.firstAt)||a.itemId.localeCompare(b.itemId));
+  return Object.values(state.learningActivity?.records||{}).filter(r=>(trackId==='all'||r.trackId===trackId)&&(kind==='all'||(kind==='portfolio'?r.source==='portfolio'||r.kind==='portfolio':kind==='lesson'?r.kind==='lesson'&&r.source!=='portfolio':r.kind===kind))&&(year===undefined||r.day.startsWith(`${year}-`))).sort((a,b)=>a.day.localeCompare(b.day)||a.firstAt.localeCompare(b.firstAt)||a.itemId.localeCompare(b.itemId));
 }
 export function dailyActivity(records) {
   const days=new Map();

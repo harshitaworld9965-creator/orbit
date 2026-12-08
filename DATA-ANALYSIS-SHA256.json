@@ -1,0 +1,18 @@
+{
+  "base": "Orbit Portfolio Lab V1 patch (prepared against ecba2f37626c6eb3f5a1e69bf057f5dffe19f4bd)",
+  "files": {
+    "DataAnalysis.jsx": "146b4118b82afa6fe38b15340ffd0c0a721aa54a1d3140dccb324d8c65e9f2f1",
+    "ProgressPage.jsx": "7acfa9c164cd9bb0db38fb45054e373d3b3bb45b1de59b75502d0783fda74fea",
+    "curriculum-upgrade.mjs": "93f4c1f700ccaa698d782f1f1285e09b08235ea64602ffb8128532939003ce4e",
+    "data-analysis.css": "60faa99334081b9863b81d26857b1e65ad943086bdd14c5647bc6dc3e0042482",
+    "data-analysis.mjs": "37a8a996fda018ae35ccaf4debab658079fe7795b9ec89a152851e93c8fb7258",
+    "data-analysis.test.mjs": "5c220f9a4c98b33862d39876a4adb5b39f57afcf27b3dfcfb0aa2c2e1750b79c",
+    "data/data-analyst-orbit-syllabus.json": "4bb2ec2a502114b64174f302f36a9705d831b5481ac7a9ed8adac3c5aec7cda7",
+    "fluency.test.mjs": "d9a99ec5e27edbb029b2130ba17bf5994e23ba0d1508950441bc12dfa62f5061",
+    "package.json": "5fbb091c5b8050caf35f82249dc033e146b6c9cd99c5e69f019b9065cf7b8151",
+    "portfolio.test.mjs": "3f93f6588138f4505a03219f27be53f369ea3da7c5bf5ba677a9e7830e5fcf18",
+    "progress-view.test.mjs": "50738b412abdebf74dcd4fa3262cc1e9353c1caa3318064f714a01d004e1f47f",
+    "project-roadmap.test.mjs": "977336673ea912a6e24b046da271f3aadab3f0f410616871cf72fab874fa12f4",
+    "src.jsx": "869a35dc557ac9ba70adb0468af4cb239ce775a1ffbb31172b12515a6d4d8332"
+  }
+}

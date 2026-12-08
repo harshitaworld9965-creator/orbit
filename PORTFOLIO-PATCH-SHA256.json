@@ -1,0 +1,22 @@
+{
+  "baseline_commit": "ecba2f37626c6eb3f5a1e69bf057f5dffe19f4bd",
+  "files": {
+    "src.jsx": "d7a43033d634ebc54846d9bce1b8a91c12de08714df8b56a9743b4486d8d8f47",
+    "model.mjs": "441827d2f7f43b01f3efe09ab3e04d58438a48fad73eb0a9c8e03420639dc857",
+    "curriculum-upgrade.mjs": "7e58f21997f6899f9d46d403b28e87d5dbfeec850952ba6cb4e6e0fec48d71cd",
+    "progress-view.mjs": "ae27cfab6e860eabf2a1e16810b8ae643e3fbda913e866a626c1f4da9128bf3e",
+    "ProgressPage.jsx": "fc0ec47449da6e742041b25bcf35b81af1d24841241330842bc941de74ee8d1f",
+    "LearningRhythm.jsx": "1310e8d68c9af9129f0effc61c31e75a368fe63e2049103e60cc73d64eb8429b",
+    "learning-activity.mjs": "2a76a2c2f0c8f34aedf1929eab99eb6f372bf4c0a909db5b70512e57bbf8ac85",
+    "PortfolioLab.jsx": "a05715ed208b8102d5539d75272265b2351bbacada9b08f5b53b7af02d30feaf",
+    "PortfolioIcon.jsx": "695642202c2ae8823b748f762915944451222ea06b88f54d7fb19f909b37f754",
+    "portfolio-core.mjs": "5324e2a2e7e5e14e2914698799455162c436245a45818f3068498cdb55cd8cf5",
+    "portfolio.css": "5dac41743676f7a591f366bcd783cd2d88389a0bee1a8be2b50ee912f09ee4cc",
+    "portfolio.test.mjs": "a5bea9f3b24c85109b3a5b59cd32c3e7849c8d8dfc4aa353605174bce9935931",
+    "data/portfolio-register.json": "b01cd78a33dc1e0aaa2ee2202b1ae68801700da2d6188eaf7a9d0d76ef0a1a7b",
+    "fluency.test.mjs": "2da5441cd483aedd520cb9174b73d28283c84da5af572804a87da47b8ecdd299",
+    "project-roadmap.test.mjs": "14fc648ecc3df741a5d44816e106a43cfcc0b11d9feb7d25cb1447a45ee96f90",
+    "progress-view.test.mjs": "be042efd517be91b8ecdb2c625f3660233249383b20c60419eaafe75eb6f9677",
+    "PORTFOLIO-LAB-HANDOFF.md": "8d66ca4ac422be30e4ed42f4aa150bbaf0176d7b6e78520c7631d89cdf7a8c0d"
+  }
+}

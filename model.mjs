@@ -1,3 +1,4 @@
+import { isPortfolio, portfolioProgress, validatePortfolioTrack } from './portfolio-core.mjs';
 import { validateLearningActivity } from './learning-activity.mjs';
 import { validateProjectLearning } from './project-roadmap.mjs';
 export const STORAGE_KEY = 'orbit.frontend.v1';
@@ -43,6 +44,7 @@ export function setTopicFluency(state, id, fluency, evidence) {
 
 export const flatten = curriculum => curriculum.stages.flatMap(s => s.modules.flatMap(m => m.concepts));
 export function progress(node) {
+  if(isPortfolio(node)) return portfolioProgress(node);
   const topics = node.curricula ? node.curricula.flatMap(flatten) : node.stages ? flatten(node) : node.modules ? node.modules.flatMap(m => m.concepts) : node.concepts;
   const total = topics.length, completed = topics.filter(topicComplete).length;
   return { total, completed, percent: total ? Math.round(topics.reduce((sum, topic) => sum + topicPoints(topic), 0) / total) : 0 };
@@ -136,7 +138,7 @@ export function validateState(value) {
     ids.add(x.id); if (++size > 50000) throw new Error('This roadmap is too large.');
   };
   for (const c of value.curricula) {
-    node(c); if(c.projectLearning) validateProjectLearning(c.projectLearning); if (!Array.isArray(c.stages)) throw new Error('Missing stages.');
+    node(c); if(isPortfolio(c))validatePortfolioTrack(c,node); if(c.projectLearning) validateProjectLearning(c.projectLearning); if (!Array.isArray(c.stages)) throw new Error('Missing stages.');
     for (const s of c.stages) {
       node(s); if (!Array.isArray(s.modules)) throw new Error('Missing modules.');
       for (const m of s.modules) {

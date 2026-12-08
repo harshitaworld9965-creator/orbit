@@ -1,3 +1,5 @@
+import { upgradeDataAnalysis } from './data-analysis.mjs';
+import { upgradePortfolio } from './portfolio-core.mjs';
 import { migrateProjectTrack } from './project-roadmap.mjs';
 import { validateState, topicFluency } from './model.mjs';
 export const FLUENCY_IMPORT = 'coding-fluency-lab@1.0.0';
@@ -42,5 +44,5 @@ function upgradeV1(state, seed) {
 export function upgradeCurricula(state, seed) {
  const base=upgradeV1(state,seed);
  const curricula=base.curricula.map(migrateProjectTrack);
- return curricula.some((c,i)=>c!==base.curricula[i])?{...base,curricula}:base;
+ return upgradeDataAnalysis(upgradePortfolio(curricula.some((c,i)=>c!==base.curricula[i])?{...base,curricula}:base));
 }

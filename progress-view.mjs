@@ -1,3 +1,4 @@
+import { isPortfolio, projectCheckpoints } from './portfolio-core.mjs';
 import { flatten, progress, topicPoints } from './model.mjs';
 import { lessons, lessonProgress } from './project-roadmap.mjs';
 export function projectStats(track, node) {
@@ -16,7 +17,9 @@ export function progressOverview(state, view) {
   if (!['concepts', 'projects'].includes(view)) throw new Error('Choose a progress view.');
   if (view === 'concepts') return { ...progress(state), points: state.curricula.flatMap(c => flatten(c).map(t => ({ id: t.id, points: topicPoints(t) }))) };
   const tracks = state.curricula.filter(c => c.projectLearning);
-  const points = tracks.flatMap(c => lessons.map(x => ({ id: `${c.id}:${x.subsection.id}`, points: c.projectLearning.completed[x.subsection.id] ? 100 : 0 })));
-  const completed = tracks.reduce((sum, c) => sum + lessonProgress(c).completed, 0);
+  const lessonPoints = tracks.flatMap(c => lessons.map(x => ({ id: `${c.id}:${x.subsection.id}`, points: c.projectLearning.completed[x.subsection.id] ? 100 : 0 })));
+  const portfolioPoints = state.curricula.filter(isPortfolio).flatMap(c=>c.projects.filter(p=>p.status!=='archived').flatMap(p=>projectCheckpoints(p).map(x=>({id:`${c.id}:${p.id}:${x.id}`,points:x.status==='completed'?100:0}))));
+  const points = [...lessonPoints,...portfolioPoints];
+  const completed = points.filter(p=>p.points===100).length;
   return { total: points.length, completed, percent: points.length ? Number((completed / points.length * 100).toFixed(1)) : 0, points };
 }

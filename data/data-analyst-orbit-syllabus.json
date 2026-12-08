@@ -1,0 +1,305 @@
+{
+  "schemaVersion": 1,
+  "track": {
+    "id": "data-analysis",
+    "name": "Data Analysis",
+    "description": "An energy-aware, project-based curriculum for building practical data analyst skills and an employability portfolio.",
+    "icon": "chart-no-axes-combined",
+    "accentColor": "#2F8F83",
+    "homeTab": "Data Analysis",
+    "projectPlacement": "Projects are modules within this Data Analysis track. Do not place them in Portfolio Lab.",
+    "topicProgressStates": [
+      "Not started",
+      "Understood",
+      "Practised with guidance",
+      "Independently implemented",
+      "Fluent"
+    ],
+    "stages": [
+      {
+        "id": "foundations-spreadsheets",
+        "title": "Foundations and Spreadsheets",
+        "order": 1,
+        "modules": [
+          {
+            "id": "analyst-workflow",
+            "title": "The Analyst Workflow",
+            "type": "learning",
+            "checkpoints": [
+              "Turn a business problem into a clear, answerable question",
+              "Identify the decision an analysis should support",
+              "Choose useful metrics and dimensions",
+              "Follow the ask, prepare, process, analyse, share, act workflow",
+              "Write a short analysis brief"
+            ]
+          },
+          {
+            "id": "spreadsheet-analysis",
+            "title": "Spreadsheet Analysis",
+            "type": "learning",
+            "checkpoints": [
+              "Sort, filter, format, and validate data",
+              "Use relative, absolute, and mixed cell references",
+              "Use IF, IFERROR, SUMIFS, COUNTIFS, and lookup functions",
+              "Clean text, dates, duplicates, and missing values",
+              "Build pivot tables, summary charts, and KPI views",
+              "Check formulas and totals for errors"
+            ]
+          },
+          {
+            "id": "project-sales-performance-review",
+            "title": "Project: Sales Performance Review",
+            "type": "portfolio-project",
+            "skillsDemonstrated": [
+              "Excel or Google Sheets",
+              "Data cleaning",
+              "Business thinking",
+              "Written communication"
+            ],
+            "checkpoints": [
+              "Define a business question about sales performance",
+              "Clean and inspect a sales dataset",
+              "Calculate revenue, order, and product KPIs",
+              "Summarise results with pivot tables and charts",
+              "Write a short findings summary with one recommendation",
+              "Prepare a portfolio-ready project brief and workbook"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "sql-business-analysis",
+        "title": "SQL for Business Questions",
+        "order": 2,
+        "modules": [
+          {
+            "id": "sql-foundations",
+            "title": "SQL Foundations",
+            "type": "learning",
+            "checkpoints": [
+              "Understand tables, rows, columns, data types, and NULL",
+              "Select columns and filter rows",
+              "Sort, limit, and remove duplicate results",
+              "Filter dates and text values",
+              "Translate a business question into a SQL query"
+            ]
+          },
+          {
+            "id": "sql-aggregation-joins",
+            "title": "Aggregation and Joins",
+            "type": "learning",
+            "checkpoints": [
+              "Use COUNT, SUM, AVG, MIN, and MAX",
+              "Group and filter results with GROUP BY and HAVING",
+              "Create conditional metrics with CASE",
+              "Join tables using primary and foreign keys",
+              "Recognise duplicate rows and check join grain",
+              "Organise queries with common table expressions"
+            ]
+          },
+          {
+            "id": "project-customer-order-analysis",
+            "title": "Project: Customer and Order Analysis",
+            "type": "portfolio-project",
+            "skillsDemonstrated": [
+              "SQL",
+              "Multi-table analysis",
+              "Result validation",
+              "Business interpretation"
+            ],
+            "checkpoints": [
+              "Identify questions about revenue, products, and repeat customers",
+              "Explore related customer, order, and product tables",
+              "Write queries using joins, aggregation, and date filters",
+              "Validate results against the source data",
+              "Summarise findings in plain language",
+              "Prepare a portfolio-ready query file and project brief"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "power-bi-reporting",
+        "title": "Power BI and Reporting",
+        "order": 3,
+        "modules": [
+          {
+            "id": "power-query-data-preparation",
+            "title": "Prepare Data with Power Query",
+            "type": "learning",
+            "checkpoints": [
+              "Connect to CSV and spreadsheet data",
+              "Inspect columns, data types, and quality issues",
+              "Clean values, missing data, and duplicates",
+              "Merge and append tables",
+              "Make data transformations repeatable",
+              "Record data assumptions"
+            ]
+          },
+          {
+            "id": "power-bi-data-modeling-dax",
+            "title": "Data Modelling and DAX",
+            "type": "learning",
+            "checkpoints": [
+              "Understand fact tables, dimension tables, and data grain",
+              "Create a simple star schema and relationships",
+              "Distinguish calculated columns from measures",
+              "Write measures using SUM, COUNTROWS, DISTINCTCOUNT, and DIVIDE",
+              "Use basic filter context",
+              "Validate totals and relationships"
+            ]
+          },
+          {
+            "id": "visualization-dashboard-design",
+            "title": "Visualisation and Dashboard Design",
+            "type": "learning",
+            "checkpoints": [
+              "Choose charts that fit the question",
+              "Build KPI cards, trends, comparisons, and breakdowns",
+              "Add useful filters and slicers",
+              "Use clear titles, labels, units, and number formats",
+              "Apply visual hierarchy and accessible colours",
+              "Highlight the main finding without clutter"
+            ]
+          },
+          {
+            "id": "project-business-performance-dashboard",
+            "title": "Project: Business Performance Dashboard",
+            "type": "portfolio-project",
+            "skillsDemonstrated": [
+              "Power Query",
+              "Data modelling",
+              "DAX",
+              "Visualisation",
+              "Stakeholder-ready reporting"
+            ],
+            "checkpoints": [
+              "Choose a business question and target audience",
+              "Prepare and model the data in Power BI",
+              "Create measures and a one-page interactive dashboard",
+              "Write a headline that states the key finding",
+              "Add a recommendation and explain limitations",
+              "Prepare a portfolio-ready dashboard and project brief"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "statistics-python-quality",
+        "title": "Statistics and Python",
+        "order": 4,
+        "modules": [
+          {
+            "id": "practical-statistics",
+            "title": "Practical Statistics",
+            "type": "learning",
+            "checkpoints": [
+              "Describe data with averages, percentiles, and spread",
+              "Recognise skew, outliers, and misleading averages",
+              "Understand samples, populations, and sampling bias",
+              "Interpret correlation without claiming causation",
+              "Compare groups and identify possible confounding factors",
+              "Explain uncertainty in plain language"
+            ]
+          },
+          {
+            "id": "python-data-analysis",
+            "title": "Python for Data Analysis",
+            "type": "learning",
+            "checkpoints": [
+              "Use core Python data structures, loops, and functions",
+              "Load and inspect CSV data with pandas",
+              "Filter, sort, and create columns",
+              "Handle missing values and duplicates",
+              "Group, aggregate, and merge datasets",
+              "Create clear charts and export results"
+            ]
+          },
+          {
+            "id": "data-quality-reproducibility",
+            "title": "Data Quality and Reproducible Analysis",
+            "type": "learning",
+            "checkpoints": [
+              "Check completeness, uniqueness, validity, and consistency",
+              "Investigate unexpected values and categories",
+              "Compare results across SQL, spreadsheets, and Python",
+              "Keep analysis steps organised and repeatable",
+              "Document sources, assumptions, and limitations",
+              "Make results easy for someone else to verify"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "end-to-end-job-readiness",
+        "title": "End-to-End Analysis and Job Readiness",
+        "order": 5,
+        "modules": [
+          {
+            "id": "project-end-to-end-business-case-study",
+            "title": "Project: End-to-End Business Case Study",
+            "type": "portfolio-project",
+            "skillsDemonstrated": [
+              "Business problem framing",
+              "Data preparation and validation",
+              "SQL analysis",
+              "Power BI reporting",
+              "Optional Python extension",
+              "Recommendations and communication"
+            ],
+            "checkpoints": [
+              "Choose a realistic business question and dataset",
+              "Define the metrics and decision the analysis should support",
+              "Prepare and validate the data",
+              "Analyse with SQL and optionally extend with Python",
+              "Present results in a Power BI dashboard",
+              "Write concise findings and recommendations",
+              "Document assumptions, limitations, and validation checks",
+              "Prepare a portfolio-ready case study"
+            ]
+          },
+          {
+            "id": "presenting-work-interview-practice",
+            "title": "Presenting Your Work and Interview Practice",
+            "type": "learning",
+            "checkpoints": [
+              "Explain the problem before describing the tools",
+              "Walk through analysis steps and key decisions",
+              "Explain a chart or dashboard choice",
+              "Describe a data-quality issue and how it was handled",
+              "Practise answering a business case question",
+              "Write résumé bullets that show the analysis and its outcome"
+            ]
+          }
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "id": "spreadsheet-project-complete",
+        "title": "Spreadsheet Project Complete",
+        "moduleId": "project-sales-performance-review"
+      },
+      {
+        "id": "sql-project-complete",
+        "title": "SQL Project Complete",
+        "moduleId": "project-customer-order-analysis"
+      },
+      {
+        "id": "power-bi-project-complete",
+        "title": "Power BI Project Complete",
+        "moduleId": "project-business-performance-dashboard"
+      },
+      {
+        "id": "end-to-end-case-study-complete",
+        "title": "End-to-End Case Study Complete",
+        "moduleId": "project-end-to-end-business-case-study"
+      },
+      {
+        "id": "interview-practice-complete",
+        "title": "Interview Practice Complete",
+        "moduleId": "presenting-work-interview-practice"
+      }
+    ]
+  }
+}
